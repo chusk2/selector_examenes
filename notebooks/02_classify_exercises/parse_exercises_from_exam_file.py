@@ -1,20 +1,22 @@
-
 import pdfplumber
 from pathlib import Path
 from pdfplumber.utils.text import extract_text
 import re
 from collections import Counter
+import pandas as pd
 
 
 ROOT = Path("~/code/selector_examenes").expanduser()
 
 
 # Diccionarios de sustitución de caracteres con `str.maketrans()`
+
 SUBSCRIPT = str.maketrans("0123456789+-–‒−", "₀₁₂₃₄₅₆₇₈₉₊₋₋₋₋")
 SUPERSCRIPT = str.maketrans("0123456789+-–‒−", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁻⁻")
 
 
 # Caracteres de la fuente Symbol (Δ, [, ], letras griegas, →...)
+
 # La fuente Symbol guarda sus glifos en el área de uso privado de Unicode (U+F020–U+F0FF):
 # el código original es el del carácter menos 0xF000 (U+F044 -> 0x44 "D") y la fuente
 # dibuja en esa posición su propio glifo (0x44 -> Δ)
@@ -86,6 +88,7 @@ def reorder_ion_indexes(chars, characters, base_of, kind_of):
         # espacios) y sin pasar del final del grupo (no se mezclan con lo que va detrás)
         for n, p in enumerate(ordered):
             characters[p] = dict(characters[p], x0=start + n * width, x1=start + (n + 1) * width)
+
 
 
 def extract_text_from_page(page):
@@ -246,41 +249,52 @@ def split_exercises(exam_text: str, exam_period: str) -> list:
     elif exam_period == "2020-2024":
         pattern = r"^[ABC]\d{1}\."  # B2.
     else:
-        pattern = r"^\d{1}[AB]\.|PREGUNTA 5\."
+        pattern = r"^\d{1}[AB]\.|^PREGUNTA 5\.-"
 
     # extract exercise numbers
     exercise_numbers = re.findall(pattern, exam_text, flags=re.MULTILINE)
 
-    # opción de cada ejercicio (una por ejercicio)
-    # solo aplica a exámenes 2010-2019: ejercicios 1-5 -> Opción A, 6+ -> Opción B
+    # añadir opción si es examen 2010-2019
     if exam_period == "2010-2019":
         exercise_numbers_integer = [int(i.replace(".-", "")) for i in exercise_numbers]
-        exam_options = ["Opción A" if n <= 5 else "Opción B" for n in exercise_numbers_integer]
-    else:
-        exam_options = [None] * len(exercise_numbers)
-
+        exercise_numbers = [f"{n}A" if n <= 5 else f"{n}B" for n in exercise_numbers_integer]
+    
     # split exam_text using exercise number pattern
     exercises = re.split(pattern, exam_text, flags=re.M)
 
     # concatenate exercise number and exercise statement
     # exercises start from index 1
-    exercises_list = [
-        (option, f"{ex_number}{exercise}")
-        for option, ex_number, exercise in zip(exam_options, exercise_numbers, exercises[1:])
-    ]
+    exercises_list = [f"{ex_number}{exercise}" for ex_number, exercise in zip(exercise_numbers, exercises[1:])]
 
     # special exercise number for competencial exercise
-    # in exams from 2025+
+    # in exams from 2024
     if exam_period == "2025+":
-        # extract last exercise ("competencial")
-        competencial_exercise = exercises_list[-1][1]
-        # split into lines
-        competencial_lines = competencial_exercise.split("\n")
-        # shorten first line of competencial
-        competencial_lines[0] = "PREGUNTA 5.-"
-        # join all lines back
-        competencial_exercise = "\n".join(competencial_lines)
-        # replace modified last exercise into exercises list
-        exercises_list[-1] = (exercises_list[-1][0], competencial_exercise)
+        # eliminar líneas que empiezan por "PREGUNTA"
+        for idx, ex in enumerate(exercises_list):
+            lines = []
+            for line in ex.split("\n"):
+                if line.startswith("PREGUNTA 5"):
+                    line = "5"
+                elif line.startswith("PREGUNTA"):
+                    continue
+                
+                lines.append(line)
+            
+            ex = "\n".join(lines)
+            ex = ex.split("PRUEBA DE ACCESO A LA UNIVERSIDAD")[0]
+            exercises_list[idx] = ex
 
     return exercises_list
+
+
+def get_exam_period(year):
+    # ["2010-2019", "2020-2024", "2025+"]
+    if year <= 2019:
+        return "2010-2019"
+    elif year <= 2024:
+        return "2020-2024"
+    else:
+        return "2025+"
+
+
+
