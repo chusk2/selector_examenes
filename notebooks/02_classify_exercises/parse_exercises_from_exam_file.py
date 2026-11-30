@@ -257,7 +257,7 @@ def split_exercises(exam_text: str, exam_period: str) -> list:
     # añadir opción si es examen 2010-2019
     if exam_period == "2010-2019":
         exercise_numbers_integer = [int(i.replace(".-", "")) for i in exercise_numbers]
-        exercise_numbers = [f"{n}A" if n <= 5 else f"{n}B" for n in exercise_numbers_integer]
+        exercise_numbers = [f"{n}A" if idx <= 5 else f"{n}B" for idx, n in enumerate(exercise_numbers_integer)]
     
     # split exam_text using exercise number pattern
     exercises = re.split(pattern, exam_text, flags=re.M)
