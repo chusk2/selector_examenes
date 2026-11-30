@@ -1,0 +1,13 @@
+'Termoquímica' : {
+	'verdader' : 'Verdadero o Falso',
+	'C-C': 'Entalpías de enlace',
+	'S*' : 'Cálculo de entropía',
+	"S'":  'Cálculo de entropía',
+	'[' : 'Entalpías de formación',
+	'a partir de los siguientes datos' : 'Ley de Hess',
+	'a volumen constante' : 'Relación entalpía y energía interna',
+	'trabajo' : '1er Principio de la Termodinámica',
+	'interna' : '1er Principio de la Termodinámica',
+	'entalpías de combustión' : 'Ley de Hess',
+	'temperatura' : 'Energía libre de Gibbs teórico',
+	}
