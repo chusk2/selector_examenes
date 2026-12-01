@@ -25,36 +25,36 @@ with st.container(horizontal=True):
     if selected_year:
         filtered_df = df[df.year == selected_year]
         selected_convocatoria = st.selectbox(label="Convocatoria",
-                                    options = ["Todas"] + list(filtered_df.convocatoria.unique())
+                                    options = list(filtered_df.convocatoria.unique())
                                     )
 
-        if selected_convocatoria != "Todas":
+        if selected_convocatoria:
             filtered_df = filtered_df[filtered_df.convocatoria == selected_convocatoria]
 
+        selected_exercise = st.selectbox(label="Ejercicio",
+                                            options = sorted(filtered_df.exercise_number.unique())
+                                            )
+
         topics = sorted(
-            [i.replace("_", " ").capitalize() for i in filtered_df.topic.unique()]
+            [i.replace("_", " ").capitalize() for i in df.topic.unique()]
         )
     
-        selected_topic = st.selectbox(label="Tema",
-                                    options = ["Todos"] + topics
-                                    )
+        corrected_topic = st.selectbox(label="Tema corregido",
+                                    options = topics,
+                                    index=None )
 
-        if selected_topic != "Todos":
-            reformated_topic = selected_topic.replace(" ", "_").lower()
-            filtered_df = filtered_df[filtered_df.topic == reformated_topic]
+if selected_year and selected_convocatoria:
+    cols_to_show = ["year", "convocatoria", "exercise_number", "topic"]
 
-if selected_year:
-    if selected_topic != "Todos":
-        cols_to_show = ["convocatoria", "exercise_number"]
-    else:
-        cols_to_show = ["convocatoria", "exercise_number", "topic"]
-
-    output_df = filtered_df.sort_values(["year", "convocatoria", "exercise_number"], ascending=[False, True, True])
-    
-    st.dataframe(output_df.head(), hide_index=True,
+    if corrected_topic:
+        if st.button("Guardar cambios"):
+            mask = (df.year == selected_year) & (df.convocatoria == selected_convocatoria) & (df.exercise_number == selected_exercise) 
+            df.loc[mask, "topic"] = corrected_topic
+    filtered_df = filtered_df.sort_values("exercise_number")
+    st.dataframe(filtered_df.head(), hide_index=True,
                  column_order=cols_to_show)
 
-    for _, row in output_df.iterrows():
+    for _, row in filtered_df.iterrows():
         st.markdown(f"#### {row.year}, {row.convocatoria}. Ejercicio {row.exercise_number}")
         st.write(row.statement.strip())
         st.write("\n")
