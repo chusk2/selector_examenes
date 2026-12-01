@@ -13,6 +13,8 @@ df = load_data(ROOT / "CSV/classified_exercises.csv")
 
 years = list(df.year.unique())
 
+st.set_page_config(layout="wide", page_title="Clasificador ejercicios selectividad")
+
 st.title("Ejercicios de Selectividad")
 
 with st.container(horizontal=True):
@@ -35,30 +37,41 @@ with st.container(horizontal=True):
                                             options = sorted(filtered_df.exercise_number.unique())
                                             )
 
-        topics = sorted(
-            [i.replace("_", " ").capitalize() for i in df.topic.unique()]
-        )
-    
-        corrected_topic = st.selectbox(label="Tema corregido",
-                                    options = topics,
-                                    index=None )
-
 if selected_year and selected_convocatoria:
     cols_to_show = ["year", "convocatoria", "exercise_number", "topic"]
 
-    if corrected_topic:
-        if st.button("Guardar cambios"):
-            mask = (df.year == selected_year) & (df.convocatoria == selected_convocatoria) & (df.exercise_number == selected_exercise) 
-            df.loc[mask, "topic"] = corrected_topic
     filtered_df = filtered_df.sort_values("exercise_number")
     st.dataframe(filtered_df.head(), hide_index=True,
                  column_order=cols_to_show)
 
-    for _, row in filtered_df.iterrows():
-        st.markdown(f"#### {row.year}, {row.convocatoria}. Ejercicio {row.exercise_number}")
+    topics = sorted([i.replace("_", " ").capitalize() for i in df.topic.unique()])
+
+    for idx, row in filtered_df.iterrows():
+        st.markdown(f"#### {row.year} - {row.convocatoria} - {row.exercise_number} - {row.topic}")
         st.write(row.statement.strip())
         st.write("\n")
 
+        with st.container(horizontal=True, vertical_alignment="center"):
+            corrected_topic = st.multiselect(
+                label="Temas asignados",
+                placeholder="Elige verdadero tema",
+                options=topics,
+                format_func=lambda t: t.replace("_", " ").capitalize(),
+                key=f"tema_{idx}",
+                width=350,
+                default=[row.topic.replace("_", " ").capitalize()]
+            )
+            if len(corrected_topic) >=2 and st.button("Guardar reasignación", key=f"guardar_{idx}",
+                         disabled=len(corrected_topic) == 1,
+                         width="content"):
+                # guardar los valores de distintos temas
+                formated_corrected_topic_list = [i.lower().replace(" ", "_") for i in corrected_topic]
+                df["topic"] = df["topic"].astype("object")
+                df.at[idx, "topic"] = formated_corrected_topic_list
+                df = df.explode("topic")
+                df.to_csv(ROOT / "CSV/classified_exercises.csv", index=False)
+                load_data.clear()
+                st.toast("Guardado")
+                st.rerun()
 
-
-
+        st.divider()
