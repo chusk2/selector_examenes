@@ -12,6 +12,8 @@ def load_data(csv_file):
 df = load_data(ROOT / "CSV/classified_exercises.csv")
 
 years = list(df.year.unique())
+convocatorias = ["Junio", "Reserva 1", "Reserva 2", "Reserva 3", "Reserva 4", "Septiembre", "Julio"]
+convocatorias_dict = {c:index for index, c in enumerate(convocatorias)}
 
 st.set_page_config(layout="wide", page_title="Clasificador ejercicios selectividad")
 
@@ -27,7 +29,7 @@ with st.container(horizontal=True):
     if selected_year:
         filtered_df = df[df.year == selected_year]
         selected_convocatoria = st.selectbox(label="Convocatoria",
-                                    options = list(filtered_df.convocatoria.unique())
+                                    options = sorted(filtered_df.convocatoria.unique(), key=convocatorias_dict.get)
                                     )
 
         if selected_convocatoria:
