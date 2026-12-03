@@ -204,7 +204,10 @@ def extract_exercises_from_pdf(file: Path) -> str:
     with pdfplumber.open(file) as pdf:
         for page in pdf.pages:
             page_text = extract_text_from_page(page)
-            
+
+            # algunos PDF usan guiones raros en "2.₋" en vez de "2.-"
+            page_text = re.sub(r"(^(?:PREGUNTA )?\d[AB]?\.)[₋–—−‐‑]", r"\1-", page_text, flags=re.MULTILINE)
+
             match = re.search(start_string, page_text)
             
             # recortar líneas iniciales hasta start_string
