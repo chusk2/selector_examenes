@@ -205,8 +205,9 @@ def extract_exercises_from_pdf(file: Path) -> str:
         for page in pdf.pages:
             page_text = extract_text_from_page(page)
 
-            # algunos PDF usan guiones raros en "2.₋" en vez de "2.-"
-            page_text = re.sub(r"(^(?:PREGUNTA )?\d[AB]?\.)[₋–—−‐‑]", r"\1-", page_text, flags=re.MULTILINE)
+            # algunos PDF usan guiones raros en "2.₋" en vez de "2.-",
+            # o separan el guion con un espacio: "4. –"
+            page_text = re.sub(r"(^(?:PREGUNTA )?\d[AB]?\.)[ \t]*[-₋–—−‐‑]", r"\1-", page_text, flags=re.MULTILINE)
 
             match = re.search(start_string, page_text)
             
@@ -259,8 +260,17 @@ def split_exercises(exam_text: str, exam_period: str) -> list:
 
     # añadir opción si es examen 2010-2019
     if exam_period == "2010-2019":
-        exercise_numbers_integer = [int(i.replace(".-", "")) for i in exercise_numbers]
-        exercise_numbers = [f"{n}A" if idx <= 5 else f"{n}B" for idx, n in enumerate(exercise_numbers_integer)]
+        # número del ejercicio: el primer dígito ("4.-" -> 4)
+        exercise_numbers_integer = [int(re.match(r"\d", i)[0]) for i in exercise_numbers]
+        # la opción pasa a B cuando la numeración vuelve a empezar (6 -> 1),
+        # así un ejercicio no detectado no desplaza la opción de los demás
+        option = "A"
+        labelled_numbers = []
+        for idx, n in enumerate(exercise_numbers_integer):
+            if idx > 0 and n <= exercise_numbers_integer[idx - 1]:
+                option = "B"
+            labelled_numbers.append(f"{n}{option}")
+        exercise_numbers = labelled_numbers
     
     # split exam_text using exercise number pattern
     exercises = re.split(pattern, exam_text, flags=re.M)
