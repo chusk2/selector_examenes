@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#C96442"              # terracota: foco de los selectbox, botones, enlaces
+backgroundColor = "#FAF9F5"           # crema del fondo
+secondaryBackgroundColor = "#F0EEE6"  # fondo de los selectbox y widgets
+textColor = "#141413"                 # casi negro, cálido
+font = "serif"           
