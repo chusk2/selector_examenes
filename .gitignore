@@ -6,3 +6,4 @@ __pycache__
 *_quimica*
 .DS_Store
 notebooks/classify/temas/
+api-key
