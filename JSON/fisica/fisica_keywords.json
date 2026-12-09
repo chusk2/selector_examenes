@@ -51,7 +51,9 @@
         "lorentz",
         "fuerza magnetica",
         "rectiline[oa]\\s? paralel[ao]\\s",
-        "fuerza magnetica"
+        "fuerza magnetica",
+        "perpendicular a su velocidad",
+        "mediante una diferencia de potencial"
     ],
 
     "induccion_magnetica" :[
@@ -106,7 +108,6 @@
     "fisica_nuclear" : [
         "desintegra",
         "\\bbeta\\b",
-        "\\balfa\\b",
         "defecto de masa",
         "energia de enlace",
         "nucleon",
