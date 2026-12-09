@@ -1,0 +1,95 @@
+{
+    "modelo_2010-2019": {
+        "1": [
+            "programacion_lineal",
+            "matrices",
+            "sistemas_ecuaciones"
+        ],
+        "2": [
+            "derivadas",
+            "continuidad_derivabilidad",
+            "monotonia_curvatura",
+            "asintotas_representacion",
+            "integrales"
+        ],
+        "3": [
+            "probabilidad_sucesos",
+            "probabilidad_condicionada",
+            "distribuciones"
+        ],
+        "4": [
+            "intervalo_confianza_media",
+            "intervalo_confianza_proporcion",
+            "contraste_hipotesis",
+            "muestreo",
+            "distribuciones"
+        ]
+    },
+    "modelo_2020-2025": {
+        "A": [
+            "programacion_lineal",
+            "matrices",
+            "sistemas_ecuaciones"
+        ],
+        "B": [
+            "derivadas",
+            "continuidad_derivabilidad",
+            "monotonia_curvatura",
+            "asintotas_representacion",
+            "integrales"
+        ],
+        "C": [
+            "probabilidad_sucesos",
+            "probabilidad_condicionada",
+            "distribuciones"
+        ],
+        "D": [
+            "intervalo_confianza_media",
+            "intervalo_confianza_proporcion",
+            "contraste_hipotesis",
+            "muestreo",
+            "distribuciones"
+        ]
+    },
+    "modelo_2026-": {
+        "1": [
+            "programacion_lineal",
+            "matrices",
+            "sistemas_ecuaciones"
+        ],
+        "2": [
+            "derivadas",
+            "continuidad_derivabilidad",
+            "monotonia_curvatura",
+            "asintotas_representacion",
+            "integrales"
+        ],
+        "3": [
+            "probabilidad_sucesos",
+            "probabilidad_condicionada",
+            "distribuciones"
+        ],
+        "4": [
+            "probabilidad_sucesos",
+            "probabilidad_condicionada",
+            "distribuciones",
+            "intervalo_confianza_media",
+            "intervalo_confianza_proporcion",
+            "contraste_hipotesis",
+            "muestreo"
+        ]
+    },
+    "fallback_topic": {
+        "modelo_2010-2019": {
+            "3": "probabilidad_sucesos",
+            "4": "intervalo_confianza_media"
+        },
+        "modelo_2020-2025": {
+            "C": "probabilidad_sucesos",
+            "D": "intervalo_confianza_media"
+        },
+        "modelo_2026-": {
+            "3": "probabilidad_sucesos"
+        }
+    }
+}
