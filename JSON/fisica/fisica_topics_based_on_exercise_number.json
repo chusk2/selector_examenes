@@ -1,0 +1,59 @@
+{
+    "modelo_17-20": {
+        "1" : [
+            "plano_inclinado",
+            "campo_gravitatorio"
+        ],
+        "2" : [
+            "campo_electrico",
+            "campo_magnetico",
+            "induccion_magnetica"
+        ],
+        "3" : ["movimiento_ondulatorio", "optica_fisica", "optica_geometrica"],
+
+        "4" : ["fisica_moderna", "fisica_nuclear"],
+
+        "5" : [
+            "plano_inclinado",
+            "campo_gravitatorio"
+        ],
+        "6" : [
+            "campo_electrico",
+            "campo_magnetico",
+            "induccion_magnetica"
+        ],
+        "7" : ["movimiento_ondulatorio", "optica_fisica", "optica_geometrica"],
+
+        "8" : ["fisica_moderna", "fisica_nuclear"]
+    },
+    "modelo_2021-": {
+        "A": [
+            "plano_inclinado",
+            "campo_gravitatorio"
+        ],
+
+        "B": [
+            "campo_electrico",
+            "campo_magnetico",
+            "induccion_magnetica"
+        ],
+
+        "C": ["movimiento_ondulatorio", "optica_fisica", "optica_geometrica"],
+
+        "D": ["fisica_moderna", "fisica_nuclear"]
+    },
+
+    "modelo_2010-2016" : {
+        "all_exercises" : ["plano_inclinado",
+            "campo_gravitatorio",
+            "campo_electrico",
+            "campo_magnetico",
+            "induccion_magnetica",
+            "movimiento_ondulatorio",
+            "movimiento_armonico_simple",
+            "optica_fisica",
+            "optica_geometrica",
+            "fisica_moderna",
+            "fisica_nuclear"]
+}
+}

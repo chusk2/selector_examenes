@@ -1,0 +1,130 @@
+{
+    "campo_gravitatorio": [
+            "satelite",
+            "gravitatori[ao]",
+            "campo",
+            "orbita",
+            "periodo",
+            "planeta",
+            "velocidad de escape",
+            "planeta",
+            "tierra",
+            "luna",
+            "g\\s?=\\s?9.8",
+            "g\\s?=\\s?6,67",
+            "superficie terrestre",
+            "meteorito",
+            "kepler",
+            "masas",
+            "masa M",
+            "fuerza conservativa"
+        ],
+    "plano_inclinado": [
+            "plano inclinado",
+            "rozamiento",
+            "rampa",
+            "rugos[oa]",
+            "\\bcon la horizontal"
+        ],
+    "campo_electrico" :[
+        "campo electrico",
+        "k\\s?=\\?9",
+        "situada en el punto",
+        "en los puntos",
+        "desde el infinito",
+        "infinito",
+        "electroe?static[oa]\\s?",
+        "fuerza electrica"
+
+    ],
+
+    "campo_magnetico" :[
+        "no se desvie",
+        "trayectorias? circular(es)?",
+        "periodo del movimiento",
+        "campo magnetico variable",
+        "hilo conductor",
+        "hilo rectilineo",
+        "rectiline[ao]",
+        "conductor(es)? rectilineos?",
+        "diferencia de potencial",
+        "lorentz",
+        "fuerza magnetica",
+        "rectiline[oa]\\s? paralel[ao]\\s",
+        "fuerza magnetica"
+    ],
+
+    "induccion_magnetica" :[
+        "espira",
+        "flujo magnetico",
+        "flujo",
+        "f\\.?e\\.?m",
+        "fuerza electromotriz"
+    ],
+
+    "movimiento_ondulatorio" :[
+        "transversal",
+        "armonica",
+        "onda",
+        "oscilacion",
+        "amplitud",
+        "cuerda",
+        "sen\\(",
+        "cos\\("
+    ],
+
+    "movimiento_armonico_simple" : [
+        "movimiento armonico",
+        "resorte",
+        "muelle"
+        ],
+
+    "optica_fisica" :[
+        "indice de refraccion",
+        "refractados?",
+        "reflejados?",
+        "reflexion",
+        "refraccion",
+        "angulo",
+        "critico"
+    ],
+
+    "optica_geometrica" : [
+        "convergente",
+        "divergente",
+        "trazado de rayos",
+        "imagen",
+        "derecha",
+        "invertida",
+        "distancia focal",
+        "foco",
+        "lentes?",
+        "virtual",
+        "objeto"
+    ],
+
+    "fisica_nuclear" : [
+        "desintegra",
+        "\\bbeta\\b",
+        "\\balfa\\b",
+        "defecto de masa",
+        "energia de enlace",
+        "nucleon",
+        "estabilidad",
+        "estable",
+        "nucleido",
+        "1\\s?u\\s?=\\s?1",
+        "fision",
+        "fusion"
+    ],
+
+    "fisica_moderna" : [
+        "fotoelectrico",
+        "extraccion",
+        "umbral",
+        "energia cinetica",
+        "longitud de onda",
+        "h\\s?=\\s?6",
+        "\\bde\\s?broglie"
+    ]
+}
