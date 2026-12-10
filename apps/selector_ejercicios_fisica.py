@@ -10,9 +10,9 @@ ROOT = Path("~/code/selector_examenes").expanduser()
 def load_data(csv_file, mtime):
     return pd.read_csv(csv_file)
 
-
-def beautify_topic(topic):
-    return topic.replace("_", " ").capitalize()
+for key in ["year_key", "modelo_key", "topic_key", "exercise_number_key"]:
+    if key not in st.session_state:
+        st.session_state[key] = None
 
 
 TEMAS = {
@@ -62,6 +62,7 @@ with st.container(horizontal=True):
         index=None,
         placeholder="Elige un año",
         width="stretch",
+        key="year_key"
     )
 
     # con año seleccionado, añadir la máscara y habilitar widget de convocatoria
@@ -78,6 +79,7 @@ with st.container(horizontal=True):
         options=modelos_selected_year,
         index=None,
         disabled=not selected_year,
+        key="modelo_key"
     )
 
     # con convocatoria seleccionada, añadir la máscara y habilitar widget de ejercicio
@@ -93,7 +95,8 @@ with st.container(horizontal=True):
         options=available_topics,
         format_func=lambda x: TEMAS[x].title(),
         index=None,
-        disabled=not selected_year,
+        #disabled=not selected_year,
+        key="topic_key"
     )
 
     # con ejercicio seleccionado, añadir la máscara
@@ -109,6 +112,7 @@ with st.container(horizontal=True):
         options=available_exercises,
         index=None,
         disabled=not selected_modelo,
+        key="exercise_number_key"
     )
 
     # con ejercicio seleccionado, añadir la máscara
@@ -119,7 +123,7 @@ with st.container(horizontal=True):
 filtered_df = df[mask].sort_values(["modelo", "exercise_number"])
 
 # mostrar los ejercicios del examen o ejercicio específico
-if selected_year:
+if selected_year or selected_topic:
     modelo_string = selected_modelo if selected_modelo else "todos los exámenes"
     topic_string = (
         TEMAS[selected_topic].lower() if selected_topic else "todos los temas"
