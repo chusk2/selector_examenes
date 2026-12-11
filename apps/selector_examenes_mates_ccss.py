@@ -141,6 +141,10 @@ if selected_year:
             f"{row.year} - {row.modelo}, {row.exercise_label}"
         )
         st.markdown(exercise_name)
-        st.image(row.img_path)
+        img_path = ROOT / row.img_path
+        if img_path.exists():
+            st.image(str(img_path))
+        else:
+            st.warning(f"No se encuentra la imagen: {img_path}")
 
         st.divider()
