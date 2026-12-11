@@ -10,9 +10,9 @@ ROOT = Path("~/code/selector_examenes").expanduser()
 def load_data(csv_file, mtime):
     return pd.read_csv(csv_file)
 
-
-def beautify_topic(topic):
-    return topic.replace("_", " ").capitalize()
+for key in ["year_key", "exam_model_key", "topic_key", "exercise_number_key"]:
+    if key not in st.session_state:
+        st.session_state[key] = None
 
 
 TEMAS = {
@@ -48,7 +48,7 @@ mask = pd.Series(True, index=df.index)
 
 st.set_page_config(layout="wide", page_title="Selector ejercicios PAU")
 
-st.title("Ejercicios de PAU Andalucía")
+st.title("Ejercicios de Física - PAU Andalucía")
 
 selected_topic = None
 selected_exercise = None
@@ -62,6 +62,7 @@ with st.container(horizontal=True):
         index=None,
         placeholder="Elige un año",
         width="stretch",
+        key="year_key"
     )
 
     # con año seleccionado, añadir la máscara y habilitar widget de convocatoria
@@ -69,20 +70,21 @@ with st.container(horizontal=True):
         mask &= df.year == selected_year
 
     # CONVOCATORIA
-    modelos_selected_year = sorted(
-        df.loc[mask, "modelo"].unique())
+    exams_selected_year = sorted(
+        df.loc[mask, "exam"].unique())
 
-    selected_modelo = st.selectbox(
+    selected_exam = st.selectbox(
         label="Examen",
         placeholder="Selecciona un examen",
-        options=modelos_selected_year,
+        options=exams_selected_year,
         index=None,
         disabled=not selected_year,
+        key="exam_model_key"
     )
 
     # con convocatoria seleccionada, añadir la máscara y habilitar widget de ejercicio
-    if selected_modelo:
-        mask &= df.modelo == selected_modelo
+    if selected_exam:
+        mask &= df.exam == selected_exam
 
     # TEMA
     available_topics = sorted(df.loc[mask, "topic"].unique())
@@ -93,7 +95,7 @@ with st.container(horizontal=True):
         options=available_topics,
         format_func=lambda x: TEMAS[x].title(),
         index=None,
-        disabled=not selected_year,
+        key="topic_key"
     )
 
     # con ejercicio seleccionado, añadir la máscara
@@ -107,8 +109,8 @@ with st.container(horizontal=True):
         label="Ejercicio",
         placeholder="Número de ejercicio",
         options=available_exercises,
-        index=None,
-        disabled=not selected_modelo,
+        index=None,\
+        key="exercise_number_key"
     )
 
     # con ejercicio seleccionado, añadir la máscara
@@ -116,20 +118,21 @@ with st.container(horizontal=True):
         mask &= df.exercise_number == selected_exercise
 
 
-filtered_df = df[mask].sort_values(["modelo", "exercise_number"])
+filtered_df = df[mask].drop_duplicates(subset=["year", "exam", "exercise_number"]).sort_values(["exam", "exercise_number"])
 
 # mostrar los ejercicios del examen o ejercicio específico
-if selected_year:
-    modelo_string = selected_modelo if selected_modelo else "todos los exámenes"
+if selected_year or selected_topic:
+    year_string = selected_year if selected_year else "Todos los años"
+    exam_string = selected_exam if selected_exam else "todos los exámenes"
     topic_string = (
-        TEMAS[selected_topic].lower() if selected_topic else "todos los temas"
+        f"tema: {TEMAS[selected_topic].lower()}" if selected_topic else "todos los temas"
     )
 
-    st.markdown(f"#### {selected_year} - {modelo_string}, {topic_string}")
+    st.markdown(f"#### {year_string} - {exam_string}, {topic_string}")
 
     for idx, row in filtered_df.iterrows():
         exercise_name = (
-            f"{row.year} - {row.modelo}, ejercicio {row.exercise_number}"
+            f"{row.year} - {row.exam}, ejercicio {row.exercise_number}"
         )
         st.markdown(exercise_name)
         st.image(row.img_path)
