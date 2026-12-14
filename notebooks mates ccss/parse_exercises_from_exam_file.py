@@ -18,9 +18,9 @@ def extract_exercises_from_pdf(file: Path) -> str:
     if year <= 2019:
         start_string = "OPCIÓN"
     elif 2020 <= year <= 2025:
-        start_string = r"(BLOQUE\s+[A-D])"
+        start_string = r"(BLOQUE\s*[A-D])"
     else:
-        start_string = r"(EJERCICIO\s+[1-7])"
+        start_string = r"(EJERCICIO\s*[1-7])"
     
 
     with pdfplumber.open(file) as pdf:
@@ -39,6 +39,18 @@ def extract_exercises_from_pdf(file: Path) -> str:
     return exam_text
 
 
+
+def extract_pdf_text(file):
+    with pdfplumber.open(file) as pdf:
+        exam_text = ""
+        for idx, page in enumerate(pdf.pages, start=1):
+            # page_text = extract_text_from_page(page)
+            page_text = page.extract_text()
+
+            exam_text += f"pagina {idx}\n\n{page_text}\n\n"
+    
+    return exam_text
+
 def split_exercises(exam_text: str, exam_year: int) -> list:
     """Divide el texto del examen en ejercicios.
     El parámetro year_period ajusta el nombre de los ejercicios
@@ -51,18 +63,23 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
     # pattern to split exercises
     # depending on exercise year period
     if exam_year !=2025:
-        pattern = r"EJERCICIO\s+\d{1}"  # EJERCICIO 1.
+        pattern = r"EJERCICIO\s*\d{1}"  # EJERCICIO 1.
     
         # extract exercise numbers
         exercise_numbers = re.findall(pattern, exam_text, flags=re.MULTILINE)
 
         # añadir opción si es examen 2010-2019
         if exam_year <= 2019:
-            exercise_numbers_integer = [int(i.replace("EJERCICIO ", "")) for i in exercise_numbers]
+            exercise_numbers_integer = [int(re.sub(r"EJERCICIO\s*", "", i, flags=re.IGNORECASE)) for i in exercise_numbers]
             exercise_numbers = [
-                f"{n}A." if idx <= 3 else f"{n}B."
+                f"{n}A" if idx <= 3 else f"{n}B"
                 for idx, n in enumerate(exercise_numbers_integer)
             ]
+
+        else:
+            # limpiar cadena Ejercicio
+            exercise_numbers = [re.sub(r"ejercicio\s*|BLOQUE[A-D]", "", i, flags=re.IGNORECASE)
+                                for i in exercise_numbers]
 
         # split exam_text using exercise number pattern
         exercises = re.split(pattern, exam_text, flags=re.MULTILINE)
@@ -70,7 +87,7 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
         # concatenate exercise number and exercise statement
         # exercises start from index 1
         exercises_list = [
-            f"{ex_number}{exercise}"
+            f"{ex_number}. {exercise.strip()}"
             for ex_number, exercise in zip(exercise_numbers, exercises[1:])
         ]
         
@@ -78,34 +95,46 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
         # split exam_text using block number pattern
         # con paréntesis, re.split conserva el separador:
         # [preámbulo, "BLOQUE A", texto A, "BLOQUE B", texto B, ...]
-        blocks = re.split(r"(BLOQUE\s+[A-D])", exam_text)
+        blocks = re.split(r"(BLOQUE\s*[A-D])", exam_text)
         exercises_list = []
+        # cadena "BLOQUE A" comienza en 2do elemento de blocks
+        # son 2 ejercicios por bloque, así que la siguiente
+        # cadena "BLOQUE B" es tras 2 elementos
+        # los enunciados aparecen en pares unidos empiezan en la posición 2 (0,1,2)
         for block_header, block_text in zip(blocks[1::2], blocks[2::2]):
-            block_letter = block_header[-1]
-            parts = re.split(r"(EJERCICIO\s+\d)", block_text)
-            for ex_header, ex_text in zip(parts[1::2], parts[2::2]):
-                exercises_list.append(f"{ex_header}{block_letter} {ex_text}")
+            block_letter = block_header.replace("BLOQUE", "").strip()
+            # separar los dos enunciados bajo cada BLOQUE y limpiar \n
+            parts = [p for p in re.split(r"(EJERCICIO\s+\d)", block_text) if p !="\n"]
+            for ex_header, ex_text in zip(parts[::2], parts[1::2]):
+                exercise_number = ex_header.replace("EJERCICIO ", "")
+                exercises_list.append(f"{exercise_number}{block_letter}. {ex_text.strip()}")
 
     return exercises_list
 
 
-def clean_exercise_statement(st, year):
-    if "PRUEBA DE EVALUACIÓN" in st:
-        prueba_position = st.find("PRUEBA DE EVALUACIÓN")
-        st = st[:prueba_position]
+def get_exam_information(file: Path) -> tuple:
+    # year
+    year_match = re.search(r"\d{4}", file.name)
+    if year_match:
+        year = int(year_match[0])
+    
+    subject_match = re.search(r"mates_ccss|quimica|fisica|mates_II", file.name)
+    if subject_match:
+        subject = subject_match[0]
 
-    # eliminar Opción A / B
-    st = re.sub(r"Opci[oó]n [AB]", "", st)
+    modelo_match = re.search(r"modelo_\d{1}", file.name)
+    if modelo_match:
+        modelo = modelo_match[0]
+    return year, subject, modelo
 
-    if year >= 2021:
-        block_name_position = re.search(r"^[A-D]\)", st, flags=re.MULTILINE)
-        if block_name_position:
-            block_name_position = block_name_position.start()
-            return st[:block_name_position].strip()
-        else:
-            return st.strip()
+
+def get_exercise_number(st, year):
+    if year <= 2019:
+        return st[:2]
+    elif year <= 2024:
+        return st[0]
+    elif year == 2025:
+        return st[:2]
     else:
-        return st.strip()
+        return st[0]
 
-def get_exam_year(filename: Path) -> int:
-    return int(filename.stem[:4])
