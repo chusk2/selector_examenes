@@ -1,0 +1,96 @@
+{
+    "_descripcion": "Clasificacion por bloque sin overfitting: cada bloque tiene un tema por defecto y unos pocos discriminadores tecnicos del tema alternativo. Si aparece un discriminador, el ejercicio es del tema alternativo; si no, del tema por defecto. El bloque B es multietiqueta. Las keywords se escriben sin tildes ni mayusculas, y un espacio casa con cualquier numero de espacios (algunos PDFs de 2020-2021 vienen con las palabras pegadas). Solo vocabulario matematico del tema, nunca palabras del contexto del enunciado (beneficio, coste, dado, urna...).",
+    "bloque_a": {
+        "_nota": "Comprobar matrices antes que sistemas: un ejercicio de matrices puede mencionar un sistema, y uno de programacion lineal menciona el sistema de inecuaciones.",
+        "default": "programacion_lineal",
+        "discriminadores": {
+            "matrices": [
+                "matriz",
+                "matrices",
+                "matricial",
+                "determinante",
+                "traspuesta"
+            ],
+            "sistemas_ecuaciones": [
+                "sistema de ecuaciones",
+                "sistema lineal",
+                "compatible",
+                "gauss"
+            ]
+        }
+    },
+    "bloque_b": {
+        "multietiqueta": {
+            "asintotas_representacion": [
+                "asintota",
+                "puntos de corte",
+                "dominio"
+            ],
+            "continuidad_derivabilidad": [
+                "continuidad",
+                "derivabilidad",
+                "derivable",
+                "a trozos"
+            ],
+            "derivadas": [
+                "derivada",
+                "tangente",
+                "recta normal",
+                "tasa de variacion"
+            ],
+            "integrales": [
+                "integral",
+                "primitiva",
+                "area"
+            ],
+            "monotonia_curvatura": [
+                "crecimiento",
+                "decrecimiento",
+                "extremo",
+                "curvatura",
+                "concav",
+                "convex",
+                "inflexion"
+            ]
+        }
+    },
+    "bloque_c": {
+        "_nota": "La condicionada suele ser un apartado dentro de un ejercicio de sucesos; valorar etiquetar ambos temas cuando aparece el discriminador.",
+        "default": "probabilidad_sucesos",
+        "discriminadores": {
+            "distribuciones": [
+                "binomial",
+                "distribucion normal",
+                "tipific",
+                "variable aleatoria"
+            ],
+            "probabilidad_condicionada": [
+                "sabiendo que",
+                "condicionada",
+                "bayes",
+                "probabilidad total",
+                "diagrama de arbol",
+                "tabla de contingencia"
+            ]
+        }
+    },
+    "bloque_d": {
+        "_nota": "Comprobar contraste y muestreo antes que proporcion: un contraste sobre una proporcion contiene la palabra proporcion.",
+        "default": "intervalo_confianza_media",
+        "discriminadores": {
+            "contraste_hipotesis": [
+                "contraste",
+                "hipotesis",
+                "significacion"
+            ],
+            "intervalo_confianza_proporcion": [
+                "proporcion"
+            ],
+            "muestreo": [
+                "muestreo",
+                "estratific",
+                "afijacion"
+            ]
+        }
+    }
+}
