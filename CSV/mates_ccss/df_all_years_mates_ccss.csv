@@ -3723,96 +3723,240 @@ de enfermos hospitalizados por causas relacionadas con el consumo de tabaco
 b) (1 punto) Determine cuÆntos expedientes hay que elegir como m(cid:237)nimo para que, con el mismo
 nivel de con(cid:28)anza y la misma proporci(cid:243)n muestral anteriores, el error que se cometa al estimar la
 proporci(cid:243)n de los enfermos hospitalizados por causas debidas al tabaco sea inferior al 3%",PDF/examenes_mates_ccss/2019_mates_ccss/2019_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_1,1,":25puntos
-a) 05 puntos por cada matriz pedida
-b) 07 puntos por la matriz producto y 03 por la respuesta correcta a la pregunta
-c) 03 y 02 por cada pregunta, respectivamente",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,1,"(25puntos) Un cocinero tiene que hacer el postre para una cena y le han encargado dos de sus mejores
+2020,mates_ccss,modelo_1,1,"Tres institutos piden presupuesto de alojamiento en Roma en dos agencias de viajes, que les dan el precio
+por noche segœn tipo de habitaci(cid:243)n: individual, doble y triple
+La primera agencia ofrece los siguientes precios: individual a 65 euros, doble a 85 euros y triple a 04
+euros La segunda agencia oferta la individual a 78 euros, la doble a 83 euros y la triple a 06 euros
+El primer instituto necesita tres habitaciones individuales, quince dobles y dos triples, el segundo dos
+individuales, doce dobles y cinco triples y el tercer instituto una individual, diecisØis dobles y siete triples
+a) (punto) Exprese, mediante una matriz A, los precios de las dos agencias segœn tipo de habitaci(cid:243)n
+y con otra matriz D la demanda de los tres institutos
+b) ( punto) Mediante operaciones con las matrices anteriores, calcule el precio por noche que cada
+agencia facilita a los distintos institutos por el total de habitaciones solicitadas (cid:90)QuØ agencia le
+interesar(cid:237)a a cada instituto?
+c) (05puntos) (cid:90)Existe la inversa de la matriz D? (cid:90)Y de la matriz A? Justi(cid:28)que las respuestas",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,2,"a) (175puntos) Represente la regi(cid:43)n factible de(cid:8)nida por las siguientes inecuaciones y determine sus
+vØrtices:
+x+y ≤ 13 x−y ≤ 4 x−y ≥ −7 x+y ≥ 5
+b) (075 puntos) Calcule los valores mÆximo y m(cid:37)nimo de la funci(cid:43)n objetivo F(x,y) = x+y en la
+regi(cid:43)n anterior y determine los puntos en los que se alcanzan
+BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,3," a
+ 2+ si x < 0
+ x−1
+Se considera la funci(cid:24)n f(x) =
+
+ a+bex si x ≥ 0
+a) (125puntos) Calcule los valores a y b para que la funci(cid:24)n sea continua y derivable en su dominio
+b) (075 puntos) Para a = 2 y b = −2, estudie la monoton(cid:27)a de la funci(cid:24)n f y calcule sus extremos
+relativos
+c) (05puntos) Para a = 2 y b = −2, determine las ecuaciones de las as(cid:27)ntotas de f, si existen",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,4," −x+2 si x ≤ 2
+
+
+
+
+
+Se considera la funci(cid:23)n f(x) = −x2+6x−8 si 2 < x < 
+
+  x−3
+
+ si x ≥ 
+x
+a) (125puntos) Estudie la continuidad y derivabilidad de f en su dominio
+b) (075puntos) Determine los intervalos de crecimiento y decrecimiento de la funci(cid:23)n f
+(cid:90) 3
+c) (05puntos) Calcule f(x)dx
+2
+BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,5,"Una urna contiene 6 bolas rojas y 4 azules Se extrae una bola al azar y se reemplaza por seis bolas del
+otro color A continuaci(cid:243)n, se vuelve a extraer una segunda bola de la urna
+a) (1puntos) Calcule la probabilidad de que la segunda bola extra(cid:237)da sea roja
+b) (1punto) Si sabemos que la segunda bola extra(cid:237)da es azul, (cid:190)cuÆl es la probabilidad de que tambiØn
+lo haya sido la primera?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,6,"Una empresa fabrica dos tipos de bombillas: una LED y otra hal(cid:243)gena Se sabe que un 5% de las LED
+y un 2% de las hal(cid:243)genas salen defectuosas Se elige al azar una bombilla de una caja que contiene 40
+bombillas LED y 10 hal(cid:243)genas
+a) (15puntos) Calcule la probabilidad de que la bombilla elegida no sea defectuosa
+b) (1punto) Calcule la probabilidad de que la bombilla elegida sea LED, sabiendo que es defectuosa
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,7,"a) (1punto) Una poblaci(cid:243)n de 25000 personas se ha dividido en cuatro estratos con tamaæos 15000,
+5000, 3000 y 2000 personas respectivamente En esa poblaci(cid:243)n se ha realizado un muestreo estra-
+ti(cid:28)cado con a(cid:28)jaci(cid:243)n proporcional, en el que se han elegido al azar 36 personas del tercer estrato
+Determine el tamaæo de la muestra total obtenida con este muestreo y su composici(cid:243)n
+b) (15 puntos) Dada la poblaci(cid:243)n P = {2,4,6}, construya todas las muestras posibles de tamaæo 2
+que se puedan formar mediante muestreo aleatorio simple y halle la desviaci(cid:243)n t(cid:23)pica de las medias
+muestrales obtenidas con todas esas muestras",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_1,8,"Se ha tomado una muestra de 16 pacientes tratados por un especialista y se ha observado que el tiempo
+de espera en su consulta, en minutos, ha sido de:
+ 92 10 5 12 9 113 7 5 3 76 9 94 105 9 6
+Supongamos que el tiempo de espera en esta consulta se distribuye segœn una ley Normal de varianza 4
+y media desconocida
+a) (15 puntos) Halle un intervalo de con(cid:2)anza al 975% para estimar el tiempo medio de espera de
+los pacientes tratados por este especialista
+b) (1punto)(cid:190)CuÆldeber(cid:237)asereltamaæom(cid:237)nimodelamuestraparaasegurar,conunniveldecon(cid:2)anza
+del 90%, que el error cometido sea, a lo sumo, de 03 minutos?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
+2020,mates_ccss,modelo_2,1,"(25 puntos) Con el (cid:28)n de recaudar dinero para el viaje de (cid:28)n de curso, los alumnos de un instituto van
+a poner a la venta dos tipos de bolsas de merienda El primer tipo contendrÆ dos bocadillos, un refresco
+y una pieza de fruta y el segundo tipo tendrÆ un bocadillo, un refresco y dos piezas de fruta Por cada
+bolsa del primer tipo cobrarÆn 6 euros y por las del segundo tipo 5 euros Sabiendo que disponen de
+20 bocadillos, 70 refrescos y 0 piezas de fruta y que se tiene garantizada la venta de todas las bolsas,
+(cid:90)cuÆntas convendr(cid:237)a preparar de cada tipo para que la cantidad de dinero obtenida por su venta sea
+mÆxima y a cuÆnto asciende la misma?
+(cid:90)Es posible que vendan 40 bolsas de cada tipo? (cid:90)Hay alguna posibilidad de que el importe de las ventas
+sea de 40 euros?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,2,"   
+ 1 −1 1 −1
+Se consideran las matrices A =  a −1 −1  y B =   0 
+3 0 −a 1 −
+a) (07puntos) Determine para quØ valores de a tiene inversa la matriz A
+b) (1punto) Para a = , calcule la matriz inversa de A
+c) (08puntos) Para a = 0, resuelva la ecuaci(cid:43)n matricial X·A−1−B·Bt = I 
+3
+BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,3,"a) (12 puntos) Se considera la funci(cid:24)n f(x) = ax2 +bx+ Calcule los valores a y b, sabiendo que
+la grÆ(cid:28)ca de f pasa por el punto (2,) y que la pendiente de la recta tangente a la grÆ(cid:28)ca de f en
+dicho punto es m = −2
+b) (1puntos) Represente grÆ(cid:28)camente la funci(cid:24)n g(x) = −x2+6x−5 y calcule el Ærea comprendida
+entre la grÆ(cid:28)ca de la funci(cid:24)n g, el eje de abscisas y las rectas x = 2 y x = 4",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,4," x2+x+1 si x ≤ 0
+
+
+Se considera la funci(cid:23)n f(x) =
+1
+  si x > 0
+1−x
+a) (1punto) Estudie la continuidad y derivabilidad de f en x = 0
+b) (1punto) Estudie la monoton(cid:237)a y curvatura de f en su dominio
+c) (05puntos) Calcule las ecuaciones de las as(cid:237)ntotas de f
+BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,5,"Se han mezclado 90 llaves electr(cid:243)nicas de apertura de un determinado garaje, con apariencia idØntica, de
+las cuales 60 funcionan correctamente y 30 no funcionan Se eligen al azar 2 de las 90 llaves
+a) (07puntos) (cid:190)CuÆl es la probabilidad de que las dos llaves elegidas abran la puerta del garaje?
+b) (08puntos) (cid:190)CuÆl es la probabilidad de poder abrir el garaje con alguna de ellas?
+c) (1punto) (cid:190)CuÆl es la probabilidad de que una de las llaves elegidas funcione correctamente y la otra
+no?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,6,"Una empresa almacena el mismo nœmero de latas de refresco de cola, naranja y lim(cid:243)n De las 30000 latas
+de refresco almacenadas, se sabe que 1800 latas de cola, 2400 de naranja y 3000 de lim(cid:243)n caducan en
+2021
+a) (15puntos) (cid:190)CuÆl es la probabilidad de que una lata elegida al azar caduque en 2021?
+b) (1 punto) Si se ha elegido al azar una lata que no caduca en 2021, (cid:190)cuÆl es la probabilidad de que
+sea de cola?
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,7,"El precio de venta al pœblico del kilogramo de frambuesas sigue una ley Normal de media desconocida
+y varianza 9 En una localidad se eligen 10 comercios de manera aleatoria, obteniØndose los siguientes
+precios en euros:
+123 10 91 11 105 118 99 115 109 13
+a) (05puntos) (cid:190)QuØ distribuci(cid:243)n siguen las medias de las muestras de tamaæo 10?
+b) (1punto) Con los datos obtenidos de la muestra, determine un intervalo de con(cid:28)anza al 9% para
+el precio medio del kilogramo de frambuesas
+c) (1 punto) Con el mismo nivel de con(cid:28)anza, calcule el tamaæo m(cid:23)nimo que debe tener una muestra
+para que el error cometido al estimar el precio medio del kilogramo de frambuesas sea menor a 15
+euros",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_2,8,"Se sabe que la longitud, en cent(cid:237)metros, de una especie de estrella de mar en una determinada zona sigue
+una ley Normal con desviaci(cid:243)n t(cid:237)pica 3 Para estimar la longitud media de esa especie de estrella de mar,
+se extrae una muestra de tamaæo 36 y se obtiene el intervalo de con(cid:2)anza (604, ) al 95% Se pide:
+a) (05puntos) Calcule la media muestral
+b) (05puntos) Calcule el error de estimaci(cid:243)n mÆximo cometido
+c) (1 punto) Si aumentamos el tamaæo muestral a 49, (cid:190)quØ efecto produce sobre el error mÆximo
+cometido? Calcule este error
+d) (05puntos) Si aumentamos el nivel de con(cid:2)anza, (cid:190)quØ efecto produce sobre el error de estimaci(cid:243)n
+mÆximo? Justi(cid:2)que la respuesta",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
+2020,mates_ccss,modelo_3,1,"Sean A, B, X, Y matrices invertibles que veri(cid:28)can A·X = B y B·Y = A
+a) (punto) Compruebe que Y− = X
+(cid:8) (cid:9) (cid:8) (cid:9)
+ 2 2 
+b) (5puntos) Para A = y B = , halle X e Y
+ 3 0 −",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,2,"a) (1 punto) Una fÆbrica de electrodomØsticos dispone de dos cadenas de montaje En una hora de
+trabajo, la cadena A produce 10 lavadoras y 5 frigor(cid:37)(cid:8)cos, mientras que la cadena B produce 7
+lavadoras y 6 frigor(cid:37)(cid:8)cos El coste de cada hora de trabajo en las cadenas A y B es de 1 00 y
+1500 euros, respectivamente La cadena A puede funcionar, como mÆximo, el doble de horas que la
+cadena B Si deben producir como m(cid:37)nimo 400 lavadoras y 80 frigor(cid:37)(cid:8)cos, formule, sin resolver, el
+problema que permite obtener las horas de funcionamiento de las cadenas A y B para minimizar el
+coste de producci(cid:43)n de esos electrodomØsticos
+b) (15puntos) Represente el recinto de(cid:8)nido por las siguientes inecuaciones y calcule sus vØrtices:
+x+y ≥ 7 4x−y ≥ 1 x−y ≤ 4 3x+y ≤ 0 x ≥ 0 y ≥ 0
+Obtenga el valor m(cid:37)nimo de la funci(cid:43)n F(x,y) = x+y en el recinto anterior, as(cid:37) como el punto en
+el que se alcanza
+BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,3,"Se considera la funci(cid:24)n f(x) = ax+bx+4, con a y b nœmeros reales
+a) (1puntos) Determine los valores a y b para que f tenga un extremo relativo en el punto (2, 6)
+b) (075puntos) Para a = 4 y b = −, estudie la monoton(cid:27)a de f y determine sus extremos relativos
+c) (075puntos) Para a = 4 y b = −, calcule la funci(cid:24)n F(x) que veri(cid:28)ca F(cid:48)(x) = f(x) y F(2) = 10",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,4,"a) (12puntos) Calcule la derivada de las siguientes funciones:
+ln(x3−5x)
+f(x) = (−5+x2)2·e3x g(x) =
+1−x2
+b) (13 puntos) Calcule el Ærea del recinto acotado por la grÆ(cid:28)ca de h(x) = −x2 +2x+3 y el eje de
+abscisas
+BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,5,"A 120 estudiantes se les ha recomendado la lectura de dos libros Se sabe que 46 de ellos han le(cid:237)do el
+primer libro recomendado, 34 el segundo y 16 estudiantes han le(cid:237)do ambos libros Se elige un estudiante
+al azar
+a) (06puntos) Calcule la probabilidad de que haya le(cid:237)do alguno de los dos libros
+b) (06puntos) Calcule la probabilidad de que no haya le(cid:237)do ninguno de los dos libros
+c) (06puntos) Calcule la probabilidad de que solamente haya le(cid:237)do el primer libro
+d) (07puntos) Calcule la probabilidad de que haya le(cid:237)do el primer libro, si se sabe que no ha le(cid:237)do el
+segundo",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,6,"Las bicicletas de alquiler de una ciudad se clasi(cid:28)can por su calidad: buena, media y mala El 30% de
+dichas bicicletas son gestionadas por una empresa E y el resto por una empresa E  De las bicicletas de
+1 2
+la empresa E , el 80% son de buena calidad, el 5% de calidad media y el resto de mala calidad De las
+1
+bicicletas de la empresa E se sabe que el 0% son de buena calidad, pero se desconocen los porcentajes
+2
+de bicicletas de calidad media y calidad mala Se elige al azar una bicicleta de alquiler de esa ciudad
+a) (1punto) Calcule la probabilidad de que sea de buena calidad
+b) (075puntos) Calcule la probabilidad de que sea de la empresa E y de mala calidad
+1
+c) (075 puntos) Si se sabe que el porcentaje de bicicletas de alquiler de calidad media en toda la
+ciudad es del 19%, (cid:190)cuÆl es la probabilidad de que sea de calidad media, sabiendo que la bicicleta
+elegida es de la empresa E ?
+2
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,7,"La vida œtil, en aæos, de las lavadoras de un determinado modelo, se distribuye segœn una ley Normal de
+varianza 84 En una muestra de 12 lavadoras, la vida œtil en aæos ha sido:
+95 9 102 86 114 108 126 11 118 145 104 98
+a) (15 puntos) Con estos datos, determine un intervalo de con(cid:28)anza al 935% para estimar la vida
+œtil media de estas lavadoras
+b) (1punto) Calcule el error mÆximo que se puede cometer al estimarlavidaœtil media de estemodelo
+de lavadoras, si se toma una muestra de 50 lavadoras y asumimos un nivel de con(cid:28)anza del 99%",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_3,8,"La renta anual de los hogares andaluces, en miles de euros, se distribuye segœn una ley Normal con
+desviaci(cid:243)n t(cid:237)pica 5 y media desconocida µ
+a) (1 punto) Si se desea que en el 99% de las posibles muestras del mismo tamaæo, elegidas de entre
+los hogares andaluces, la media muestral no di(cid:2)era de la renta media anual poblacional de dichos
+hogares en mÆs de una unidad, (cid:190)cuÆl debe ser el tamaæo m(cid:237)nimo de las muestras?
+b) (05 puntos) Si se consideran muestras de hogares andaluces de tamaæo 100, (cid:190)quØ distribuci(cid:243)n de
+probabilidad sigue la variable aleatoria (cid:16)Renta media anual muestral(cid:17)?
+c) (1 punto) Suponiendo que la renta media anual poblacional de los hogares andaluces es µ = 24,
+(cid:190)cuÆl es la probabilidad de que en una muestra de tamaæo 100 la renta media anual muestral sea
+superior a 25?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
+2020,mates_ccss,modelo_4,1,"(25puntos) Un cocinero tiene que hacer el postre para una cena y le han encargado dos de sus mejores
 creaciones: Delicia Roja y Delicia Negra Para elaborar  kg de Delicia Roja son necesarias 3 tarrinas de
 fresas y  tableta de chocolate y para elaborar  kg de Delicia Negra se necesita  tarrina de fresas y 2
 tabletas de chocolate Dispone de 5 tarrinas de fresas y 0 tabletas de chocolate AdemÆs, la cantidad
 de Delicia Negra no debe ser inferior a 5 kg y tampoco debe ser superior al doble de Delicia Roja Si
 cada kilogramo de Delicia Roja le reporta un bene(cid:28)cio de 3 euros y el de Delicia Negra 5 euros, averig(cid:252)e
 quØ cantidad de cada postre debe elaborar para conseguir un bene(cid:28)cio mÆximo y a cuÆnto asciende ese
-bene(cid:28)cio",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,1,"(25puntos)Unacon(cid:28)ter(cid:237)aelaboradostiposdetartas,unasdechocolateyotrasdemerengueychocolate
-Para ello dispone de 00 kg de bizcocho, 80 kg de crema de chocolate y 46 kg de merengue Para elaborar
-una tarta de chocolate, se requieren  kg de bizcocho y 2 kg de crema de chocolate y para la tarta de
-chocolate y merengue se requieren 2 kg de bizcocho,  kg de crema de chocolate y  kg de merengue Por
-cada tarta de chocolate se obtiene un bene(cid:28)cio de 0 euros y de 2 euros por cada una de merengue y
-chocolate Suponiendo que se vende todo lo que se elabora, (cid:90)cuÆntas tartas de cada tipo debe preparar
-para obtener un bene(cid:28)cio mÆximo? (cid:90)CuÆl es dicho bene(cid:28)cio?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,1," 
-2 0 m
-Dada la matriz A =     , con m un parÆmetro real, se pide:
-m 3 5
-a) (08puntos) (cid:90)Para quØ valores del parÆmetro m tiene inversa la matriz A?
-b) (7puntos) Para m = 0, resuelva la ecuaci(cid:243)n matricial X ·A = A·At",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,2,":5puntos
-a) 075 puntos por la grÆ(cid:8)ca y regi(cid:43)n factible; 1 punto por los vØrtices
-b) 05 puntos por indicar que el m(cid:37)nimo son todos los puntos de un segmento; 05 por el mÆximo
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,2,"(cid:18) (cid:19) (cid:18) (cid:19)
+bene(cid:28)cio",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,2,"(cid:18) (cid:19) (cid:18) (cid:19)
 1 0 − 1 −
 SeconsideranlasmatricesA = ,B = A·At y C = , siendo a un parÆmetro real
 a 1 0 1 0
 a) (075puntos) (cid:190)Para quØ valores del parÆmetro a existe la inversa de la matriz B?
 b) (075puntos) Para a = 1, calcule la inversa de la matriz B
 c) (1punto) Para a = 1, resuelva la ecuaci(cid:43)n matricial Bt·X +9C = O
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,2," 
-1 0 1 (cid:18) (cid:19) (cid:18) (cid:19)
-3 − −1 − 4
-Se consideran las matrices A =  k −3  , B = y C = 
-0 1 1 1 3
-1 k 1
-a) (08 puntos) Razone si las siguientes operaciones se pueden realizar y en aquellos casos en que sea
-posible, indique la dimensi(cid:43)n de la matriz resultante:
-Bt·A C ·B B·A+B B
-b) (07puntos) Calcule los valores del parÆmetro k para los que la matriz A es invertible
-c) (1punto) Para k = −1, calcule la inversa de la matriz A
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,2,"Se considera la regi(cid:43)n del plano de(cid:8)nida por las siguientes inecuaciones:
-x+y ≤ 4 x−y ≥ − x+3y ≥  y ≤ 
-a) (15puntos) RepresØntela grÆ(cid:8)camente y determine sus vØrtices
-b) (05puntos) Indique razonadamente si el punto (4, −075) pertenece a dicha regi(cid:43)n
-c) (075 puntos) (cid:190)En quØ puntos de la regi(cid:43)n anterior la funci(cid:43)n F(x,y) = x+y alcanza los valores
-mÆximo y m(cid:37)nimo y cuÆles son estos valores?
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,3,":25puntos
-a) 05 puntos por la continuidad; 05 por la derivabilidad; 025 por el cÆlculo de los parÆmetros
-b) 05 por la monoton(cid:27)a; 025 por el estudio de los extremos
-c) 05 puntos",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,3,"a) (12puntos) Calcule la funci(cid:24)n derivada de cada una de las siguientes funciones:
+BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,3,"a) (12puntos) Calcule la funci(cid:24)n derivada de cada una de las siguientes funciones:
 1−2x
 f(x) = ln(x2−) + g(x) = 2ex +x2(x+4)
 x+2
 b) (1puntos)CalculelasecuacionesdelasrectastangentesalasgrÆ(cid:28)casdelasfuncionesh(x) = x2+1
 x−1
 y p(x) = , en el punto de abscisa x = 1 (cid:190)En quØ punto se cortan ambas rectas?
-x+1",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,3," x2+ax+2 si x ≤ 0
-
-
-Se considera la funci(cid:24)n f(x) =
-x+b
-  si x > 0
-x−1
-a) (12puntos) Halle a y b para que f sea continua y derivable en x = 0
-b) (07 puntos) Para a = 1 y b = −2, halle la ecuaci(cid:24)n de la recta tangente a la grÆ(cid:28)ca de f en el
-punto de abscisa x = 0
-c) (06puntos) Para a = 1 y b = 1, halle, si existen, las ecuaciones de las as(cid:27)ntotas de f",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,3,"De una funci(cid:24)n f sabemos que su grÆ(cid:28)ca pasa por el punto (1,) y que su derivada es f(cid:48)(x) = 2x−6
-a) (075 puntos) Determine la ecuaci(cid:24)n de la recta tangente a la grÆ(cid:28)ca de f en el punto de abscisa
-x = 1
-b) (1punto) Estudie la monoton(cid:27)a y la existencia de extremos de la funci(cid:24)n f
-c) (075puntos) Determine la funci(cid:24)n f y represØntela grÆ(cid:28)camente",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,4,":25puntos
-a) 075 puntos por la continuidad; 05 puntos por la derivabilidad
-b) 075 puntos
-c) 05 puntos
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,4," 1
+x+1",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,4," 1
   ax+ si x ≤ −1
   2
 
@@ -3834,8 +3978,70 @@ b) (05puntos) Para a = −1 y b = , estudie la monoton(cid:237)a de la funci(cid
 (cid:90) 2
 c) (05puntos) Para a = −1 y b = , calcule f(x)dx
 1
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,4,"El nœmero de bacterias en un determinado cultivo viene dado por la funci(cid:23)n B(t), donde t representa el
+BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,5,"Tres personas se encargan de los cobros de la caja de un supermercado El mes pasado, la primera de
+ellas realiz(cid:243) el 30% de los cobros, la segunda el 4% y la tercera el resto La direcci(cid:243)n del supermercado
+ha comprobado que de los cobros realizados por la primera persona, el 1% son err(cid:243)neos, que la segunda
+cometi(cid:243) errores en el 3% de los cobros y la tercera en el 2%
+a) (1puntos) Calcule la probabilidad de que un cobro elegido al azar haya sido err(cid:243)neo
+b) (1punto) Se elige al azar un cobro correcto (cid:190)CuÆl es la probabilidad de que haya sido realizado por
+la segunda persona?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,6,"En un centro de enseæanza secundaria, el 11% de los profesores ocupan cargos directivos y el 13%
+pertenecen a alguna comisi(cid:243)n AdemÆs, el % ocupan un cargo directivo y pertenecen a alguna comisi(cid:243)n
+a) (1punto)(cid:190)CuÆleselporcentajedeprofesoresquepertenecenaalgunacomisi(cid:243)nynoocupanningœn
+cargo directivo?
+b) (1punto)Calculeelporcentajedeprofesoresquenoocupancargosdirectivosnipertenecenaninguna
+comisi(cid:243)n
+c) (05 puntos) De los profesores que ocupan un cargo directivo, (cid:190)quØ porcentaje pertenece a alguna
+comisi(cid:243)n?
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,7,"La distancia en kil(cid:243)metros recorrida al d(cid:23)a por los veh(cid:23)culos de una empresa de coches de alquiler sigue
+una distribuci(cid:243)n Normal de media desconocida y varianza 225 Se toma una muestra aleatoria simple de
+36 coches y se obtiene el intervalo de con(cid:28)anza (15365, 16235) para la media poblacional
+a) (1punto)CalculelamediamuestralyelerrormÆximodeestimaci(cid:243)nparaeseintervalodecon(cid:28)anza
+b) (05 puntos) Si con el mismo nivel de con(cid:28)anza, aumentamos el tamaæo muestral, (cid:190)c(cid:243)mo se ver(cid:23)a
+afectado el error?
+c) (1 punto) Con un nivel de con(cid:28)anza del 95%, (cid:190)cuÆl deber(cid:23)a ser el tamaæo m(cid:23)nimo de la muestra
+para que el error cometido sea inferior a 3km?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_4,8,"El tiempo de espera para ser atendido en un servicio hospitalario es una variable aleatoria que sigue una
+distribuci(cid:243)n Normal con desviaci(cid:243)n t(cid:237)pica de 2 meses Tomada una muestra al azar de 9 pacientes que
+han utilizado ese servicio, se han registrado los siguientes tiempos de espera en meses:
+5 37 43 36 56 4 10 14 60
+a) (15puntos)Determineunintervalodecon(cid:2)anzaal95%paraeltiempodeesperamediopoblacional
+b) (1 punto) Con un nivel de con(cid:2)anza del 97%, (cid:190)quØ tamaæo muestral m(cid:237)nimo se ha de tomar para
+que el error mÆximo cometido en la estimaci(cid:243)n del tiempo de espera medio poblacional no exceda
+de un mes?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
+2020,mates_ccss,modelo_5,1,"(25puntos)Unacon(cid:28)ter(cid:237)aelaboradostiposdetartas,unasdechocolateyotrasdemerengueychocolate
+Para ello dispone de 00 kg de bizcocho, 80 kg de crema de chocolate y 46 kg de merengue Para elaborar
+una tarta de chocolate, se requieren  kg de bizcocho y 2 kg de crema de chocolate y para la tarta de
+chocolate y merengue se requieren 2 kg de bizcocho,  kg de crema de chocolate y  kg de merengue Por
+cada tarta de chocolate se obtiene un bene(cid:28)cio de 0 euros y de 2 euros por cada una de merengue y
+chocolate Suponiendo que se vende todo lo que se elabora, (cid:90)cuÆntas tartas de cada tipo debe preparar
+para obtener un bene(cid:28)cio mÆximo? (cid:90)CuÆl es dicho bene(cid:28)cio?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,2," 
+1 0 1 (cid:18) (cid:19) (cid:18) (cid:19)
+3 − −1 − 4
+Se consideran las matrices A =  k −3  , B = y C = 
+0 1 1 1 3
+1 k 1
+a) (08 puntos) Razone si las siguientes operaciones se pueden realizar y en aquellos casos en que sea
+posible, indique la dimensi(cid:43)n de la matriz resultante:
+Bt·A C ·B B·A+B B
+b) (07puntos) Calcule los valores del parÆmetro k para los que la matriz A es invertible
+c) (1punto) Para k = −1, calcule la inversa de la matriz A
+BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,3," x2+ax+2 si x ≤ 0
+
+
+Se considera la funci(cid:24)n f(x) =
+x+b
+  si x > 0
+x−1
+a) (12puntos) Halle a y b para que f sea continua y derivable en x = 0
+b) (07 puntos) Para a = 1 y b = −2, halle la ecuaci(cid:24)n de la recta tangente a la grÆ(cid:28)ca de f en el
+punto de abscisa x = 0
+c) (06puntos) Para a = 1 y b = 1, halle, si existen, las ecuaciones de las as(cid:27)ntotas de f",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,4,"El nœmero de bacterias en un determinado cultivo viene dado por la funci(cid:23)n B(t), donde t representa el
 tiempo en horas, con 0 ≤ t ≤ 7 La variaci(cid:23)n instantÆnea en la poblaci(cid:23)n de bacterias en el cultivo viene
 dada por la derivada de la funci(cid:23)n B, cuya expresi(cid:23)n es B(cid:8)(t) = 50000·e2t
 a) (075 puntos) (cid:190)Existe algœn instante t en el que el nœmero de bacterias en el cultivo comience a
@@ -3843,8 +4049,57 @@ decrecer?
 b) (15 puntos) Obtenga la expresi(cid:23)n de la funci(cid:23)n B(t), sabiendo que en el instante t = 0 el nœmero
 de bacterias en el cultivo era de 0000
 c) (025puntos) (cid:190)CuÆl es el nœmero de bacterias en el cultivo a la hora y media?
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,4," 2
+BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,5,"Sean A y B dos sucesos de un mismo experimento aleatorio
+a) (0puntos)SiP(A) (cid:4)= 0yP(B) (cid:4)= 0,(cid:190)puedenserlossucesosAyB independienteseincompatibles
+a la vez? Justi(cid:28)que la respuesta
+b) (2puntos) Sabiendo que P(A) = 03, P(B) = 0 y P(A/B) = 02, calcule las siguientes probabi-
+lidades:
+P(A∩B) P(A∪B) P(Ac∪Bc) P(A−B)",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,6,"El censo de una poblaci(cid:243)n andaluza estÆ compuesto en total por 15000 personas, de las cuales 8500 son
+mujeres Se sabe que el 15% de las mujeres y el 20% de los hombres censados en dicha poblaci(cid:243)n han
+viajado alguna vez a un pa(cid:237)s extranjero Se elige al azar una persona censada en dicha poblaci(cid:243)n
+a) (125puntos) (cid:190)CuÆl es la probabilidad de que haya viajado al extranjero?
+b) (125 puntos) Si se sabe que esta persona no ha viajado al extranjero, (cid:190)cuÆl es la probabilidad de
+que sea hombre?
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,7,"El tiempo de desfase, en minutos, entre la hora de paso programada de un autobœs por cierta parada y
+la hora real a la que pasa, sigue una distribuci(cid:243)n Normal de media desconocida y varianza 4 Se observa
+el paso del autobœs por la parada en 10 ocasiones elegidas al azar, registrÆndose los siguientes desfases:
+4 21 36 54 00 42 40 −02 19 52
+a) (125 puntos) Obtenga un intervalo de con(cid:28)anza al 9% para el desfase medio en la hora de paso
+del autobœs
+b) (125 puntos) (cid:190)QuØ tamaæo muestral m(cid:23)nimo ser(cid:23)a necesario para estimar el desfase medio con un
+errorinferiora30segundosyunniveldecon(cid:28)anzadel95%?(cid:190)C(cid:243)movariar(cid:23)adichotamaæomuestral
+si se aumentara el nivel de con(cid:28)anza?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_5,8,"Una tienda de ropa quiere estudiar la aceptaci(cid:243)n de un nuevo sistema de pago a travØs del telØfono m(cid:243)vil
+Para ello realiza una encuesta entre 200 de sus clientes elegidos al azar, resultando que 150 de ellos s(cid:237)
+estar(cid:237)an dispuestos a usar el nuevo sistema de pago
+a) (15puntos) Determine un intervalo de con(cid:2)anza al 97% para estimar la proporci(cid:243)n de clientes de
+esa tienda que estar(cid:237)an dispuestos a usar el nuevo sistema de pago
+b) (1punto) Mediante una nueva encuesta se quiere estimar la proporci(cid:243)n de clientes de esa tienda que
+usar(cid:237)an el nuevo sistema de pago, con un error mÆximo del 3% y un nivel de con(cid:2)anza del 94%
+Suponiendo que se mantiene la proporci(cid:243)n muestral del apartado anterior, (cid:190)a cuÆntos clientes como
+m(cid:237)nimo habr(cid:237)a que realizar la encuesta?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
+2020,mates_ccss,modelo_6,1," 
+2 0 m
+Dada la matriz A =     , con m un parÆmetro real, se pide:
+m 3 5
+a) (08puntos) (cid:90)Para quØ valores del parÆmetro m tiene inversa la matriz A?
+b) (7puntos) Para m = 0, resuelva la ecuaci(cid:243)n matricial X ·A = A·At",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,2,"Se considera la regi(cid:43)n del plano de(cid:8)nida por las siguientes inecuaciones:
+x+y ≤ 4 x−y ≥ − x+3y ≥  y ≤ 
+a) (15puntos) RepresØntela grÆ(cid:8)camente y determine sus vØrtices
+b) (05puntos) Indique razonadamente si el punto (4, −075) pertenece a dicha regi(cid:43)n
+c) (075 puntos) (cid:190)En quØ puntos de la regi(cid:43)n anterior la funci(cid:43)n F(x,y) = x+y alcanza los valores
+mÆximo y m(cid:37)nimo y cuÆles son estos valores?
+BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,3,"De una funci(cid:24)n f sabemos que su grÆ(cid:28)ca pasa por el punto (1,) y que su derivada es f(cid:48)(x) = 2x−6
+a) (075 puntos) Determine la ecuaci(cid:24)n de la recta tangente a la grÆ(cid:28)ca de f en el punto de abscisa
+x = 1
+b) (1punto) Estudie la monoton(cid:27)a y la existencia de extremos de la funci(cid:24)n f
+c) (075puntos) Determine la funci(cid:24)n f y represØntela grÆ(cid:28)camente",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,4," 2
  si x < −2
  x+1
 Se considera la funci(cid:23)n f(x) =
@@ -3856,79 +4111,21 @@ b) (05 puntos) Para a = −6, halle la ecuaci(cid:23)n de la recta tangente a la
 abscisa x = 3
 c) (1 punto) Para a = −6, esboce la grÆ(cid:28)ca de f y calcule el Ærea de la regi(cid:23)n limitada por la grÆ(cid:28)ca
 de la funci(cid:23)n f, el eje de abscisas y las rectas x = 3 y x = 5
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,5,":2puntos
-a) 1 puntos
-b) 1 punto",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,5,"Tres personas se encargan de los cobros de la caja de un supermercado El mes pasado, la primera de
-ellas realiz(cid:243) el 30% de los cobros, la segunda el 4% y la tercera el resto La direcci(cid:243)n del supermercado
-ha comprobado que de los cobros realizados por la primera persona, el 1% son err(cid:243)neos, que la segunda
-cometi(cid:243) errores en el 3% de los cobros y la tercera en el 2%
-a) (1puntos) Calcule la probabilidad de que un cobro elegido al azar haya sido err(cid:243)neo
-b) (1punto) Se elige al azar un cobro correcto (cid:190)CuÆl es la probabilidad de que haya sido realizado por
-la segunda persona?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,5,"Sean A y B dos sucesos de un mismo experimento aleatorio
-a) (0puntos)SiP(A) (cid:4)= 0yP(B) (cid:4)= 0,(cid:190)puedenserlossucesosAyB independienteseincompatibles
-a la vez? Justi(cid:28)que la respuesta
-b) (2puntos) Sabiendo que P(A) = 03, P(B) = 0 y P(A/B) = 02, calcule las siguientes probabi-
-lidades:
-P(A∩B) P(A∪B) P(Ac∪Bc) P(A−B)",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,5,"Sesabequeel6%delosestudiantesdebachilleratodeAndaluc(cid:237)ahaparticipadoenprogramasErasmus+
+BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,5,"Sesabequeel6%delosestudiantesdebachilleratodeAndaluc(cid:237)ahaparticipadoenprogramasErasmus+
 y que de ellos, el 80% ha mejorado su cali(cid:28)caci(cid:243)n en lengua extranjera De los estudiantes que no han
 participado en programas Erasmus+, mejoran su cali(cid:28)caci(cid:243)n en lengua extranjera el 30% Se elige al azar
 un estudiante de bachillerato de Andaluc(cid:237)a
 a) (1puntos) (cid:190)CuÆl es la probabilidad de que haya mejorado su cali(cid:28)caci(cid:243)n en lengua extranjera?
 b) (1 punto) Si se sabe que ha mejorado su cali(cid:28)caci(cid:243)n en lengua extranjera, (cid:190)cuÆl es la probabilidad
-de que haya participado en un programa Erasmus+?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,6,":25puntos
-a) 15 puntos
-b) 1 punto
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,6,"En un centro de enseæanza secundaria, el 11% de los profesores ocupan cargos directivos y el 13%
-pertenecen a alguna comisi(cid:243)n AdemÆs, el % ocupan un cargo directivo y pertenecen a alguna comisi(cid:243)n
-a) (1punto)(cid:190)CuÆleselporcentajedeprofesoresquepertenecenaalgunacomisi(cid:243)nynoocupanningœn
-cargo directivo?
-b) (1punto)Calculeelporcentajedeprofesoresquenoocupancargosdirectivosnipertenecenaninguna
-comisi(cid:243)n
-c) (05 puntos) De los profesores que ocupan un cargo directivo, (cid:190)quØ porcentaje pertenece a alguna
-comisi(cid:243)n?
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,6,"El censo de una poblaci(cid:243)n andaluza estÆ compuesto en total por 15000 personas, de las cuales 8500 son
-mujeres Se sabe que el 15% de las mujeres y el 20% de los hombres censados en dicha poblaci(cid:243)n han
-viajado alguna vez a un pa(cid:237)s extranjero Se elige al azar una persona censada en dicha poblaci(cid:243)n
-a) (125puntos) (cid:190)CuÆl es la probabilidad de que haya viajado al extranjero?
-b) (125 puntos) Si se sabe que esta persona no ha viajado al extranjero, (cid:190)cuÆl es la probabilidad de
-que sea hombre?
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,6,"El47%delosj(cid:243)venesandalucestienenunavidasedentariaDeellos,el72%presentanobesidad,mientras
+de que haya participado en un programa Erasmus+?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,6,"El47%delosj(cid:243)venesandalucestienenunavidasedentariaDeellos,el72%presentanobesidad,mientras
 que solamente la presentan el 22% de los j(cid:243)venes no sedentarios Se elige al azar un joven andaluz
 a) (1punto) Calcule la probabilidad de que sea sedentario y no presente obesidad
 b) (075puntos) Calcule la probabilidad de que presente obesidad
 c) (075puntos) Calcule la probabilidad de que sea sedentario, sabiendo que presenta obesidad
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,7,":25puntos
-a) 04 puntos por el cÆlculo del tamaæo de la muestra; 02 puntos por el cÆlculo de la composici(cid:243)n
-de cada uno de los otros tres estratos
-b) 05 puntos por las muestras; 03 por el cÆlculo de la media; 05 puntos por la varianza; 02 puntos
-por la desviaci(cid:243)n t(cid:23)pica",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,7,"La distancia en kil(cid:243)metros recorrida al d(cid:23)a por los veh(cid:23)culos de una empresa de coches de alquiler sigue
-una distribuci(cid:243)n Normal de media desconocida y varianza 225 Se toma una muestra aleatoria simple de
-36 coches y se obtiene el intervalo de con(cid:28)anza (15365, 16235) para la media poblacional
-a) (1punto)CalculelamediamuestralyelerrormÆximodeestimaci(cid:243)nparaeseintervalodecon(cid:28)anza
-b) (05 puntos) Si con el mismo nivel de con(cid:28)anza, aumentamos el tamaæo muestral, (cid:190)c(cid:243)mo se ver(cid:23)a
-afectado el error?
-c) (1 punto) Con un nivel de con(cid:28)anza del 95%, (cid:190)cuÆl deber(cid:23)a ser el tamaæo m(cid:23)nimo de la muestra
-para que el error cometido sea inferior a 3km?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,7,"El tiempo de desfase, en minutos, entre la hora de paso programada de un autobœs por cierta parada y
-la hora real a la que pasa, sigue una distribuci(cid:243)n Normal de media desconocida y varianza 4 Se observa
-el paso del autobœs por la parada en 10 ocasiones elegidas al azar, registrÆndose los siguientes desfases:
-4 21 36 54 00 42 40 −02 19 52
-a) (125 puntos) Obtenga un intervalo de con(cid:28)anza al 9% para el desfase medio en la hora de paso
-del autobœs
-b) (125 puntos) (cid:190)QuØ tamaæo muestral m(cid:23)nimo ser(cid:23)a necesario para estimar el desfase medio con un
-errorinferiora30segundosyunniveldecon(cid:28)anzadel95%?(cid:190)C(cid:243)movariar(cid:23)adichotamaæomuestral
-si se aumentara el nivel de con(cid:28)anza?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,7,"Tomada al azar una muestra de 600 alumnos de una universidad espaæola, se encontr(cid:243) que 2/3 de los
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,7,"Tomada al azar una muestra de 600 alumnos de una universidad espaæola, se encontr(cid:243) que 2/3 de los
 mismos pod(cid:23)an expresarse en inglØs con (cid:29)uidez
 a) (15puntos) Calcule un intervalo de con(cid:28)anza al 98% para estimar la proporci(cid:243)n de alumnos de esa
 universidad que pueden expresarse en inglØs con (cid:29)uidez (cid:190)Se podr(cid:23)a admitir a ese nivel de con(cid:28)anza
@@ -3937,29 +4134,8 @@ que la proporci(cid:243)n de alumnos de esa universidad que pueden expresarse en
 b) (025 puntos) Teniendo en cuenta el intervalo anterior, (cid:190)quØ error mÆximo se cometer(cid:23)a en dicha
 estimaci(cid:243)n?
 c) (05puntos)Sisemantienenlamismaproporci(cid:243)nmuestralylamismacon(cid:28)anza,(cid:190)cuÆntosalumnos
-como m(cid:23)nimo habr(cid:23)a de tener una muestra para que el error de estimaci(cid:243)n sea inferior al 2%?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_1,8,":25puntos
-a) 025 puntos por la media; 025 puntos por la desviaci(cid:243)n t(cid:237)pica; 025 puntos por el percentil; 075
-puntos por el intervalo
-b) 025 puntos por el percentil; 075 por el tamaæo de la muestra",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf
-2020,mates_ccss,modelo_1,8,"El tiempo de espera para ser atendido en un servicio hospitalario es una variable aleatoria que sigue una
-distribuci(cid:243)n Normal con desviaci(cid:243)n t(cid:237)pica de 2 meses Tomada una muestra al azar de 9 pacientes que
-han utilizado ese servicio, se han registrado los siguientes tiempos de espera en meses:
-5 37 43 36 56 4 10 14 60
-a) (15puntos)Determineunintervalodecon(cid:2)anzaal95%paraeltiempodeesperamediopoblacional
-b) (1 punto) Con un nivel de con(cid:2)anza del 97%, (cid:190)quØ tamaæo muestral m(cid:237)nimo se ha de tomar para
-que el error mÆximo cometido en la estimaci(cid:243)n del tiempo de espera medio poblacional no exceda
-de un mes?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_10.pdf
-2020,mates_ccss,modelo_1,8,"Una tienda de ropa quiere estudiar la aceptaci(cid:243)n de un nuevo sistema de pago a travØs del telØfono m(cid:243)vil
-Para ello realiza una encuesta entre 200 de sus clientes elegidos al azar, resultando que 150 de ellos s(cid:237)
-estar(cid:237)an dispuestos a usar el nuevo sistema de pago
-a) (15puntos) Determine un intervalo de con(cid:2)anza al 97% para estimar la proporci(cid:243)n de clientes de
-esa tienda que estar(cid:237)an dispuestos a usar el nuevo sistema de pago
-b) (1punto) Mediante una nueva encuesta se quiere estimar la proporci(cid:243)n de clientes de esa tienda que
-usar(cid:237)an el nuevo sistema de pago, con un error mÆximo del 3% y un nivel de con(cid:2)anza del 94%
-Suponiendo que se mantiene la proporci(cid:243)n muestral del apartado anterior, (cid:190)a cuÆntos clientes como
-m(cid:237)nimo habr(cid:237)a que realizar la encuesta?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_11.pdf
-2020,mates_ccss,modelo_1,8,"LacantidaddecafØportazaquesuministraunamÆquinadecafØsigueunadistribuci(cid:243)nNormalconmedia
+como m(cid:23)nimo habr(cid:23)a de tener una muestra para que el error de estimaci(cid:243)n sea inferior al 2%?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
+2020,mates_ccss,modelo_6,8,"LacantidaddecafØportazaquesuministraunamÆquinadecafØsigueunadistribuci(cid:243)nNormalconmedia
 desconocida y desviaci(cid:243)n t(cid:237)pica 0 cm3 En una muestra de 45 tazas suministradas por esa mÆquina, se
 ha medido un total de 5400 cm3 de cafØ
 a) (05 puntos) Calcule el estimador puntual para la cantidad media de cafØ por taza que suministra
@@ -3967,382 +4143,7 @@ la mÆquina
 b) (1punto) Calcule un intervalo de con(cid:2)anza al 97% para estimar la cantidad media de cafØ por taza
 que suministra la mÆquina
 c) (1punto) Calcule, con el mismo nivel de con(cid:2)anza, el tamaæo muestral m(cid:237)nimo que se ha de tomar
-para que, al estimar la cantidad media de cafØ por taza, el error cometido sea inferior a 02 cm3",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_12.pdf
-2020,mates_ccss,modelo_2,1,":25puntos
-05 puntos por el planteamiento; 08 por el recinto; 06 puntos por los vØrtices; 03 puntos por el
-cÆlculo de la soluci(cid:243)n (cid:243)ptima; 05 puntos por cada una de las dos œltimas preguntas",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,2,":5puntos
-a) 07 puntos
-b) 1 punto
-c) 08 puntos
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,3,":25puntos
-a) 12 puntos
-b) 05 puntos por la grÆ(cid:28)ca; 08 puntos por el cÆlculo del Ærea",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,4,":25puntos
-a) 05 puntos por la continuidad; 05 puntos por la derivabilidad
-b) 0 puntos por la monoton(cid:237)a; 06 puntos por la curvatura
-c) 025 puntos por cada una de las dos as(cid:237)ntotas
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,5,":2puntos
-a) 07 puntos
-b) 08 puntos
-c) 1 punto",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,6,":25puntos
-a) 15 puntos
-b) 1 punto
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,7,":25puntos
-a) 05 puntos
-b) 015 puntos por la media muestral; 025 puntos por el percentil; 06 puntos por el intervalo
-c) 1 punto",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_2,8,":25puntos
-a) 05 puntos
-b) 05 puntos
-c) 025 puntos por el percentil; 05 puntos por el error; 025 puntos por la respuesta a la pregunta
-realizada
-d) 05 puntos",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_2.pdf
-2020,mates_ccss,modelo_3,1,":25puntos
-a)  punto
-b) 075 puntos por cada matriz inc(cid:243)gnita",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,2,":5puntos
-a) 08 puntos por las restricciones; 0 puntos por la funci(cid:43)n objetivo
-b) 07 puntos por la regi(cid:43)n factible; 06 puntos por los vØrtices; 0 puntos por el valor m(cid:37)nimo y el
-punto en que se alcanza
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,3,":25puntos
-a) 05 por plantear el sistema de ecuaciones; 05 por la resoluci(cid:24)n
-b) 05 puntos por el estudio de la monoton(cid:27)a; 025 puntos por los extremos relativos
-c) 06 puntos por el cÆlculo del conjunto de primitivas; 015 puntos por el cÆlculo de la constante",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,4,":25puntos
-a) 06 puntos cada derivada
-b) 03 puntos por el cÆlculo de los puntos de corte; 1 punto por el cÆlculo del Ærea
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,5,":2puntos
-a) 06 puntos
-b) 06 puntos
-c) 06 puntos
-d) 07 puntos",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,6,":25puntos
-a) 1 punto
-b) 075 puntos
-c) 075 puntos
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,7,":25puntos
-a) 025 puntos por la media; 025 puntos por la desviaci(cid:243)n t(cid:23)pica; 025 puntos por el percentil; 05
-puntos por el intervalo
-b) 025 puntos por el percentil; 05 por el error",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_3,8,":25puntos
-a) 025 puntos por el percentil; 075 por el tamaæo de la muestra
-b) 05 puntos
-c) 025 puntos por la expresi(cid:243)n de la probabilidad; 075 puntos por el cÆlculo de la probabilidad",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf
-2020,mates_ccss,modelo_4,1,":25puntos
-05porelplanteamiento;puntoporelrecinto;06puntosporlosvØrtices;04puntosporelcÆlculo
-de la soluci(cid:243)n (cid:243)ptima",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,2,":5puntos
-a) 075 puntos
-b) 075 puntos
-c) 1 punto
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,3,":25puntos
-a) 06 por cada derivada
-b) 05 puntos por cada recta tangente; 0 puntos por el cÆlculo del punto de corte",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,4,":25puntos
-a) 075 puntos por la continuidad; 075 puntos por la derivabilidad
-b) 05 puntos
-c) 05 puntos
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,5,":2puntos
-a) 1 puntos
-b) 1 punto",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,6,":25puntos
-a) 1 punto
-b) 1 punto
-c) 05 puntos
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,7,":25puntos
-a) 05 puntos por la media; 05 puntos por el error
-b) 05 puntos
-c) 025 puntos por el percentil; 05 puntos por el tamaæo muestral",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_4,8,":25puntos
-a) 025 por la media muestral; 025 puntos por el percentil; 1 punto por el intervalo
-b) 025 puntos por el percentil; 075 puntos por el tamaæo muestral",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf
-2020,mates_ccss,modelo_5,1,":25puntos
-05 puntos por el planteamiento; 08 puntos por el recinto; 07 puntos por los vØrtices; 05 puntos
-por el cÆlculo del mÆximo y su valor",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,2,":5puntos
-a) 01puntosporelrazonamientodecadaunadelascuatrooperaciones;0porindicarladimensi(cid:43)n
-de cada matriz cuando es posible
-b) 07 puntos
-c) 1 punto
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,3,":25puntos
-a) 06 por la continuidad; 06 por la derivabilidad
-b) 07 puntos
-c) 0 puntos por la ecuaci(cid:24)n de cada as(cid:27)ntota",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,4,":25puntos
-a) 075 puntos
-b) 1 punto por el cÆlculo del conjunto de primitivas; 05 puntos por el cÆlculo de la constante
-c) 025 puntos
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,5,":2puntos
-a) 0 puntos
-b) 0 puntos cada probabilidad",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,6,":25puntos
-a) 125 puntos
-b) 125 puntos
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,7,":25puntos
-a) 025 puntos por el percentil; 025 por la media; 025 puntos por la desviaci(cid:243)n t(cid:23)pica; 05 por el
-cÆlculo del intervalo
-b) 025 puntos por el percentil; 05 por el tamaæo de la muestra; 025 puntos por el razonamiento
-correcto a la pregunta formulada",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_5,8,":25puntos
-a) 025 por la proporci(cid:243)n muestral; 025 puntos por el percentil; 1 punto por el intervalo
-b) 025 puntos por el percentil; 075 por el tamaæo de la muestra",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_5.pdf
-2020,mates_ccss,modelo_6,1,":25puntos
-a) 08 puntos
-b) 7 puntos",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,2,":5puntos
-a) 07 puntos por la regi(cid:43)n; 08 puntos por los vØrtices 
-b) 05 puntos
-c) 05 puntos por el m(cid:37)nimo; 05 puntos por el mÆximo
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,3,":25puntos
-a) 075 puntos
-b) 075 puntos por la monoton(cid:27)a; 025 puntos por el estudio de los extremos
-c) 05 puntos por determinar la funci(cid:24)n; 025 puntos por la grÆ(cid:28)ca",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,4,":25puntos
-a) 05 puntos por la continuidad; 05 puntos por la derivabilidad
-b) 05 puntos
-c) 05 puntos por la grÆ(cid:28)ca; 05 puntos por el Ærea
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,5,":2puntos
-a) 1 puntos
-b) 1 punto",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,6,":25puntos
-a) 1 punto
-b) 075 puntos
-c) 075 puntos
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,7,":25puntos
-a) 025 por la proporci(cid:243)n muestral; 025 puntos por el percentil; 05 puntos por el intervalo; 025
-puntos por la respuesta correcta y razonada a la pregunta formulada
-b) 025 puntos
-c) 05 puntos por el tamaæo muestral",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_6,8,":25puntos
-a) 05 puntos
-b) 025 puntos por el percentil; 075 puntos por el intervalo
-c) 1 punto por el tamaæo de la muestra",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
-2020,mates_ccss,modelo_7,1,"Tres institutos piden presupuesto de alojamiento en Roma en dos agencias de viajes, que les dan el precio
-por noche segœn tipo de habitaci(cid:243)n: individual, doble y triple
-La primera agencia ofrece los siguientes precios: individual a 65 euros, doble a 85 euros y triple a 04
-euros La segunda agencia oferta la individual a 78 euros, la doble a 83 euros y la triple a 06 euros
-El primer instituto necesita tres habitaciones individuales, quince dobles y dos triples, el segundo dos
-individuales, doce dobles y cinco triples y el tercer instituto una individual, diecisØis dobles y siete triples
-a) (punto) Exprese, mediante una matriz A, los precios de las dos agencias segœn tipo de habitaci(cid:243)n
-y con otra matriz D la demanda de los tres institutos
-b) ( punto) Mediante operaciones con las matrices anteriores, calcule el precio por noche que cada
-agencia facilita a los distintos institutos por el total de habitaciones solicitadas (cid:90)QuØ agencia le
-interesar(cid:237)a a cada instituto?
-c) (05puntos) (cid:90)Existe la inversa de la matriz D? (cid:90)Y de la matriz A? Justi(cid:28)que las respuestas",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,2,"a) (175puntos) Represente la regi(cid:43)n factible de(cid:8)nida por las siguientes inecuaciones y determine sus
-vØrtices:
-x+y ≤ 13 x−y ≤ 4 x−y ≥ −7 x+y ≥ 5
-b) (075 puntos) Calcule los valores mÆximo y m(cid:37)nimo de la funci(cid:43)n objetivo F(x,y) = x+y en la
-regi(cid:43)n anterior y determine los puntos en los que se alcanzan
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,3," a
- 2+ si x < 0
- x−1
-Se considera la funci(cid:24)n f(x) =
-
- a+bex si x ≥ 0
-a) (125puntos) Calcule los valores a y b para que la funci(cid:24)n sea continua y derivable en su dominio
-b) (075 puntos) Para a = 2 y b = −2, estudie la monoton(cid:27)a de la funci(cid:24)n f y calcule sus extremos
-relativos
-c) (05puntos) Para a = 2 y b = −2, determine las ecuaciones de las as(cid:27)ntotas de f, si existen",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,4," −x+2 si x ≤ 2
-
-
-
-
-
-Se considera la funci(cid:23)n f(x) = −x2+6x−8 si 2 < x < 
-
-  x−3
-
- si x ≥ 
-x
-a) (125puntos) Estudie la continuidad y derivabilidad de f en su dominio
-b) (075puntos) Determine los intervalos de crecimiento y decrecimiento de la funci(cid:23)n f
-(cid:90) 3
-c) (05puntos) Calcule f(x)dx
-2
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,5,"Una urna contiene 6 bolas rojas y 4 azules Se extrae una bola al azar y se reemplaza por seis bolas del
-otro color A continuaci(cid:243)n, se vuelve a extraer una segunda bola de la urna
-a) (1puntos) Calcule la probabilidad de que la segunda bola extra(cid:237)da sea roja
-b) (1punto) Si sabemos que la segunda bola extra(cid:237)da es azul, (cid:190)cuÆl es la probabilidad de que tambiØn
-lo haya sido la primera?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,6,"Una empresa fabrica dos tipos de bombillas: una LED y otra hal(cid:243)gena Se sabe que un 5% de las LED
-y un 2% de las hal(cid:243)genas salen defectuosas Se elige al azar una bombilla de una caja que contiene 40
-bombillas LED y 10 hal(cid:243)genas
-a) (15puntos) Calcule la probabilidad de que la bombilla elegida no sea defectuosa
-b) (1punto) Calcule la probabilidad de que la bombilla elegida sea LED, sabiendo que es defectuosa
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,7,"a) (1punto) Una poblaci(cid:243)n de 25000 personas se ha dividido en cuatro estratos con tamaæos 15000,
-5000, 3000 y 2000 personas respectivamente En esa poblaci(cid:243)n se ha realizado un muestreo estra-
-ti(cid:28)cado con a(cid:28)jaci(cid:243)n proporcional, en el que se han elegido al azar 36 personas del tercer estrato
-Determine el tamaæo de la muestra total obtenida con este muestreo y su composici(cid:243)n
-b) (15 puntos) Dada la poblaci(cid:243)n P = {2,4,6}, construya todas las muestras posibles de tamaæo 2
-que se puedan formar mediante muestreo aleatorio simple y halle la desviaci(cid:243)n t(cid:23)pica de las medias
-muestrales obtenidas con todas esas muestras",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_7,8,"Se ha tomado una muestra de 16 pacientes tratados por un especialista y se ha observado que el tiempo
-de espera en su consulta, en minutos, ha sido de:
- 92 10 5 12 9 113 7 5 3 76 9 94 105 9 6
-Supongamos que el tiempo de espera en esta consulta se distribuye segœn una ley Normal de varianza 4
-y media desconocida
-a) (15 puntos) Halle un intervalo de con(cid:2)anza al 975% para estimar el tiempo medio de espera de
-los pacientes tratados por este especialista
-b) (1punto)(cid:190)CuÆldeber(cid:237)asereltamaæom(cid:237)nimodelamuestraparaasegurar,conunniveldecon(cid:2)anza
-del 90%, que el error cometido sea, a lo sumo, de 03 minutos?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_7.pdf
-2020,mates_ccss,modelo_8,1,"(25 puntos) Con el (cid:28)n de recaudar dinero para el viaje de (cid:28)n de curso, los alumnos de un instituto van
-a poner a la venta dos tipos de bolsas de merienda El primer tipo contendrÆ dos bocadillos, un refresco
-y una pieza de fruta y el segundo tipo tendrÆ un bocadillo, un refresco y dos piezas de fruta Por cada
-bolsa del primer tipo cobrarÆn 6 euros y por las del segundo tipo 5 euros Sabiendo que disponen de
-20 bocadillos, 70 refrescos y 0 piezas de fruta y que se tiene garantizada la venta de todas las bolsas,
-(cid:90)cuÆntas convendr(cid:237)a preparar de cada tipo para que la cantidad de dinero obtenida por su venta sea
-mÆxima y a cuÆnto asciende la misma?
-(cid:90)Es posible que vendan 40 bolsas de cada tipo? (cid:90)Hay alguna posibilidad de que el importe de las ventas
-sea de 40 euros?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,2,"   
- 1 −1 1 −1
-Se consideran las matrices A =  a −1 −1  y B =   0 
-3 0 −a 1 −
-a) (07puntos) Determine para quØ valores de a tiene inversa la matriz A
-b) (1punto) Para a = , calcule la matriz inversa de A
-c) (08puntos) Para a = 0, resuelva la ecuaci(cid:43)n matricial X·A−1−B·Bt = I 
-3
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,3,"a) (12 puntos) Se considera la funci(cid:24)n f(x) = ax2 +bx+ Calcule los valores a y b, sabiendo que
-la grÆ(cid:28)ca de f pasa por el punto (2,) y que la pendiente de la recta tangente a la grÆ(cid:28)ca de f en
-dicho punto es m = −2
-b) (1puntos) Represente grÆ(cid:28)camente la funci(cid:24)n g(x) = −x2+6x−5 y calcule el Ærea comprendida
-entre la grÆ(cid:28)ca de la funci(cid:24)n g, el eje de abscisas y las rectas x = 2 y x = 4",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,4," x2+x+1 si x ≤ 0
-
-
-Se considera la funci(cid:23)n f(x) =
-1
-  si x > 0
-1−x
-a) (1punto) Estudie la continuidad y derivabilidad de f en x = 0
-b) (1punto) Estudie la monoton(cid:237)a y curvatura de f en su dominio
-c) (05puntos) Calcule las ecuaciones de las as(cid:237)ntotas de f
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,5,"Se han mezclado 90 llaves electr(cid:243)nicas de apertura de un determinado garaje, con apariencia idØntica, de
-las cuales 60 funcionan correctamente y 30 no funcionan Se eligen al azar 2 de las 90 llaves
-a) (07puntos) (cid:190)CuÆl es la probabilidad de que las dos llaves elegidas abran la puerta del garaje?
-b) (08puntos) (cid:190)CuÆl es la probabilidad de poder abrir el garaje con alguna de ellas?
-c) (1punto) (cid:190)CuÆl es la probabilidad de que una de las llaves elegidas funcione correctamente y la otra
-no?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,6,"Una empresa almacena el mismo nœmero de latas de refresco de cola, naranja y lim(cid:243)n De las 30000 latas
-de refresco almacenadas, se sabe que 1800 latas de cola, 2400 de naranja y 3000 de lim(cid:243)n caducan en
-2021
-a) (15puntos) (cid:190)CuÆl es la probabilidad de que una lata elegida al azar caduque en 2021?
-b) (1 punto) Si se ha elegido al azar una lata que no caduca en 2021, (cid:190)cuÆl es la probabilidad de que
-sea de cola?
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,7,"El precio de venta al pœblico del kilogramo de frambuesas sigue una ley Normal de media desconocida
-y varianza 9 En una localidad se eligen 10 comercios de manera aleatoria, obteniØndose los siguientes
-precios en euros:
-123 10 91 11 105 118 99 115 109 13
-a) (05puntos) (cid:190)QuØ distribuci(cid:243)n siguen las medias de las muestras de tamaæo 10?
-b) (1punto) Con los datos obtenidos de la muestra, determine un intervalo de con(cid:28)anza al 9% para
-el precio medio del kilogramo de frambuesas
-c) (1 punto) Con el mismo nivel de con(cid:28)anza, calcule el tamaæo m(cid:23)nimo que debe tener una muestra
-para que el error cometido al estimar el precio medio del kilogramo de frambuesas sea menor a 15
-euros",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_8,8,"Se sabe que la longitud, en cent(cid:237)metros, de una especie de estrella de mar en una determinada zona sigue
-una ley Normal con desviaci(cid:243)n t(cid:237)pica 3 Para estimar la longitud media de esa especie de estrella de mar,
-se extrae una muestra de tamaæo 36 y se obtiene el intervalo de con(cid:2)anza (604, ) al 95% Se pide:
-a) (05puntos) Calcule la media muestral
-b) (05puntos) Calcule el error de estimaci(cid:243)n mÆximo cometido
-c) (1 punto) Si aumentamos el tamaæo muestral a 49, (cid:190)quØ efecto produce sobre el error mÆximo
-cometido? Calcule este error
-d) (05puntos) Si aumentamos el nivel de con(cid:2)anza, (cid:190)quØ efecto produce sobre el error de estimaci(cid:243)n
-mÆximo? Justi(cid:2)que la respuesta",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_8.pdf
-2020,mates_ccss,modelo_9,1,"Sean A, B, X, Y matrices invertibles que veri(cid:28)can A·X = B y B·Y = A
-a) (punto) Compruebe que Y− = X
-(cid:8) (cid:9) (cid:8) (cid:9)
- 2 2 
-b) (5puntos) Para A = y B = , halle X e Y
- 3 0 −",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,2,"a) (1 punto) Una fÆbrica de electrodomØsticos dispone de dos cadenas de montaje En una hora de
-trabajo, la cadena A produce 10 lavadoras y 5 frigor(cid:37)(cid:8)cos, mientras que la cadena B produce 7
-lavadoras y 6 frigor(cid:37)(cid:8)cos El coste de cada hora de trabajo en las cadenas A y B es de 1 00 y
-1500 euros, respectivamente La cadena A puede funcionar, como mÆximo, el doble de horas que la
-cadena B Si deben producir como m(cid:37)nimo 400 lavadoras y 80 frigor(cid:37)(cid:8)cos, formule, sin resolver, el
-problema que permite obtener las horas de funcionamiento de las cadenas A y B para minimizar el
-coste de producci(cid:43)n de esos electrodomØsticos
-b) (15puntos) Represente el recinto de(cid:8)nido por las siguientes inecuaciones y calcule sus vØrtices:
-x+y ≥ 7 4x−y ≥ 1 x−y ≤ 4 3x+y ≤ 0 x ≥ 0 y ≥ 0
-Obtenga el valor m(cid:37)nimo de la funci(cid:43)n F(x,y) = x+y en el recinto anterior, as(cid:37) como el punto en
-el que se alcanza
-BLOQUEB",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,3,"Se considera la funci(cid:24)n f(x) = ax+bx+4, con a y b nœmeros reales
-a) (1puntos) Determine los valores a y b para que f tenga un extremo relativo en el punto (2, 6)
-b) (075puntos) Para a = 4 y b = −, estudie la monoton(cid:27)a de f y determine sus extremos relativos
-c) (075puntos) Para a = 4 y b = −, calcule la funci(cid:24)n F(x) que veri(cid:28)ca F(cid:48)(x) = f(x) y F(2) = 10",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,4,"a) (12puntos) Calcule la derivada de las siguientes funciones:
-ln(x3−5x)
-f(x) = (−5+x2)2·e3x g(x) =
-1−x2
-b) (13 puntos) Calcule el Ærea del recinto acotado por la grÆ(cid:28)ca de h(x) = −x2 +2x+3 y el eje de
-abscisas
-BLOQUEC",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,5,"A 120 estudiantes se les ha recomendado la lectura de dos libros Se sabe que 46 de ellos han le(cid:237)do el
-primer libro recomendado, 34 el segundo y 16 estudiantes han le(cid:237)do ambos libros Se elige un estudiante
-al azar
-a) (06puntos) Calcule la probabilidad de que haya le(cid:237)do alguno de los dos libros
-b) (06puntos) Calcule la probabilidad de que no haya le(cid:237)do ninguno de los dos libros
-c) (06puntos) Calcule la probabilidad de que solamente haya le(cid:237)do el primer libro
-d) (07puntos) Calcule la probabilidad de que haya le(cid:237)do el primer libro, si se sabe que no ha le(cid:237)do el
-segundo",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,6,"Las bicicletas de alquiler de una ciudad se clasi(cid:28)can por su calidad: buena, media y mala El 30% de
-dichas bicicletas son gestionadas por una empresa E y el resto por una empresa E  De las bicicletas de
-1 2
-la empresa E , el 80% son de buena calidad, el 5% de calidad media y el resto de mala calidad De las
-1
-bicicletas de la empresa E se sabe que el 0% son de buena calidad, pero se desconocen los porcentajes
-2
-de bicicletas de calidad media y calidad mala Se elige al azar una bicicleta de alquiler de esa ciudad
-a) (1punto) Calcule la probabilidad de que sea de buena calidad
-b) (075puntos) Calcule la probabilidad de que sea de la empresa E y de mala calidad
-1
-c) (075 puntos) Si se sabe que el porcentaje de bicicletas de alquiler de calidad media en toda la
-ciudad es del 19%, (cid:190)cuÆl es la probabilidad de que sea de calidad media, sabiendo que la bicicleta
-elegida es de la empresa E ?
-2
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,7,"La vida œtil, en aæos, de las lavadoras de un determinado modelo, se distribuye segœn una ley Normal de
-varianza 84 En una muestra de 12 lavadoras, la vida œtil en aæos ha sido:
-95 9 102 86 114 108 126 11 118 145 104 98
-a) (15 puntos) Con estos datos, determine un intervalo de con(cid:28)anza al 935% para estimar la vida
-œtil media de estas lavadoras
-b) (1punto) Calcule el error mÆximo que se puede cometer al estimarlavidaœtil media de estemodelo
-de lavadoras, si se toma una muestra de 50 lavadoras y asumimos un nivel de con(cid:28)anza del 99%",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
-2020,mates_ccss,modelo_9,8,"La renta anual de los hogares andaluces, en miles de euros, se distribuye segœn una ley Normal con
-desviaci(cid:243)n t(cid:237)pica 5 y media desconocida µ
-a) (1 punto) Si se desea que en el 99% de las posibles muestras del mismo tamaæo, elegidas de entre
-los hogares andaluces, la media muestral no di(cid:2)era de la renta media anual poblacional de dichos
-hogares en mÆs de una unidad, (cid:190)cuÆl debe ser el tamaæo m(cid:237)nimo de las muestras?
-b) (05 puntos) Si se consideran muestras de hogares andaluces de tamaæo 100, (cid:190)quØ distribuci(cid:243)n de
-probabilidad sigue la variable aleatoria (cid:16)Renta media anual muestral(cid:17)?
-c) (1 punto) Suponiendo que la renta media anual poblacional de los hogares andaluces es µ = 24,
-(cid:190)cuÆl es la probabilidad de que en una muestra de tamaæo 100 la renta media anual muestral sea
-superior a 25?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_9.pdf
+para que, al estimar la cantidad media de cafØ por taza, el error cometido sea inferior a 02 cm3",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf
 2021,mates_ccss,modelo_1,1,"(25 puntos) La Agencia Espacial Europea contarÆ con un presupuesto de 24 millones de euros para
 (cid:28)nanciar misiones sobre Observaci(cid:243)n de la Tierra y para (cid:28)nanciar programas de Transporte Espacial
 Cada misi(cid:243)n supone una inversi(cid:243)n de 200000 euros y cada programa, 00000 euros Teniendo en cuenta

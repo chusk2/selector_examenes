@@ -1,44 +1,38 @@
 {
     "bloque_a": {
         "default_topic": "programacion_lineal",
-        "other_topics_kw": {
-            "matrices": [
-                "matriz",
-                "matrices",
-                "matricial",
-                "determinante",
-                "traspuesta"
-            ],
-            "sistemas_ecuaciones": [
-                "sistema de ecuaciones",
-                "sistema lineal",
-                "compatible",
-                "gauss"
-            ]
-        }
+        "matrices": [
+            "matriz",
+            "matrices",
+            "matricial",
+            "determinante",
+            "traspuesta"
+        ],
+        "sistemas_ecuaciones": [
+            "sistema de ecuaciones",
+            "sistema lineal",
+            "compatible",
+            "gauss"
+        ]
     },
-    
-    "bloque_b" : {"default_topic" : "funciones"},
-
+    "bloque_b": {
+        "default_topic": "funciones"
+    },
     "bloque_c": {
         "default_topic": "probabilidad",
-        "other_topics_kw": {
-            "distribuciones": [
-                "binomial",
-                "distribucion normal",
-                "tipific",
-                "variable aleatoria"
-            ]
-        }
+        "distribuciones": [
+            "binomial",
+            "distribucion normal",
+            "tipific",
+            "variable aleatoria"
+        ]
     },
     "bloque_d": {
         "default_topic": "inferencia_estadistica",
-        "other_topics_kw": {
-            "contraste_hipotesis": [
-                "contraste",
-                "hipotesis",
-                "significacion"
-            ]
-        }
+        "contraste_hipotesis": [
+            "contraste",
+            "hipotesis",
+            "significacion"
+        ]
     }
 }

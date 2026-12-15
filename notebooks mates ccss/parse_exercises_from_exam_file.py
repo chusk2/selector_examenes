@@ -2,6 +2,7 @@ import re
 from pathlib import Path
 from math import ceil
 import pdfplumber
+import pandas as pd
 
 ROOT = Path("~/code/selector_examenes").expanduser()
 
@@ -138,3 +139,21 @@ def get_exercise_number(st, year):
     else:
         return st[0]
 
+
+def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
+    year, subject, exam = get_exam_information(file)
+    exam_text = extract_exercises_from_pdf(file)
+    exercises_list = []
+    for ex in split_exercises(exam_text, year):
+        exercise_number = get_exercise_number(ex, year)
+        statement = ex.replace(exercise_number, "").replace(".", "").strip()
+        exercises_list.append({
+            "year": year,
+            "subject" : subject,
+            "exam": exam,
+            "exercise_number": exercise_number,
+            "statement": statement,
+            "exam_file_path" : Path.relative_to(file, ROOT)
+        })
+            
+    return pd.DataFrame(exercises_list).sort_values(["year", "exam", "exercise_number"])
