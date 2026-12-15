@@ -1,7 +1,8 @@
 {
     "bloque_a": {
-        "default_topic": "programacion_lineal",
-        "other_topics_kw": {
+        "_nota": "Comprobar matrices antes que sistemas: un ejercicio de matrices puede mencionar un sistema, y uno de programacion lineal menciona el sistema de inecuaciones.",
+        "default": "programacion_lineal",
+        "other_topic_kw": {
             "matrices": [
                 "matriz",
                 "matrices",
@@ -17,40 +18,26 @@
             ]
         }
     },
-    "bloque_b": {
-        "default_topic" : "funciones"
-        },
     "bloque_c": {
-        "default_topic": "probabilidad",
-        "other_topics_kw": {
+        "_nota": "La condicionada suele ser un apartado dentro de un ejercicio de sucesos; valorar etiquetar ambos temas cuando aparece el discriminador.",
+        "default": "probabilidad",
+        "other_topic_kw": {
             "distribuciones": [
                 "binomial",
                 "distribucion normal",
                 "tipific",
                 "variable aleatoria"
-            ],
-            "probabilidad_condicionada": [
-                "sabiendo que",
-                "condicionada",
-                "bayes",
-                "probabilidad total",
-                "diagrama de arbol",
-                "tabla de contingencia"
             ]
         }
     },
     "bloque_d": {
-        "default_topic": "inferencia_estadistica",
-        "other_topics_kw": {
+        "_nota": "Comprobar contraste y muestreo antes que proporcion: un contraste sobre una proporcion contiene la palabra proporcion.",
+        "default": "inferencia_estadistica",
+        "other_topic_kw": {
             "contraste_hipotesis": [
                 "contraste",
                 "hipotesis",
                 "significacion"
-            ],
-            "muestreo": [
-                "muestreo",
-                "estratific",
-                "afijacion"
             ]
         }
     }
