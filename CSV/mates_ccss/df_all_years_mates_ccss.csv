@@ -5681,28 +5681,30 @@ que viajan en tren con su mascota
 b) (125 puntos) Manteniendo la misma proporción muestral y con un nivel de confianza del 95%, ¿cuántas
 personas que viajan en tren deberán seleccionarse aleatoriamente como mínimo para que la proporción muestral
 difiera de la proporción poblacional a lo sumo en un 2%?",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_1,1A,"Se considera la matriz 
-a) (175 puntos) Resuelva el sistema de ecuaciones matriciales:
+2025,mates_ccss,modelo_1,1.,"Se considera la matriz 
+a) (75 puntos) Resuelva el sistema de ecuaciones matriciales:
 b) (075 puntos) Halle el rango de las matrices y  ¿Son matrices invertibles?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_1,2A,"(25 puntos) Una empresa de catering dispone semanalmente de horas de cocina, horas de empaquetado y
+2025,mates_ccss,modelo_1,2.,"(5 puntos) Una empresa de catering dispone semanalmente de horas de cocina, horas de empaquetado y
 de almacenamiento en cámaras frigoríficas para elaborar dos tipos de menús: premium y estándar Ambos
 menús requieren tiempo, tanto de preparación como de empaquetado, y espacio de almacenamiento en frigoríficos
 Concretamente, el menú premium requiere de horas de cocina, horas de empaquetado y ocupa en
 frigoríficos Por su parte, el menú estándar requiere de horas de cocina, hora de empaquetado y ocupa
 en frigoríficos El beneficio obtenido por cada menú premium es de y por cada menú estándar es de
  La empresa sabe que venderá todos los menús producidos Determine cuántos menús de cada tipo deben
-elaborarse semanalmente para maximizar el beneficio total y a cuánto asciende este beneficio",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_1,3B,"a) (12 puntos) Se considera la función
+elaborarse semanalmente para maximizar el beneficio total y a cuánto asciende este beneficio
+BLOQUE B",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
+2025,mates_ccss,modelo_1,3.,"a) (12 puntos) Se considera la función
 siendo y números reales Determine los valores de y para que la función sea continua en su dominio
 b) (13 puntos) Represente el recinto acotado, limitado por la recta y la parábola 
 Calcule el área del recinto",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_1,4B,"El nivel de concentración de un alumno universitario durante un examen viene dado por la siguiente función:
+2025,mates_ccss,modelo_1,4.,"El nivel de concentración de un alumno universitario durante un examen viene dado por la siguiente función:
 donde es el tiempo en horas y números reales
 a) (125 puntos) ¿Con qué nivel de concentración el alumno comienza el examen? Determine los valores de y
 para que la función sea continua y derivable en 
 b) (125 puntos) Para y , esboce la gráfica de la función , estudiando previamente la monotonía
-y calculando en qué momentos se alcanzan los niveles máximo y mínimo de concentración",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_1,5C,"Un nuevo servicio de streaming utiliza un algoritmo para recomendar películas a sus usuarios en función de las
+y calculando en qué momentos se alcanzan los niveles máximo y mínimo de concentración
+BLOQUE C",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
+2025,mates_ccss,modelo_1,5.,"Un nuevo servicio de streaming utiliza un algoritmo para recomendar películas a sus usuarios en función de las
 películas vistas anteriormente Como la plataforma es de reciente creación, solo tiene disponibles tres géneros:
 ciencia ficción, terror y musicales El de las películas disponibles son de ciencia ficción, la cuarta parte son de
 terror y el resto musicales De las películas de ciencia ficción, el algoritmo hace una recomendación correcta en el
@@ -5712,8 +5714,9 @@ a) (125 puntos) ¿Cuál es la probabilidad de que el algoritmo haya hecho una re
 b) (075 puntos) Si no ha sido recomendada correctamente, ¿qué probabilidad hay de que la película sea de terror?
 c) (05 puntos) De las recomendaciones correctas del género de ciencia ficción, el usuario queda satisfecho con la
 elección de la película en el de las ocasiones ¿Qué probabilidad hay de que la película sea de ciencia ficción,
-esté recomendada correctamente y el usuario haya quedado satisfecho?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_1,6D,"El tiempo que tardan los usuarios de un sistema de salud en conseguir una cita en Atención Primaria sigue una
+esté recomendada correctamente y el usuario haya quedado satisfecho?
+BLOQUE D",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
+2025,mates_ccss,modelo_1,6.,"El tiempo que tardan los usuarios de un sistema de salud en conseguir una cita en Atención Primaria sigue una
 distribución Normal con media desconocida y desviación típica días
 a) (175 puntos) Elegidos al azar usuarios, se obtiene que el tiempo medio que tardan en obtener cita en
 Atención Primaria es de días Determine un intervalo de confianza para estimar la media poblacional, con un
@@ -5722,7 +5725,7 @@ La gerencia del sistema de salud asegura que el promedio de días para obtener u
 días Según el intervalo obtenido ¿podría asumirse la afirmación de la gerencia como posible?
 b) (075 puntos) ¿Cuántos usuarios como mínimo se deberían seleccionar en una nueva muestra para que, con un
 nivel de confianza del , el error máximo en el intervalo de la media poblacional sea de días",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_1,7D,"Se desea estimar la proporción de personas de una determinada localidad que se muestran favorables a la
+2025,mates_ccss,modelo_1,7.,"Se desea estimar la proporción de personas de una determinada localidad que se muestran favorables a la
 celebración de las fiestas locales durante el mes de mayo Para ello, se ha tomado una muestra aleatoria de
 personas resultando que de ellas están a favor
 a) (1 punto) Obtenga un intervalo de confianza, con un nivel de confianza del , para estimar la proporción
@@ -5732,19 +5735,20 @@ mínimo de personas que deberán seleccionarse aleatoriamente para que la propor
 difieran en más de un
 c) (05 puntos) Manteniendo el tamaño de la muestra y la proporción muestral, si se aumenta el nivel de confianza,
 razone cómo influye en el error máximo de estimación",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf
-2025,mates_ccss,modelo_2,1A,"En una empresa de diseño gráfico, tres personas empleadas, Ana, Bruno y Carla, trabajan en un proyecto conjunto
-a) (175 puntos) Se sabe que Ana ha dedicado un tercio del total de horas que ha necesitado el proyecto Además,
+2025,mates_ccss,modelo_2,1.,"En una empresa de diseño gráfico, tres personas empleadas, Ana, Bruno y Carla, trabajan en un proyecto conjunto
+a) (75 puntos) Se sabe que Ana ha dedicado un tercio del total de horas que ha necesitado el proyecto Además,
 la suma de las horas trabajadas por Ana y Bruno excede en horas a las que ha dedicado Carla, quien a su vez ha
 trabajado horas más que Bruno ¿Cuántas horas ha trabajado cada persona involucrada en el proyecto?
 b) (075 puntos) Si la empresa paga por cada hora de trabajo en el proyecto y de seguros sociales el
 del salario, ¿cuánto tiene que abonar la empresa para pagar los costes de este proyecto?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_2,2A,"(25 puntos) Una agricultora vende en su tienda online frutas y hortalizas envasándolas en cajas de dos tipos
+2025,mates_ccss,modelo_2,2.,"(5 puntos) Una agricultora vende en su tienda online frutas y hortalizas envasándolas en cajas de dos tipos
 diferentes La caja ""El regalo de la tierra"" la vende a y contiene de frutas y de hortalizas La
 caja ""El tesoro de la huerta"" contiene de frutas y de hortalizas y la vende a  La agricultora
 dispone semanalmente de de hortalizas y de frutas Debe vender al menos cajas de ""El regalo
 de la tierra"" y no menos de cajas de ""El tesoro de la huerta"" ¿Cuántas cajas de cada tipo debe vender a la
-semana para que el ingreso por la venta sea máximo? ¿A cuánto asciende este ingreso?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_2,3B,"Un grupo de emprendedores valora crear una empresa y, para ello, ha encargado un estudio de mercado en el que se
+semana para que el ingreso por la venta sea máximo? ¿A cuánto asciende este ingreso?
+BLOQUE B",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
+2025,mates_ccss,modelo_2,3.,"Un grupo de emprendedores valora crear una empresa y, para ello, ha encargado un estudio de mercado en el que se
 estima que los beneficios para los próximos años, en millones de euros, vendrán dados por la función:
 donde representa los años transcurridos desde la apertura de la empresa
 a) (05 puntos) ¿En qué intervalo de tiempo la empresa no tendrá beneficios?
@@ -5752,21 +5756,23 @@ b) (075 puntos) ¿En qué momento se alcanza el máximo beneficio y a cuánto as
 c) (075 puntos) ¿Cuánto tiempo ha de pasar para que la empresa obtenga un beneficio de ?
 d) (05 puntos) Si la función de beneficios se mantuviera y transcurrieran los años de manera indefinida, ¿A que
 valor tendería el beneficio de la empresa?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_2,4B,"Las ventas de un producto (en miles de euros), en los primeros años desde que se lanzó una campaña de
+2025,mates_ccss,modelo_2,4.,"Las ventas de un producto (en miles de euros), en los primeros años desde que se lanzó una campaña de
 publicidad, evolucionan de acuerdo con la siguiente función:
 siendo el tiempo transcurrido en años
 a) (125 puntos) Estudie el crecimiento y decrecimiento de las ventas a lo largo de los años Calcule los
 extremos
 b) (05 puntos) Represente gráficamente la función 
-c) (075 puntos) Calcule el área de la región limitada por la gráfica de , la recta y los ejes de coordenadas",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_2,5C,"En un estudio sobre la presencia de mujeres en las empresas tecnológicas se observa que el de los operarios,
+c) (075 puntos) Calcule el área de la región limitada por la gráfica de , la recta y los ejes de coordenadas
+BLOQUE C",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
+2025,mates_ccss,modelo_2,5.,"En un estudio sobre la presencia de mujeres en las empresas tecnológicas se observa que el de los operarios,
 el de los ingenieros y el de los directivos son mujeres Se sabe que en estas empresas el de las
 plantillas son directivos, el son ingenieros y el resto son operarios Se elige un trabajador al azar de una de
 estas empresas
 a) (1 punto) ¿Cuál es la probabilidad de que no sea un operario y sea mujer?
 b) (05 puntos) Si el trabajador elegido no es un operario, ¿cuál es la probabilidad de que sea mujer?
-c) (1 punto) Si el trabajador elegido es hombre, ¿a qué colectivo es más probable que pertenezca?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_2,6D,"Una industria conservera envasa latas de anchoas cuyo peso en gramos sigue una distribución Normal con media
+c) (1 punto) Si el trabajador elegido es hombre, ¿a qué colectivo es más probable que pertenezca?
+BLOQUE D",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
+2025,mates_ccss,modelo_2,6.,"Una industria conservera envasa latas de anchoas cuyo peso en gramos sigue una distribución Normal con media
 poblacional desconocida y desviación típica  Para estimar la media poblacional, se selecciona al azar una
 muestra de latas que dan un peso total de 
 a) (1 punto) Determine un intervalo de confianza, con un nivel de confianza del , para estimar el peso medio
@@ -5776,7 +5782,7 @@ el error máximo de estimación de la media poblacional sea menor que
 c) (05 puntos) Explique, razonadamente, el efecto que tendría sobre el error máximo de estimación un aumento
 del número de latas seleccionadas en la muestra, manteniendo el mismo nivel de confianza, y explique también qué
 ocurriría con dicho error si se aumentara el nivel de confianza manteniendo el mismo tamaño muestral",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_2,7D,"a) (125 puntos) Dada la población , calcule la varianza de la distribución de las medias
+2025,mates_ccss,modelo_2,7.,"a) (125 puntos) Dada la población , calcule la varianza de la distribución de las medias
 muestrales de tamaño obtenidas mediante muestreo aleatorio simple
 b) (125 puntos) Una empresa multinacional con empleados desea realizar un estudio sobre la brecha
 salarial de género en su organización La empresa está dividida en tres niveles jerárquicos, en los que se tiene
@@ -5785,7 +5791,7 @@ hombres, y el resto empleados de nivel operativo, de los que el 5 son mujeres Se
 muestra estratificada de empleados, manteniendo la proporción de cada nivel jerárquico y la distribución de
 género dentro de cada nivel ¿Cuántos empleados deben seleccionarse en cada nivel jerárquico? y dentro de cada
 uno, ¿cuántos hombres y cuántas mujeres deben seleccionarse?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf
-2025,mates_ccss,modelo_3,1A,"a) (175 puntos) En un festival gastronómico gaditano se han vendido entradas para tres eventos culinarios
+2025,mates_ccss,modelo_3,1.,"a) (75 puntos) En un festival gastronómico gaditano se han vendido entradas para tres eventos culinarios
 Concretamente, entradas para un taller de repostería, para una demostración de cocina gourmet y para
 una cata de vinos de la tierra de Cádiz El total recaudado por la venta de entradas ha sido de  Se sabe que
 el precio de entradas para el taller de repostería coincide con el coste de la suma de entradas para la cata de
@@ -5793,30 +5799,32 @@ vinos y entrada para la demostración de cocina gourmet Además, el coste de ent
 para la cata de vinos supera en al de entradas para la demostración de cocina gourmet ¿Cuánto cuesta la
 entrada de cada evento?
 b) (075 puntos) Dada la matriz , calcule el rango de y",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_3,2A,"(25 puntos) Un servicio técnico recibe un encargo para revisar lavadoras y frigoríficos de una empresa de
+2025,mates_ccss,modelo_3,2.,"(5 puntos) Un servicio técnico recibe un encargo para revisar lavadoras y frigoríficos de una empresa de
 apartahoteles La revisión de cada lavadora requiere minutos de trabajo, mientras que cada frigorífico requiere
 minutos El servicio técnico dispone de horas y minutos para hacer las revisiones Por política de
 empresa, no se aceptan encargos de más de lavadoras ni de más de frigoríficos Sabiendo que las revisiones
 se pagan a la hora, en ambos tipos de electrodomésticos, ¿cuántos electrodomésticos de cada clase debe
-revisar el servicio técnico para maximizar el ingreso con el encargo? ¿A cuánto asciende este ingreso máximo?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_3,3B,"a) (15 puntos) El índice de audiencia de un programa de radio se puede modelizar por una función del tipo:
+revisar el servicio técnico para maximizar el ingreso con el encargo? ¿A cuánto asciende este ingreso máximo?
+BLOQUE B",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
+2025,mates_ccss,modelo_3,3.,"a) (15 puntos) El índice de audiencia de un programa de radio se puede modelizar por una función del tipo:
 donde es el tiempo medido en minutos y 
 Se sabe que cuando comienza el programa el índice de audiencia es puntos y que a los minutos se alcanza el
 máximo índice de audiencia, que es puntos Determine y y represente gráficamente la función obtenida
 b) (1 punto) Calcule la derivada de las siguientes funciones:",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_3,4B,"Se considera la función
+2025,mates_ccss,modelo_3,4.,"Se considera la función
 a) (05 puntos) Estudie la continuidad y derivabilidad de en el punto de abscisa 
 b) (075 puntos) Calcule la ecuación de la recta tangente a la gráfica de la función con pendiente 
 c) (125 puntos) Represente la región del plano acotada superiormente por la gráfica de e inferiormente por el
-eje de abscisas Calcule el área de dicha región",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_3,5C,"Una encuesta realizada a personas que utilizan productos de cosmética arroja los siguientes datos: el de las
+eje de abscisas Calcule el área de dicha región
+BLOQUE C",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
+2025,mates_ccss,modelo_3,5.,"Una encuesta realizada a personas que utilizan productos de cosmética arroja los siguientes datos: el de las
 personas encuestadas son mujeres y, de estas, el utilizan cosmética natural Además, se sabe que el
 son hombres que no utilizan cosmética natural Se selecciona una de estas personas al azar
 a) (075 puntos) Calcule la probabilidad de que sea mujer o use cosmética natural
 b) (05 puntos) Calcule la probabilidad de que sea hombre y utilice cosmética natural
 c) (075 puntos) Sabiendo que no usa cosmética natural, calcule la probabilidad de que sea hombre
 d) (05 puntos) ¿Son sucesos incompatibles ""utilizar cosmética natural"" y ""ser mujer""? ¿Son independientes?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_3,6C,"Un tratamiento experimental para tratar una determinada intolerancia alimentaria mejora al 60% de los pacientes a
+2025,mates_ccss,modelo_3,6.,"Un tratamiento experimental para tratar una determinada intolerancia alimentaria mejora al 60% de los pacientes a
 los que se les suministra Cinco pacientes deciden someterse a dicho tratamiento
 a) (075 puntos) Indique la distribución que sigue la variable “número de pacientes de entre los 5 que mejoran con
 este tratamiento” ¿Cuál es la probabilidad de que mejoren cuatro pacientes gracias al tratamiento?
@@ -5824,8 +5832,9 @@ b) (075 puntos) Calcule la probabilidad de que al menos dos pacientes experiment
 tratamiento
 c) (05 puntos) ¿Cuántos pacientes se espera que mejoren al someterse a ese tratamiento?
 d) (05 puntos) ¿Cuántos pacientes deberían someterse al tratamiento para que el número esperado de pacientes
-que mejoren sea mayor o igual a 12?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_3,7D,"En un invernadero de Palos de la Frontera (Huelva), se cultivan fresas y frambuesas Se desea estimar la proporción
+que mejoren sea mayor o igual a 12?
+BLOQUE D",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
+2025,mates_ccss,modelo_3,7.,"En un invernadero de Palos de la Frontera (Huelva), se cultivan fresas y frambuesas Se desea estimar la proporción
 de fresas y frambuesas que se recolectan Para ello, se ha tomado una muestra aleatoria de , obteniéndose
 que de ellos son fresas y el resto frambuesas
 a) (15 puntos) Obtenga, con un nivel de confianza del , un intervalo para estimar la proporción de fresas
@@ -5833,24 +5842,26 @@ recolectadas en el invernadero y otro intervalo para estimar la proporción de f
 b) (1 punto) Con las proporciones muestrales iniciales y con un nivel de confianza del , ¿cuántos kilogramos
 de frutos deberían seleccionarse aleatoriamente como mínimo para que las proporciones muestrales difieran de las
 proporciones poblacionales a lo sumo en un ?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf
-2025,mates_ccss,modelo_4,1A,"a) (15 puntos) La suma de tres números naturales es ; al dividir el mayor entre el menor se obtiene de cociente
+2025,mates_ccss,modelo_4,1.,"a) (5 puntos) La suma de tres números naturales es ; al dividir el mayor entre el menor se obtiene de cociente
 y resto y al dividir el mayor entre el intermedio se obtiene de cociente y resto  Halle dichos números
 b) (1 punto) Dadas las matrices y , compruebe si la inversa de la suma de dichas
 matrices coincide con la suma de las inversas de cada una",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_4,2A,"(25 puntos) Un fabricante produce mensualmente dos tipos de abonos ecológicos, y , que vende en su
+2025,mates_ccss,modelo_4,2.,"(5 puntos) Un fabricante produce mensualmente dos tipos de abonos ecológicos, y , que vende en su
 totalidad, obteniendo unos beneficios de y euros por kilogramo ( ), respectivamente La producción de
 abono del tipo no puede superar los ; el doble de la producción de menos el triple de la producción de
 es a lo sumo  Además, la producción de más el doble de la producción de es como mucho de 
 Obtenga las cantidades que este fabricante debe producir de sendos abonos para obtener el máximo beneficio e
-indique el valor de este beneficio",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_4,3B,"El Cesio es un elemento radioactivo que se usa, entre otros, para tratamientos de radioterapia La cantidad (en
+indique el valor de este beneficio
+BLOQUE B",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
+2025,mates_ccss,modelo_4,3.,"El Cesio es un elemento radioactivo que se usa, entre otros, para tratamientos de radioterapia La cantidad (en
 ) de Cesio que queda en el lugar de almacenamiento, transcurrido un número de años , viene dada por la
 función:
 a) (05 puntos) Calcule los años que deben pasar para que la cantidad de Cesio que quede en el almacén sea la
 mitad de la que había al inicio
 b) (125 puntos) Calcule la ecuación de la recta tangente a la gráfica de la función , en el punto de abscisa 
-c) (075 puntos) Indique si la función tiene asíntotas horizontales y verticales En caso afirmativo, calcúlelas",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_4,4C,"Una empresa de tecnología fabrica tres modelos de teléfonos móviles: Básico, Intermedio y Premium Cada modelo
+c) (075 puntos) Indique si la función tiene asíntotas horizontales y verticales En caso afirmativo, calcúlelas
+BLOQUE C",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
+2025,mates_ccss,modelo_4,4.,"Una empresa de tecnología fabrica tres modelos de teléfonos móviles: Básico, Intermedio y Premium Cada modelo
 puede estar fabricado con uno de los siguientes tipos de pantalla: o  El de los móviles fabricados por esta
 empresa son del modelo Básico, el son del Intermedio y el resto son Premium Se sabe que el de los
 móviles fabricados del modelo Básico tienen una pantalla del tipo , mientras que en el modelo Premium solo un
@@ -5858,7 +5869,7 @@ dispone de esta pantalla Finalmente, el de los teléfonos producidos tienen pant
 selecciona un teléfono al azar de la línea de producción Determine la probabilidad de que:
 a) (15 puntos) Tenga una pantalla del tipo sabiendo que es del modelo Intermedio
 b) (1 punto) Sea del modelo Intermedio sabiendo que tiene pantalla del tipo",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_4,5C,"El de los estudiantes de danza de una localidad andaluza están matriculados en la escuela y el resto en la 
+2025,mates_ccss,modelo_4,5.,"El de los estudiantes de danza de una localidad andaluza están matriculados en la escuela y el resto en la 
 En estas escuelas se practica danza clásica y moderna y cada estudiante solo se puede matricular en una de estas
 dos especialidades De los matriculados en , el practica danza clásica y el resto danza moderna Se sabe
 también que el de los estudiantes de danza son de la escuela y practican danza clásica Elegido al azar un
@@ -5867,8 +5878,9 @@ a) (1 punto) Practique danza clásica
 b) (05 puntos) Practique danza moderna si es de la escuela 
 c) (05 puntos) Estudie en la escuela si resulta ser un estudiante de danza moderna
 d) (05 puntos) Sea de la escuela , practique danza clásica y realice un Máster, sabiendo que el de los
-estudiantes de danza clásica de la escuela realiza un Máster",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_4,6D,"Se selecciona una muestra aleatoria de familias a las que se les pregunta si tienen mascota, resultando que
+estudiantes de danza clásica de la escuela realiza un Máster
+BLOQUE D",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
+2025,mates_ccss,modelo_4,6.,"Se selecciona una muestra aleatoria de familias a las que se les pregunta si tienen mascota, resultando que
 de esas familias contestaron afirmativamente Con un nivel de confianza del ,
 a) (125 puntos) Obtenga el correspondiente intervalo de confianza para estimar la proporción poblacional de
 familias que tienen mascota ¿Puede suponerse que la mitad de las familias de esta población tiene mascota?
@@ -5876,7 +5888,7 @@ b) (075 puntos) ¿Qué tamaño muestral mínimo se debe tomar para que el error 
 sea ?
 c) (05 puntos) Explique razonadamente el efecto que tendría sobre la amplitud del intervalo de confianza de la
 proporción poblacional el aumento del tamaño de la muestra elegida",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_4,7D,"Se ha realizado un estudio para analizar el peso, en kilogramos, de las mochilas de los estudiantes de ESO de los
+2025,mates_ccss,modelo_4,7.,"Se ha realizado un estudio para analizar el peso, en kilogramos, de las mochilas de los estudiantes de ESO de los
 institutos de una localidad Para ello, se seleccionó una muestra aleatoria de mochilas, obteniéndose los
 siguientes datos:
 El peso de las mochilas se distribuye según una ley Normal de desviación típica y media desconocida
@@ -5887,7 +5899,7 @@ cometido al estimar el peso medio de estas mochilas sea inferior al ?
 c) (05 puntos) El peso medio de las mochilas de los estudiantes de ESO de esa localidad es de y tomando
 una muestra aleatoria de mochilas, ¿qué distribución sigue la variable que mide el peso medio de estas
 mochilas? ¿Cuál es la probabilidad de que el peso medio no supere los ?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf
-2025,mates_ccss,modelo_5,1A,"a) (175 puntos) Plantee y resuelva el siguiente problema de forma matricial:
+2025,mates_ccss,modelo_5,1.,"a) (75 puntos) Plantee y resuelva el siguiente problema de forma matricial:
 El gerente de una empresa de productos hospitalarios desea introducir un nuevo producto en el mercado nacional
 Para ello contrata a 3 vendedores que se han encargado de las zonas A, B y C del país, respectivamente El
 vendedor de la zona A ha trabajado 40 horas, ha realizado 10 demostraciones y 5 viajes para dicha promoción El
@@ -5899,8 +5911,9 @@ vendedor es menor de diez mil euros y del 18% en caso contrario, determine la ca
 vendedor
 −2 2 1
 b) (075 puntos) Sea 𝐴 = (cid:3437) 3 𝑎−1 2(cid:3441) ¿Para qué valores de 𝑎 es la matriz 𝐴 invertible?
-4 0 3",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_5,2B,"Un periódico digital ha publicado una noticia de última hora El número de personas que han visto la noticia 𝑡 horas
+4 0 3
+BLOQUE B",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
+2025,mates_ccss,modelo_5,2.,"Un periódico digital ha publicado una noticia de última hora El número de personas que han visto la noticia 𝑡 horas
 después de su lanzamiento viene modelado por la función:
 𝑁(𝑡) = 500 000∙(1−𝑒(cid:2879)(cid:2868)(cid:2870)(cid:3047)); 𝑡 >0
 a) (08 puntos) Estudie la monotonía y curvatura de la función 𝑁
@@ -5908,7 +5921,7 @@ b) (07 puntos) Represente gráficamente la función 𝑁 y describa su tendencia
 c) (05 puntos) ¿Cuánto tiempo ha debido de pasar para que la noticia haya sido vista por 450 000 personas?
 d) (05 puntos) La velocidad de difusión de la noticia (número de personas por hora que han visto la publicación)
 es 𝑁′(𝑡) ¿Qué conclusión se obtiene al comparar 𝑁′(𝑡) en los instantes 𝑡 = 1 y 𝑡 = 10?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_5,3B,"A un paciente con diabetes se le monitoriza durante un día completo, suministrándole un medicamento a mediodía
+2025,mates_ccss,modelo_5,3.,"A un paciente con diabetes se le monitoriza durante un día completo, suministrándole un medicamento a mediodía
 para observar su reacción La función que aproxima la cantidad de glucosa en sangre (𝑚𝑔⁄𝑑𝑙) del paciente, en cada
 instante 𝑡 (horas), es:
 5 𝑡(cid:2871)
@@ -5918,8 +5931,9 @@ instante 𝑡 (horas), es:
 a) (075 puntos) Halle en qué periodos de tiempo el nivel de glucosa va aumentando
 b) (1 punto) ¿En qué momentos del día el paciente tiene los niveles más alto y más bajo de glucosa en sangre y a
 cuánto ascienden?
-c) (075 puntos) ¿En qué momentos, después del mediodía, el paciente tiene 155𝑚𝑔⁄𝑑𝑙?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_5,4C,"En una casa con trastero viven tres personas y cada una tiene un llavero con las llaves de la casa El primer llavero
+c) (075 puntos) ¿En qué momentos, después del mediodía, el paciente tiene 155𝑚𝑔⁄𝑑𝑙?
+BLOQUE C",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
+2025,mates_ccss,modelo_5,4.,"En una casa con trastero viven tres personas y cada una tiene un llavero con las llaves de la casa El primer llavero
 contiene 7 llaves, el segundo 8 y el tercero 5 En cada uno de los llaveros hay una única llave que abre el trastero
 Otra persona necesita abrir el trastero y, para ello, selecciona un llavero al azar y, de este, elige una llave
 aleatoriamente e intenta abrirlo Calcule la probabilidad de que:
@@ -5927,7 +5941,7 @@ a) (1 punto) No haya acertado con la llave seleccionada
 b) (05 puntos) El llavero sea el tercero y la llave abra el trastero
 c) (05 puntos) Sabiendo que la llave elegida abre el trastero, esta pertenezca al primer o al tercer llavero
 d) (05 puntos) Si la llave no abre el trastero, esta no pertenezca al primer llavero",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_5,5C,"Una empresa de marketing ha lanzado una campaña publicitaria para promocionar un nuevo servicio de energía
+2025,mates_ccss,modelo_5,5.,"Una empresa de marketing ha lanzado una campaña publicitaria para promocionar un nuevo servicio de energía
 solar para hogares Según estudios previos, se estima que el 20% de las personas que ven el anuncio terminan
 contratando el servicio Para analizar más en profundidad la efectividad de la campaña, se seleccionan
 aleatoriamente a 20 personas que han visto el anuncio
@@ -5936,8 +5950,9 @@ b) (075 puntos) Determine la probabilidad de que al menos 2 personas contraten e
 c) (05 puntos) Determine el valor esperado del número de personas que contratarán el servicio de entre las
 seleccionadas
 d) (05 puntos) ¿Cuántas personas, de entre las que han visto el anuncio, se deberían seleccionar para que el
-número esperado de personas que contraten el servicio sea mayor o igual a 13?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_5,6D,"El tiempo de estudio semanal de los estudiantes andaluces, medido en horas, se distribuye según una ley Normal de
+número esperado de personas que contraten el servicio sea mayor o igual a 13?
+BLOQUE D",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
+2025,mates_ccss,modelo_5,6.,"El tiempo de estudio semanal de los estudiantes andaluces, medido en horas, se distribuye según una ley Normal de
 media desconocida y desviación típica 5 horas A partir de una muestra de 81 estudiantes se ha obtenido que el
 intervalo de confianza para la media poblacional es (10794,13206), con un nivel de confianza del 97%
 a) (05 puntos) Obtenga el tiempo medio de estudio de esa muestra de estudiantes
@@ -5948,7 +5963,7 @@ muestral, ha de reducirse o aumentarse el nivel de confianza
 d) (075 puntos) Si la media de la población es de 102 horas y sabiendo que la media muestral es de 12 horas,
 calcule el tamaño máximo de la muestra para obtener un intervalo de confianza que contenga la media poblacional,
 manteniendo el 97% de confianza",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_5,7D,"Los desajustes sobre el horario previsto de llegada de los trenes de alta velocidad, medidos en minutos, sigue una
+2025,mates_ccss,modelo_5,7.,"Los desajustes sobre el horario previsto de llegada de los trenes de alta velocidad, medidos en minutos, sigue una
 ley Normal con media 0 y desviación típica 22
 a) (05 puntos) Calcule el porcentaje de trenes que tienen un desajuste máximo de un minuto
 b) Elegidos al azar 15 trenes de alta velocidad, los desajustes han sido:
@@ -5960,7 +5975,7 @@ los datos obtenidos, ¿puede afirmarse que un tren tenga un retraso de 2 minutos
 b2) (075 puntos) Con un nivel de confianza del 98%, ¿cuántos trenes de alta velocidad deberían elegirse, como
 mínimo, para que la diferencia entre la media poblacional y su estimación muestral sea como máximo de 11
 minutos?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf
-2025,mates_ccss,modelo_6,1A,"a) (175 puntos) Un fabricante de paneles fotovoltaicos está analizando la eficiencia de tres modelos de placas (A,
+2025,mates_ccss,modelo_6,1.,"a) (75 puntos) Un fabricante de paneles fotovoltaicos está analizando la eficiencia de tres modelos de placas (A,
 B y C) En un día determinado se realizaron tres pruebas En la primera, utilizando placas del modelo A, placa
 del modelo B y placas del modelo C, se generó una potencia efectiva total de  En la segunda, al
 combinar placa del modelo A, placas del modelo B y placas del modelo C, se obtuvo una potencia efectiva
@@ -5969,92 +5984,93 @@ modelo C produjo una potencia efectiva total de  Exprese el problema en forma ma
 de la matriz del sistema, si se puede obtener la potencia efectiva que generó individualmente cada modelo de placa
 fotovoltaica En caso afirmativo, obtenga dichas potencias efectivas
 b) (075 puntos) Resuelva la ecuación matricial",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_6,2A,"(25 puntos) Un agricultor cultiva dos tipos de lechuga: iceberg y romana Por razones de demanda, en cada ciclo
+2025,mates_ccss,modelo_6,2.,"(5 puntos) Un agricultor cultiva dos tipos de lechuga: iceberg y romana Por razones de demanda, en cada ciclo
 de cultivo, la cantidad de iceberg debe ser al menos la mitad de la de romana, pero no puede superar las
 unidades Además, deben cultivarse en total entre y lechugas El cultivo de iceberg requiere litros de
 agua por unidad, mientras que el de romana necesita litros de agua por unidad ¿Cuántas unidades de cada tipo
-de lechuga deben cultivarse para minimizar el consumo total de agua?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_6,3B,"Trinidad, una persona ahorradora, deposita en un fondo de inversión y el capital final que obtiene cuando
+de lechuga deben cultivarse para minimizar el consumo total de agua?
+BLOQUE B",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
+2025,mates_ccss,modelo_6,3.,"Trinidad, una persona ahorradora, deposita en un fondo de inversión y el capital final que obtiene cuando
 transcurren años viene dado por la siguiente función:
 a) (075 puntos) ¿Cuánto tiempo debe mantener invertido el dinero si el capital final que se obtiene es de
 ?
 b) (05 puntos) Calcule los intereses que obtiene Trinidad entre el año y el año , si se conoce que los intereses
 que genera esta inversión entre el año y el año vienen dados por 
 c) (075 puntos) Estudie la continuidad y derivabilidad de la función 
-d) (05 puntos) Estudie la monotonía de la función y esboce su gráfica",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_6,4C,"En un determinado centro educativo, el del alumnado aprueba Historia, el aprueba Matemáticas y el
+d) (05 puntos) Estudie la monotonía de la función y esboce su gráfica
+BLOQUE C",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
+2025,mates_ccss,modelo_6,4.,"En un determinado centro educativo, el del alumnado aprueba Historia, el aprueba Matemáticas y el
 aprueba ambas asignaturas Si se elige un alumno al azar:
 a) (075 puntos) Halle la probabilidad de que apruebe solo una de las dos asignaturas
 b) (05 puntos) Halle la probabilidad de que no apruebe más de una asignatura
 c) (075 puntos) Halle la probabilidad de que apruebe Historia si ha suspendido Matemáticas
 d) (05 puntos) Determine si los sucesos ""Aprobar Matemáticas"" y ""Aprobar Historia"" son independientes ¿Son
 incompatibles?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_6,5C,"Los alumnos de un colegio de una localidad andaluza van a realizar una excursión a la estación de esquí de Sierra
+2025,mates_ccss,modelo_6,5.,"Los alumnos de un colegio de una localidad andaluza van a realizar una excursión a la estación de esquí de Sierra
 Nevada desplazándose en tres autobuses , y  En el autobús se desplazan cuatro novenos de los alumnos de
 la excursión, en el se desplaza la tercera parte y el resto van en el autobús  Se sabe que el de los alumnos
 que viajan en el autobús y el de los del autobús no sabe esquiar y todos los del autobús sí que saben
 esquiar Se escoge al azar a uno de los alumnos de la excursión Calcule la probabilidad de que:
 a) (1 punto) Sepa esquiar
 b) (075 puntos) Viaje en el autobús , si sabe esquiar
-c) (075 puntos) Sepa esquiar y no viaje en el autobús",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_6,6D,"A partir de un estudio muestral se sabe que, con un nivel de confianza del , la proporción de estudiantes de una
+c) (075 puntos) Sepa esquiar y no viaje en el autobús 
+BLOQUE D",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
+2025,mates_ccss,modelo_6,6.,"A partir de un estudio muestral se sabe que, con un nivel de confianza del , la proporción de estudiantes de una
 universidad que tienen carnet de conducir pertenece al intervalo
 a) (05 puntos) Calcule la proporción muestral de estudiantes que tienen carnet de conducir
 b) (05 puntos) Calcule el error máximo cometido en la estimación de la proporción poblacional
 c) (1 punto) Calcule el tamaño de la muestra seleccionada
 d) (05 puntos) Razone qué efecto producirá sobre la amplitud del intervalo un aumento del tamaño muestral",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2025,mates_ccss,modelo_6,7D,"El tiempo de adaptación a la guardería, en días, de los menores de dos años andaluces, sigue una distribución
+2025,mates_ccss,modelo_6,7.,"El tiempo de adaptación a la guardería, en días, de los menores de dos años andaluces, sigue una distribución
 Normal de media días y desviación típica días
 a) (125 puntos) Se toma una muestra aleatoria de menores de estas características ¿Qué distribución sigue la
 media muestral del tiempo de adaptación? ¿Cuál es la probabilidad de que el tiempo medio de adaptación de esta
 muestra supere los días?
 b) (125 puntos) ¿Qué porcentaje de muestras de tamaño nos proporcionará un tiempo medio de adaptación
 entre y días?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf
-2026,mates_ccss,modelo_1,1,"Elija solo uno de los apartados A) o B):
-A) Considere el sistema de ecuaciones lineales:
-a) (5 puntos) Clasifique el sistema de ecuaciones y, si es posible, resuélvalo
-b) (075 puntos) ¿Existe alguna solución donde la incógnita es el doble de ? En caso afirmativo, obténgala
-c) (075 puntos) Indique si existe alguna solución del sistema en la que  En caso afirmativo, obténgala
-B) Consideremos el recinto definido por las siguientes inecuaciones:
-a) (75 puntos) Represente gráficamente el recinto y calcule sus vértices
-b) (05 puntos) Indique razonadamente si los puntos y pertenecen al recinto
-c) (075 puntos) Obtenga el valor máximo y mínimo de la función objetivo en el
+2026,mates_ccss,modelo_1,1A,"Considere el sistema de ecuaciones lineales:
+a) Clasifique el sistema de ecuaciones y, si es posible, resuélvalo
+b) ¿Existe alguna solución donde la incógnita es el doble de ? En caso afirmativo, obténgala
+c) Indique si existe alguna solución del sistema en la que  En caso afirmativo, obténgala",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
+2026,mates_ccss,modelo_1,1B,"Consideremos el recinto definido por las siguientes inecuaciones:
+a) Represente gráficamente el recinto y calcule sus vértices
+b) Indique razonadamente si los puntos y pertenecen al recinto
+c) Obtenga el valor máximo y mínimo de la función objetivo en el
 recinto anterior, así como los puntos donde se alcanzan",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
-2026,mates_ccss,modelo_1,2,"Una nueva plataforma de streaming realiza una prueba de funcionamiento durante un trimestre (13 semanas) Se
+2026,mates_ccss,modelo_1,2A,"Una nueva plataforma de streaming realiza una prueba de funcionamiento durante un trimestre (13 semanas) Se
 estima que el índice de aceptación de esta plataforma evolucionará de acuerdo con la función
 siendo el tiempo transcurrido (en semanas) desde su inicio
-a) (075 puntos) Obtenga el intervalo en el que el índice va aumentando
-b) (075 puntos) ¿En cuántas semanas se obtendrá un índice de aceptación de ?
-c) (075 puntos) Calcule la tasa de crecimiento instantánea transcurridas semanas
-d) (075 puntos) ¿Es posible alcanzar un índice de aceptación de durante el trimestre?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
-2026,mates_ccss,modelo_1,3,"Sean y dos sucesos de un mismo espacio muestral que verifican:
+a) Obtenga el intervalo en el que el índice va aumentando
+b) ¿En cuántas semanas se obtendrá un índice de aceptación de ?
+c) Calcule la tasa de crecimiento instantánea transcurridas semanas
+d) ¿Es posible alcanzar un índice de aceptación de durante el trimestre?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
+2026,mates_ccss,modelo_1,3A,"Sean y dos sucesos de un mismo espacio muestral que verifican:
 - La probabilidad de que ocurra el suceso es 
 - La probabilidad de que no ocurra ninguno de los dos es 
 - La probabilidad de que ocurra el suceso sabiendo que ha ocurrido el suceso es 
-a) (075 puntos) Calcule la probabilidad de que ocurra alguno de los dos sucesos
-b) (05 puntos) Calcule la probabilidad de que ocurran los dos sucesos a la vez
-c) (05 puntos) Calcule la probabilidad de que ocurra uno y solo uno de los sucesos
-d) (025 puntos) ¿Son dependientes los sucesos y ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
-2026,mates_ccss,modelo_1,4,"Elija solo uno de los apartados A) o B):
-A) El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
+a) Calcule la probabilidad de que ocurra alguno de los dos sucesos
+b) Calcule la probabilidad de que ocurran los dos sucesos a la vez
+c) Calcule la probabilidad de que ocurra uno y solo uno de los sucesos
+d) ¿Son dependientes los sucesos y ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
+2026,mates_ccss,modelo_1,4A,"El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
 distribución Normal de media y desviación típica  La empresa clasifica un viaje como ""rápido"" si el autobús
 tarda menos de minutos en recorrer el trayecto
-a) (05 puntos) Calcule la probabilidad de que un viaje sea ""rápido""
-b) (075 puntos) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
+a) Calcule la probabilidad de que un viaje sea ""rápido""
+b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
 ""rápidos""
-c) (075 puntos) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
-""rápidos""
-B) Un estudio sobre la diabetes en analítica de sangre, determina que la cantidad de hemoglobina glicosilada en
+c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
+""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
+2026,mates_ccss,modelo_1,4B,"Un estudio sobre la diabetes en analítica de sangre, determina que la cantidad de hemoglobina glicosilada en
 sangre, en porcentaje, sigue una ley Normal de varianza  Se eligen de forma aleatoria analíticas de sangre
 y se anota la hemoglobina glicosilada, obteniéndose:
-a) (075 puntos) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la cantidad
+a) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la cantidad
 media de hemoglobina glicosilada poblacional
-b) (05 puntos) A la vista del intervalo obtenido, razone si se puede admitir que la cantidad media de
+b) A la vista del intervalo obtenido, razone si se puede admitir que la cantidad media de
 hemoglobina glicosilada poblacional es 
-c) (075 puntos) ¿Cuántas analíticas, como mínimo, tendrían que formar parte de la muestra seleccionada para
+c) ¿Cuántas analíticas, como mínimo, tendrían que formar parte de la muestra seleccionada para
 que, con un nivel de confianza del , el error cometido en la estimación de la cantidad media de
 hemoglobina glicosilada poblacional sea como máximo de ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf
-2026,mates_ccss,modelo_2,1,"(3 puntos) Una empresa comercializa dos especias a granel: orégano y pimienta Para elaborar un kilo de orégano
+2026,mates_ccss,modelo_2,1A,"Una empresa comercializa dos especias a granel: orégano y pimienta Para elaborar un kilo de orégano
 se requieren horas de secado y horas de envasado, mientras que para elaborar un kilo de pimienta se requieren
 hora de secado y horas de envasado La empresa dispone de un horno para secado que funciona horas al
 día de lunes a viernes Para el envasado hay empleados que trabajan horas a la semana como máximo cada
@@ -6063,252 +6079,241 @@ ambas especias El precio de venta del orégano es de el kilogramo y el de la pim
 Sabiendo que el coste de producción de cada kilogramo de orégano y pimienta es de y respectivamente,
 ¿cuántos kilogramos de cada especia deben producirse semanalmente para obtener el máximo beneficio? ¿Cuál
 sería dicho beneficio?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
-2026,mates_ccss,modelo_2,2,"Elija solo uno de los apartados A) o B):
-A) a) (1 punto) Calcule los valores de y para que la función
+2026,mates_ccss,modelo_2,2A,"a) Calcule los valores de y para que la función
 sea continua y derivable en 
-b) (15 puntos) Dada la función , calcule las asíntotas, los puntos de corte con los ejes, estudie
+b) Dada la función , calcule las asíntotas, los puntos de corte con los ejes, estudie
 la monotonía y esboce la gráfica de la función
-c) (075 puntos) Calcule el área del recinto acotado limitado por el eje de abscisas y la gráfica de la función
-
-B) Sea la función definida por
+c) Calcule el área del recinto acotado limitado por el eje de abscisas y la gráfica de la función",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
+2026,mates_ccss,modelo_2,2B,"Sea la función definida por
 siendo un número real
-a) (05 puntos) Determine el valor de para el que es continua en 
+a) Determine el valor de para el que es continua en 
 b) Para :
-i) (1 punto) Determine las ecuaciones de las asíntotas de , si existen
-ii) (15 puntos) Estudie la derivabilidad y monotonía de",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
-2026,mates_ccss,modelo_2,3,"Sean y dos sucesos de un mismo espacio muestral que verifican:
+i) Determine las ecuaciones de las asíntotas de , si existen
+ii) Estudie la derivabilidad y monotonía de",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
+2026,mates_ccss,modelo_2,3A,"Sean y dos sucesos de un mismo espacio muestral que verifican:
 - La probabilidad de que ocurra el suceso es 
 - La probabilidad de que ocurra y no ocurra es 
 - La probabilidad de que no ocurra ninguno de los dos es 
-a) (06 puntos) Calcule la probabilidad de que ocurran los dos sucesos a la vez
-b) (06 puntos) Calcule la probabilidad de que ocurra sabiendo que no ha ocurrido
-c) (04 puntos) Calcule la probabilidad de que ocurra uno y solo uno de los dos
-d) (04 puntos) ¿Son dependientes los sucesos y ? ¿Son incompatibles?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
-2026,mates_ccss,modelo_2,4,"Elija solo uno de los apartados A) o B):
-A) La probabilidad de que Paco gane un partido de bádminton es 
+a) Calcule la probabilidad de que ocurran los dos sucesos a la vez
+b) Calcule la probabilidad de que ocurra sabiendo que no ha ocurrido
+c) Calcule la probabilidad de que ocurra uno y solo uno de los dos
+d) ¿Son dependientes los sucesos y ? ¿Son incompatibles?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
+2026,mates_ccss,modelo_2,4A,"La probabilidad de que Paco gane un partido de bádminton es 
 a) En un torneo participan jugadores (incluido Paco) y cada jugador juega un partido con cada uno de los
 restantes jugadores Calcule la probabilidad de que Paco:
-i) (05 puntos) Gane exactamente partidos
-ii) (05 puntos) Gane como mucho partidos
-b) (1 punto) Si a lo largo de un año Paco juega partidos, ¿cuál es la probabilidad de que pierda más de
-pero menos de partidos ese año?
-B) Para estimar en Andalucía la proporción de personas que practican natación como hábito deportivo, se ha
+i) Gane exactamente partidos
+ii) Gane como mucho partidos
+b) Si a lo largo de un año Paco juega partidos, ¿cuál es la probabilidad de que pierda más de
+pero menos de partidos ese año?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
+2026,mates_ccss,modelo_2,4B,"Para estimar en Andalucía la proporción de personas que practican natación como hábito deportivo, se ha
 seleccionado una muestra de personas, de las que practican natación
-a) (075 puntos) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la
+a) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la
 proporción de personas que practican natación como hábito deportivo en Andalucía
-b) (05 puntos) A la vista del intervalo obtenido, razone si se puede admitir que en Andalucía el de las
+b) A la vista del intervalo obtenido, razone si se puede admitir que en Andalucía el de las
 personas practican natación como hábito deportivo
-c) (075 puntos) Si mantenemos la misma proporción muestral, ¿cuántas personas, como mínimo, tendrían que
+c) Si mantenemos la misma proporción muestral, ¿cuántas personas, como mínimo, tendrían que
 formar parte de la muestra seleccionada para que, con un nivel de confianza del , el error cometido en la
 estimación de la proporción poblacional de quienes practican natación como hábito deportivo en Andalucía
 fuese como máximo del ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf
-2026,mates_ccss,modelo_3,1,"2 𝑚 0  0 2 3
-Se consideran las matrices 𝐴 = (− 𝑚 2), 𝐵 = (0  ), 𝐶 = (  )
-0 𝑚   0  −
-a) (075 puntos) Calcule los valores de 𝑚 para que el rango de la matriz 𝐴 sea 3
-b) (75 puntos) Para 𝑚 = , resuelva la ecuación matricial 𝐴𝑡 ∙𝑋−𝐵2 = 2∙𝑋
-c) (05 puntos) ¿Es posible encontrar una matriz 𝐷 que satisfaga 𝐶𝑡 ·𝐴 = 𝐵·𝐷?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
-2026,mates_ccss,modelo_3,2,"Elija solo uno de los apartados A) o B):
-A) Los ingresos (en miles de euros) de una empresa que opera en mercados financieros en los últimos años vienen
+2026,mates_ccss,modelo_3,1A,"2 𝑚 0 1 0 2 3
+Se consideran las matrices 𝐴 = (−1 𝑚 2), 𝐵 = (0 1 1), 𝐶 = ( 1 )
+0 𝑚 1 1 0 1 −1
+a) Calcule los valores de 𝑚 para que el rango de la matriz 𝐴 sea 3
+b) Para 𝑚 = 1, resuelva la ecuación matricial 𝐴𝑡 ∙𝑋−𝐵2 = 2∙𝑋
+c) ¿Es posible encontrar una matriz 𝐷 que satisfaga 𝐶𝑡 ·𝐴 = 𝐵·𝐷?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
+2026,mates_ccss,modelo_3,2A,"Los ingresos (en miles de euros) de una empresa que opera en mercados financieros en los últimos años vienen
 dados por la función
-1
-𝑓(𝑡) = −𝑡3 + 𝑡 −30𝑡+80; 1 ≤ 𝑡 ≤ 6
-
+21
+𝑓(𝑡) = −𝑡3 + 𝑡2 −30𝑡+80; 1 ≤ 𝑡 ≤ 6
+2
 siendo 𝑡 el tiempo medido en años
-a) (075 puntos) Determine los intervalos de tiempo en los que los ingresos aumentaron y los intervalos en los
+a) Determine los intervalos de tiempo en los que los ingresos aumentaron y los intervalos en los
 que disminuyeron
-b) (075 puntos) Calcule los momentos en los que la empresa obtuvo el mayor y el menor ingreso, así como los
+b) Calcule los momentos en los que la empresa obtuvo el mayor y el menor ingreso, así como los
 valores correspondientes
-c) (15 puntos) Estudie la evolución de los ingresos de la empresa, obteniendo sus puntos de inflexión,
-realizando su gráfica e interpretándola
-B) El coste en euros de producción de 𝑥 toneladas de un determinado producto en una factoría es
-𝐶(𝑥) = 0𝑥 +40𝑥 +5000
+c) Estudie la evolución de los ingresos de la empresa, obteniendo sus puntos de inflexión,
+realizando su gráfica e interpretándola",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
+2026,mates_ccss,modelo_3,2B,"El coste en euros de producción de 𝑥 toneladas de un determinado producto en una factoría es
+𝐶(𝑥) = 02𝑥2 +40𝑥 +5000
 El ingreso por venta es de 150 euros por tonelada Se vende todo lo que se produce
-a) (05 puntos) Calcule la función 𝐵(𝑥) que expresa el beneficio obtenido al vender 𝑥 toneladas del producto
-b) (1 punto) Halle la cantidad de toneladas de producto que debe venderse para maximizar el beneficio Obtenga
+a) Calcule la función 𝐵(𝑥) que expresa el beneficio obtenido al vender 𝑥 toneladas del producto
+b) Halle la cantidad de toneladas de producto que debe venderse para maximizar el beneficio Obtenga
 dicho beneficio
-c) (15 puntos) Obtenga el beneficio cuando no hay producción y calcule para qué valores de la producción el
+c) Obtenga el beneficio cuando no hay producción y calcule para qué valores de la producción el
 beneficio es positivo ¿Para qué producción se obtiene un beneficio de 4000€?
-d) (05 puntos) Estudie cuándo los beneficios van aumentando y cuándo van disminuyendo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
-2026,mates_ccss,modelo_3,3,"Elija solo uno de los apartados A) o B):
-A) Una urna contiene bolas de tres colores, siendo el 0% rojas, el 20% blancas y el resto azules Algunas bolas
+d) Estudie cuándo los beneficios van aumentando y cuándo van disminuyendo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
+2026,mates_ccss,modelo_3,3A,"Una urna contiene bolas de tres colores, siendo el 30% rojas, el 20% blancas y el resto azules Algunas bolas
 están premiadas: de cada 4 bolas rojas 1 contiene un premio de 20 €; de cada 2 bolas blancas 1 contiene un
-premio de 10 €; todas las bolas azules tienen premio (de cada  bolas azules 2 contienen un premio de 20 € y el
+premio de 10 €; todas las bolas azules tienen premio (de cada 3 bolas azules 2 contienen un premio de 20 € y el
 resto contiene un premio de 10 €) Si se extrae una bola al azar, calcule la probabilidad de que:
-a) (075 puntos) La bola contenga 20 € de premio
-b) (05 puntos) La bola sea blanca o no contenga premio
-c) (075 puntos) La bola no contenga premio, sabiendo que no es azul
-B) Con el propósito de estudiar el precio medio del litro de gasoil en una provincia andaluza un determinado día, se
+a) La bola contenga 20 € de premio
+b) La bola sea blanca o no contenga premio
+c) La bola no contenga premio, sabiendo que no es azul",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
+2026,mates_ccss,modelo_3,3B,"Con el propósito de estudiar el precio medio del litro de gasoil en una provincia andaluza un determinado día, se
 seleccionan al azar 16 estaciones de servicio, obteniéndose que el precio medio del litro de gasoil es 1458 € Se
 sabe que el precio del litro de gasoil en esa provincia sigue una distribución Normal de media desconocida y
 desviación típica 008 €
-a) (1 punto) Calcule un intervalo con un nivel de confianza del 975% para estimar el precio medio del litro de
+a) Calcule un intervalo con un nivel de confianza del 975% para estimar el precio medio del litro de
 gasoil en dicha provincia ¿Qué error máximo de estimación se obtiene?
-b) (1 punto) Suponiendo que el precio medio del litro de gasoil en esa provincia es de 144 € y considerando
+b) Suponiendo que el precio medio del litro de gasoil en esa provincia es de 144 € y considerando
 muestras aleatorias de 7 estaciones de servicio, ¿qué distribución de probabilidad sigue la variable aleatoria
 precio medio muestral del litro de gasoil? ¿Cuál es la probabilidad de que el precio medio muestral del litro de
-gasoil en esa provincia esté comprendido entre 18 € y 1452 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
-2026,mates_ccss,modelo_3,4,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
+gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
+2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
 𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
 a) Calcule la probabilidad de que:
-i) (075 puntos) Suceda al menos uno de ellos
-ii) (05 puntos) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
+i) Suceda al menos uno de ellos
+ii) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
 b) Se realiza este experimento aleatorio 11 veces, calcule:
-i) (05 puntos) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
-ii) (025 puntos) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
-2026,mates_ccss,modelo_4,1,"Elija solo uno de los apartados A) o B):
-A) Se consideran las matrices , siendo un número
+i) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
+ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf
+2026,mates_ccss,modelo_4,1A,"Se consideran las matrices , siendo un número
 real
-a) (075 puntos) Halle los valores de para que el rango de sea 
-b) (025 puntos) Calcule los valores de para los que no tiene inversa
-c) (25 puntos) Para , calcule y resuelva la ecuación 
-d) (075 puntos) Para , clasifique el sistema atendiendo al número de soluciones que tiene
-B) Se considera la función cuando pertenece a la región factible delimitada por las
+a) Halle los valores de para que el rango de sea 
+b) Calcule los valores de para los que no tiene inversa
+c) Para , calcule y resuelva la ecuación 
+d) Para , clasifique el sistema atendiendo al número de soluciones que tiene",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf
+2026,mates_ccss,modelo_4,1B,"Se considera la función cuando pertenece a la región factible delimitada por las
 inecuaciones:
-a) (5 puntos) Dibuje la región factible y obtenga sus vértices
-b) (05 puntos) Obtenga algún punto de la región factible con abscisa 
-c) ( punto) ¿Para qué valores de e se alcanza el máximo de la función ? ¿Cuánto vale dicho máximo?
+a) Dibuje la región factible y obtenga sus vértices
+b) Obtenga algún punto de la región factible con abscisa 
+c) ¿Para qué valores de e se alcanza el máximo de la función ? ¿Cuánto vale dicho máximo?
 Análogamente para el mínimo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf
-2026,mates_ccss,modelo_4,2,"El peso en kilogramos ( de una persona que inicia un determinado régimen alimenticio viene dado por la
+2026,mates_ccss,modelo_4,2A,"El peso en kilogramos ( de una persona que inicia un determinado régimen alimenticio viene dado por la
 función:
 siendo el tiempo, en días, que lleva haciendo la dieta
-a) (1 punto) Compruebe que, si la persona sigue de manera continuada el régimen alimenticio, irá reduciendo
+a) Compruebe que, si la persona sigue de manera continuada el régimen alimenticio, irá reduciendo
 peso paulatinamente ¿Cuál es el peso mínimo que podría llegar a alcanzar si pudiera seguir la dieta
 indefinidamente?
-b) (075 puntos) ¿Cuántos días debe hacer de régimen para llegar a un peso de ?
-c) (15 puntos) El índice de masa corporal viene dado por la función , siendo la estatura, en
+b) ¿Cuántos días debe hacer de régimen para llegar a un peso de ?
+c) El índice de masa corporal viene dado por la función , siendo la estatura, en
 metros, de la persona Se considera que la persona tiene sobrepeso si el índice de masa corporal es superior
 a  Si la persona mide , determine si ha tenido sobrepeso durante la dieta, y en caso
 afirmativo, calcule los días que han de transcurrir para dejar de tenerlo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf
-2026,mates_ccss,modelo_4,3,"Elija solo uno de los apartados A) o B):
-A) De dos sucesos y de un mismo espacio muestral se sabe que:
+2026,mates_ccss,modelo_4,3A,"De dos sucesos y de un mismo espacio muestral se sabe que:
 - La probabilidad de que ocurra alguno de ellos es 
 - La probabilidad de que ocurran simultáneamente es 
 - La probabilidad de que no ocurra es 
-a) (075 puntos) Calcule la probabilidad de que ocurra sabiendo que no ocurre 
-b) (05 puntos) Calcule la probabilidad de que ocurra solo uno de los dos sucesos
-c) (075 puntos) Si repetimos el experimento en ocasiones, halle la probabilidad de que el suceso ocurra al
-menos veces
-B) Sea una variable aleatoria que sigue una distribución Normal de media y varianza  Se pide:
-a) (075 puntos) Calcule la probabilidad de que la variable aleatoria tome valores comprendidos entre y
+a) Calcule la probabilidad de que ocurra sabiendo que no ocurre 
+b) Calcule la probabilidad de que ocurra solo uno de los dos sucesos
+c) Si repetimos el experimento en ocasiones, halle la probabilidad de que el suceso ocurra al
+menos veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf
+2026,mates_ccss,modelo_4,3B,"Sea una variable aleatoria que sigue una distribución Normal de media y varianza  Se pide:
+a) Calcule la probabilidad de que la variable aleatoria tome valores comprendidos entre y
 
-b) (05 puntos) Halle el valor de para el que 
-c) (075 puntos) Se consideran muestras de tamaño , ¿qué distribución sigue la variable media muestral?
+b) Halle el valor de para el que 
+c) Se consideran muestras de tamaño , ¿qué distribución sigue la variable media muestral?
 ¿Qué probabilidad hay de que, elegida una muestra al azar, la media sea superior a ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf
-2026,mates_ccss,modelo_4,4,"Una comunidad autónoma está analizando el rendimiento de sus estudiantes en la última convocatoria de la Prueba
+2026,mates_ccss,modelo_4,4A,"Una comunidad autónoma está analizando el rendimiento de sus estudiantes en la última convocatoria de la Prueba
 de Acceso a la Universidad (PAU) en una determinada materia De los estudiantes presentados,
 cursaron bachillerato en un centro público, lo hicieron en un centro concertado y el resto en un centro privado
 no concertado Para estimar la proporción de estudiantes que suspenden la materia en la PAU, se extrae una
 muestra aleatoria de estudiantes que han realizado el examen
-a) (0 puntos) Determine el tamaño de la muestra que se debe de tomar de cada tipo de centro para realizar un
+a) Determine el tamaño de la muestra que se debe de tomar de cada tipo de centro para realizar un
 muestreo con afijación proporcional
 b) Tras realizar el muestreo se obtuvo que de los estudiantes seleccionados suspendieron la
 asignatura
-i) (1 punto) Calcule un intervalo de confianza al , para determinar la proporción de estudiantes que
+i) Calcule un intervalo de confianza al , para determinar la proporción de estudiantes que
 suspenden la materia entre todos los presentados Basándonos en este intervalo, ¿puede afirmarse que el
 porcentaje de estudiantes que suspenden el examen de esta materia en la PAU no es del ?
-ii) (06 puntos) Con el mismo nivel de confianza y la misma proporción muestral, ¿cuántos estudiantes, como
+ii) Con el mismo nivel de confianza y la misma proporción muestral, ¿cuántos estudiantes, como
 mínimo, habría que seleccionar de forma aleatoria para que el error de estimación fuese inferior al ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf
-2026,mates_ccss,modelo_5,1,"Una empresa fabrica dos productos, y , a partir de tres recursos productivos: mano de obra, energía y capital
+2026,mates_ccss,modelo_5,1A,"Una empresa fabrica dos productos, y , a partir de tres recursos productivos: mano de obra, energía y capital
 La disponibilidad anual de energía y de capital son unidades y unidades respectivamente Para poder
 optar a una ayuda del gobierno para el fomento del empleo, la empresa va a contratar, al menos, horas
 anuales Cada unidad de necesita para su fabricación horas de mano de obra, unidades de energía y
 unidades de capital; siendo el precio de cada unidad de euros Cada unidad de necesita para su
 fabricación horas de mano de obra y unidades de energía; vendiéndose a euros la unidad de 
 La empresa vende todo lo que produce y quiere maximizar sus ingresos anuales por la venta de los dos productos
-a) (25 puntos) ¿Cuántas unidades de cada producto han de fabricarse anualmente para maximizar los
+a) ¿Cuántas unidades de cada producto han de fabricarse anualmente para maximizar los
 ingresos? ¿Cuál es dicho ingreso óptimo?
-b) (05 puntos) ¿Es posible alcanzar el máximo elaborando un único producto?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
-2026,mates_ccss,modelo_5,2,"Elija solo uno de los apartados A) o B):
-A) Sea la función definida por
+b) ¿Es posible alcanzar el máximo elaborando un único producto?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
+2026,mates_ccss,modelo_5,2A,"Sea la función definida por
 siendo y números reales
-a) (1 punto) Determine los valores de y para que sea continua en su dominio y su gráfica pase por el
+a) Determine los valores de y para que sea continua en su dominio y su gráfica pase por el
 punto 
 b) Para :
-i) (05 puntos) Determine las asíntotas de , en el caso de que existan
-ii) (075 puntos) Estudie la monotonía de y calcule sus extremos relativos
-iii) (075 puntos) Esboce la gráfica de 
-B) Se considera la función 
-a) (075 puntos) Halle su dominio y determine sus asíntotas
-b) (1 punto) Estudie la monotonía y la curvatura, calculando los extremos relativos y los puntos de inflexión
-c) (05 puntos) Represente gráficamente 
-d) (075 puntos) Determine la ecuación de la recta tangente a la gráfica de en todos aquellos puntos donde la
+i) Determine las asíntotas de , en el caso de que existan
+ii) Estudie la monotonía de y calcule sus extremos relativos
+iii) Esboce la gráfica de",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
+2026,mates_ccss,modelo_5,2B,"Se considera la función 
+a) Halle su dominio y determine sus asíntotas
+b) Estudie la monotonía y la curvatura, calculando los extremos relativos y los puntos de inflexión
+c) Represente gráficamente 
+d) Determine la ecuación de la recta tangente a la gráfica de en todos aquellos puntos donde la
 pendiente de dicha recta vale",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
-2026,mates_ccss,modelo_5,3,"Elija solo uno de los apartados A) o B):
-A) Sea una variable aleatoria que sigue una ley Normal de media desconocida y desviación típica 
-a) (1 punto) Se selecciona una muestra de tamaño resultando una media de  Calcule un intervalo de
+2026,mates_ccss,modelo_5,3A,"Sea una variable aleatoria que sigue una ley Normal de media desconocida y desviación típica 
+a) Se selecciona una muestra de tamaño resultando una media de  Calcule un intervalo de
 confianza al para estimar la media poblacional ¿Qué error máximo se comete en la estimación?
-b) (075 puntos) Manteniendo el mismo nivel de confianza, ¿qué tamaño mínimo debería tener una nueva
+b) Manteniendo el mismo nivel de confianza, ¿qué tamaño mínimo debería tener una nueva
 muestra para que la amplitud del intervalo para la media fuese inferior a ?
-c) (025 puntos) Razone qué efecto produciría sobre la amplitud del intervalo una disminución del nivel de
-confianza
-B) Sean y dos sucesos de un mismo espacio muestral tales que:
-a) (05 puntos) ¿Son y independientes? ¿Son incompatibles?
+c) Razone qué efecto produciría sobre la amplitud del intervalo una disminución del nivel de
+confianza",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
+2026,mates_ccss,modelo_5,3B,"Sean y dos sucesos de un mismo espacio muestral tales que:
+a) ¿Son y independientes? ¿Son incompatibles?
 b) Calcule la probabilidad de que:
-i) (05 puntos) Ocurra alguno de los sucesos contrarios
-ii) (05 puntos) Ocurra sabiendo que no ha ocurrido 
-iii) (05 puntos) Ocurra uno y solo uno de los dos sucesos",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
-2026,mates_ccss,modelo_5,4,"Una empresa de alquiler de patinetes eléctricos quiere analizar el comportamiento de sus usuarios durante la hora
+i) Ocurra alguno de los sucesos contrarios
+ii) Ocurra sabiendo que no ha ocurrido 
+iii) Ocurra uno y solo uno de los dos sucesos",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
+2026,mates_ccss,modelo_5,4A,"Una empresa de alquiler de patinetes eléctricos quiere analizar el comportamiento de sus usuarios durante la hora
 punta de la mañana en una determinada ciudad La duración del trayecto de cada usuario (en minutos) se distribuye
 según una ley Normal con media y desviación típica 
-a) (075 puntos) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
-b) (125 puntos) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
+a) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
+b) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
 completar su trayecto sin incidencias Si usuarios desbloquean un patinete para moverse por la ciudad,
 ¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf
-2026,mates_ccss,modelo_6,1,"Elija solo uno de los apartados A) o B):
-A) En un festival de cine con tres sesiones se venden tres tipos de entradas: Estándar, Premium y VIP En la sesión
-inaugural se vendieron 5 entradas Premium, 20 Estándar y 20 VIP, obteniéndose una recaudación de 800€ En
-la sesión nocturna se vendieron 0 VIP, 0 Estándar y 5 Premium, recaudándose 000€ El día de la proyección
-de clausura, el número de entradas Premium superó en 4 al resto de entradas, que fueron 2 VIP y 4 Estándar,
-arrojando una recaudación de 560€
-a) (225 puntos) Calcule el precio de cada tipo de entrada y la recaudación total obtenida
-b) (075 puntos) Determine el tipo de entrada con la que se obtuvo una mayor recaudación y el valor de dicha
-recaudación
-B) (3 puntos) Una empresa maderera fabrica tableros de dos tipos, DM y aglomerado, a partir de madera triturada
-Para producir  𝑚2 de tablero DM se consumen 0 𝑚3 de madera triturada y se obtiene un beneficio de 0€ Para
-producir  𝑚2 de tablero aglomerado se consumen 30 𝑚3 de madera triturada y se obtiene un beneficio de 20€
-La empresa puede fabricar diariamente como máximo 2 𝑚2 de tableros DM y 8 𝑚2 de tableros de aglomerado
+2026,mates_ccss,modelo_6,1A,"En un festival de cine con tres sesiones se venden tres tipos de entradas: Estándar, Premium y VIP En la sesión
+inaugural se vendieron 5 entradas Premium, 20 Estándar y 20 VIP, obteniéndose una recaudación de 1800€ En
+la sesión nocturna se vendieron 10 VIP, 10 Estándar y 5 Premium, recaudándose 1000€ El día de la proyección
+de clausura, el número de entradas Premium superó en 4 al resto de entradas, que fueron 12 VIP y 4 Estándar,
+arrojando una recaudación de 1560€
+a) Calcule el precio de cada tipo de entrada y la recaudación total obtenida
+b) Determine el tipo de entrada con la que se obtuvo una mayor recaudación y el valor de dicha
+recaudación",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
+2026,mates_ccss,modelo_6,1B,"Una empresa maderera fabrica tableros de dos tipos, DM y aglomerado, a partir de madera triturada
+Para producir 1 𝑚2 de tablero DM se consumen 10 𝑚3 de madera triturada y se obtiene un beneficio de 10€ Para
+producir 1 𝑚2 de tablero aglomerado se consumen 30 𝑚3 de madera triturada y se obtiene un beneficio de 20€
+La empresa puede fabricar diariamente como máximo 12 𝑚2 de tableros DM y 18 𝑚2 de tableros de aglomerado
 Además, la capacidad total de la empresa limita la producción conjunta a 26 𝑚2 diarios y dispone de 600 𝑚3 de
 madera triturada al día Determine cuántos metros cuadrados de cada tipo de tablero deben producirse diariamente
 para maximizar el beneficio total y calcule cuál es ese beneficio",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
-2026,mates_ccss,modelo_6,2,"Se considera la función
-𝑥
-𝑠𝑖 0 ≤ 𝑥 < 0
-0
-𝑓(𝑥) = 𝑎+𝑏𝑥 𝑠𝑖 0 ≤ 𝑥 < 50
-𝑥
+2026,mates_ccss,modelo_6,2A,"Se considera la función
+𝑥2
+𝑠𝑖 0 ≤ 𝑥 < 20
+20
+𝑓(𝑥) = 𝑎+𝑏𝑥 𝑠𝑖 20 ≤ 𝑥 < 50
+𝑥2
 36− 𝑠𝑖 50 ≤ 𝑥 ≤ 60
 { 100
 siendo 𝑎 y 𝑏 números reales
-a) (075 puntos) Determine los valores de 𝑎 y 𝑏 para que la función 𝑓 sea continua en todo su dominio
+a) Determine los valores de 𝑎 y 𝑏 para que la función 𝑓 sea continua en todo su dominio
 3
-b) Para 𝑎 = 6 y 𝑏 = − :
+b) Para 𝑎 = 26 y 𝑏 = − :
 10
-i) (075 puntos) Calcule los extremos relativos de 𝑓
-ii) (05 puntos) Represente gráficamente 𝑓
-iii) (1 punto) Calcule el área del recinto acotado limitado por el eje 𝑂𝑋 y la gráfica de la función 𝑓",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
-2026,mates_ccss,modelo_6,3,"Elija solo uno de los apartados A) o B):
-A) a) (1 punto) Dada la población {−5,−2,1,18,20}, se consideran todas las muestras de tamaño  obtenidas
+i) Calcule los extremos relativos de 𝑓
+ii) Represente gráficamente 𝑓
+iii) Calcule el área del recinto acotado limitado por el eje 𝑂𝑋 y la gráfica de la función 𝑓",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
+2026,mates_ccss,modelo_6,3A,"a) Dada la población {−5,−2,13,18,20}, se consideran todas las muestras de tamaño 3 obtenidas
 mediante muestreo aleatorio simple Calcule la media y la varianza de la distribución de la variable media
 muestral
-b) (1 punto) Dados dos sucesos 𝐴 y 𝐵 de un mismo espacio muestral, se sabe que 𝑃(𝐴) = 075, 𝑃(𝐵𝑐) =
+b) Dados dos sucesos 𝐴 y 𝐵 de un mismo espacio muestral, se sabe que 𝑃(𝐴) = 075, 𝑃(𝐵𝑐) =
 08 y 𝑃(𝐴⁄𝐵) = 06 Calcule las siguientes probabilidades:
-𝑃(𝐴∩𝐵), 𝑃(𝐵−𝐴), 𝑃(𝐴∪𝐵), 𝑃(𝐴𝑐 −𝐵)
-B) Sean 𝐴 y 𝐵 dos sucesos del espacio muestral asociado a un experimento aleatorio Se sabe que 𝑃(𝐴) es el
+𝑃(𝐴∩𝐵), 𝑃(𝐵−𝐴), 𝑃(𝐴∪𝐵), 𝑃(𝐴𝑐 −𝐵)",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
+2026,mates_ccss,modelo_6,3B,"Sean 𝐴 y 𝐵 dos sucesos del espacio muestral asociado a un experimento aleatorio Se sabe que 𝑃(𝐴) es el
 doble de 𝑃(𝐵), 𝑃(𝐵𝑐⁄𝐴) = 075 y 𝑃(𝐴∩𝐵) = 02
-a) (05 puntos) Calcule la probabilidad de que ocurra 𝐵
-b) (05 puntos) Calcule la probabilidad de que no ocurra ni 𝐴 ni 𝐵 ¿Son los sucesos 𝐴𝑐 y 𝐵𝑐 incompatibles?
-c) Si el experimento se realiza 150 veces de forma independiente:
-i) (025 puntos) Determine la distribución de la variable aleatoria 𝑋: ""Número de veces que ocurre 𝐵""
-ii) (075 puntos) Calcule la probabilidad de que 𝐵 ocurra a lo sumo 580 veces, pero más de 499 veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
-2026,mates_ccss,modelo_6,4,"Una empresa de transporte contrata una consultora para optimizar sus recursos La consultora estudia la distancia
+a) Calcule la probabilidad de que ocurra 𝐵
+b) Calcule la probabilidad de que no ocurra ni 𝐴 ni 𝐵 ¿Son los sucesos 𝐴𝑐 y 𝐵𝑐 incompatibles?
+c) Si el experimento se realiza 1350 veces de forma independiente:
+i) Determine la distribución de la variable aleatoria 𝑋: ""Número de veces que ocurre 𝐵""
+ii) Calcule la probabilidad de que 𝐵 ocurra a lo sumo 580 veces, pero más de 499 veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
+2026,mates_ccss,modelo_6,4A,"Una empresa de transporte contrata una consultora para optimizar sus recursos La consultora estudia la distancia
 en kilómetros que recorren en cada viaje los camiones de la empresa, sabiendo que la variable que mide dicha
 distancia se distribuye según una Normal de varianza 225 𝑘𝑚2 y media desconocida Para ello, toma
-aleatoriamente una muestra de 9 viajes y obtiene una media de 325 𝑘𝑚 recorridos por viaje
-a) (075 puntos) Calcule un intervalo de confianza al 97% para que la consultora pueda estimar la distancia
+aleatoriamente una muestra de 49 viajes y obtiene una media de 325 𝑘𝑚 recorridos por viaje
+a) Calcule un intervalo de confianza al 97% para que la consultora pueda estimar la distancia
 media que recorren por viaje los camiones de la empresa
-b) (05 puntos) A la vista del intervalo obtenido, razone si la consultora puede considerar que los camiones de la
+b) A la vista del intervalo obtenido, razone si la consultora puede considerar que los camiones de la
 empresa recorren por término medio 310 𝑘𝑚 por viaje que realizan
-c) (075 puntos) ¿Cuántos viajes, como mínimo, tendría que seleccionar aleatoriamente la consultora para
+c) ¿Cuántos viajes, como mínimo, tendría que seleccionar aleatoriamente la consultora para
 estimar la distancia media que recorren por viaje los camiones de la empresa mediante un intervalo de
-confianza del 99% que tuviera una amplitud inferior a  𝑘𝑚?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf
+confianza del 99% que tuviera una amplitud inferior a 4 𝑘𝑚?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf

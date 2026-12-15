@@ -1,4 +1,293 @@
 year,subject,exam,exercise_number,statement,exam_file_path,topic
+2026,mates_ccss,modelo_1,1A,"Considere el sistema de ecuaciones lineales:
+a) Clasifique el sistema de ecuaciones y, si es posible, resuélvalo
+b) ¿Existe alguna solución donde la incógnita es el doble de ? En caso afirmativo, obténgala
+c) Indique si existe alguna solución del sistema en la que  En caso afirmativo, obténgala",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,sistemas_ecuaciones
+2026,mates_ccss,modelo_1,1B,"Consideremos el recinto definido por las siguientes inecuaciones:
+a) Represente gráficamente el recinto y calcule sus vértices
+b) Indique razonadamente si los puntos y pertenecen al recinto
+c) Obtenga el valor máximo y mínimo de la función objetivo en el
+recinto anterior, así como los puntos donde se alcanzan",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,programacion_lineal
+2026,mates_ccss,modelo_1,2A,"Una nueva plataforma de streaming realiza una prueba de funcionamiento durante un trimestre (13 semanas) Se
+estima que el índice de aceptación de esta plataforma evolucionará de acuerdo con la función
+siendo el tiempo transcurrido (en semanas) desde su inicio
+a) Obtenga el intervalo en el que el índice va aumentando
+b) ¿En cuántas semanas se obtendrá un índice de aceptación de ?
+c) Calcule la tasa de crecimiento instantánea transcurridas semanas
+d) ¿Es posible alcanzar un índice de aceptación de durante el trimestre?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,funciones
+2026,mates_ccss,modelo_1,3A,"Sean y dos sucesos de un mismo espacio muestral que verifican:
+- La probabilidad de que ocurra el suceso es 
+- La probabilidad de que no ocurra ninguno de los dos es 
+- La probabilidad de que ocurra el suceso sabiendo que ha ocurrido el suceso es 
+a) Calcule la probabilidad de que ocurra alguno de los dos sucesos
+b) Calcule la probabilidad de que ocurran los dos sucesos a la vez
+c) Calcule la probabilidad de que ocurra uno y solo uno de los sucesos
+d) ¿Son dependientes los sucesos y ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,probabilidad
+2026,mates_ccss,modelo_1,4A,"El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
+distribución Normal de media y desviación típica  La empresa clasifica un viaje como ""rápido"" si el autobús
+tarda menos de minutos en recorrer el trayecto
+a) Calcule la probabilidad de que un viaje sea ""rápido""
+b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
+""rápidos""
+c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
+""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_1,4B,"Un estudio sobre la diabetes en analítica de sangre, determina que la cantidad de hemoglobina glicosilada en
+sangre, en porcentaje, sigue una ley Normal de varianza  Se eligen de forma aleatoria analíticas de sangre
+y se anota la hemoglobina glicosilada, obteniéndose:
+a) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la cantidad
+media de hemoglobina glicosilada poblacional
+b) A la vista del intervalo obtenido, razone si se puede admitir que la cantidad media de
+hemoglobina glicosilada poblacional es 
+c) ¿Cuántas analíticas, como mínimo, tendrían que formar parte de la muestra seleccionada para
+que, con un nivel de confianza del , el error cometido en la estimación de la cantidad media de
+hemoglobina glicosilada poblacional sea como máximo de ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_2,1A,"Una empresa comercializa dos especias a granel: orégano y pimienta Para elaborar un kilo de orégano
+se requieren horas de secado y horas de envasado, mientras que para elaborar un kilo de pimienta se requieren
+hora de secado y horas de envasado La empresa dispone de un horno para secado que funciona horas al
+día de lunes a viernes Para el envasado hay empleados que trabajan horas a la semana como máximo cada
+uno La empresa tiene el compromiso contractual de producir a la semana al menos kilogramos contabilizando
+ambas especias El precio de venta del orégano es de el kilogramo y el de la pimienta es de el kilogramo
+Sabiendo que el coste de producción de cada kilogramo de orégano y pimienta es de y respectivamente,
+¿cuántos kilogramos de cada especia deben producirse semanalmente para obtener el máximo beneficio? ¿Cuál
+sería dicho beneficio?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,programacion_lineal
+2026,mates_ccss,modelo_2,2A,"a) Calcule los valores de y para que la función
+sea continua y derivable en 
+b) Dada la función , calcule las asíntotas, los puntos de corte con los ejes, estudie
+la monotonía y esboce la gráfica de la función
+c) Calcule el área del recinto acotado limitado por el eje de abscisas y la gráfica de la función",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,funciones
+2026,mates_ccss,modelo_2,2B,"Sea la función definida por
+siendo un número real
+a) Determine el valor de para el que es continua en 
+b) Para :
+i) Determine las ecuaciones de las asíntotas de , si existen
+ii) Estudie la derivabilidad y monotonía de",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,funciones
+2026,mates_ccss,modelo_2,3A,"Sean y dos sucesos de un mismo espacio muestral que verifican:
+- La probabilidad de que ocurra el suceso es 
+- La probabilidad de que ocurra y no ocurra es 
+- La probabilidad de que no ocurra ninguno de los dos es 
+a) Calcule la probabilidad de que ocurran los dos sucesos a la vez
+b) Calcule la probabilidad de que ocurra sabiendo que no ha ocurrido
+c) Calcule la probabilidad de que ocurra uno y solo uno de los dos
+d) ¿Son dependientes los sucesos y ? ¿Son incompatibles?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,probabilidad
+2026,mates_ccss,modelo_2,4A,"La probabilidad de que Paco gane un partido de bádminton es 
+a) En un torneo participan jugadores (incluido Paco) y cada jugador juega un partido con cada uno de los
+restantes jugadores Calcule la probabilidad de que Paco:
+i) Gane exactamente partidos
+ii) Gane como mucho partidos
+b) Si a lo largo de un año Paco juega partidos, ¿cuál es la probabilidad de que pierda más de
+pero menos de partidos ese año?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_2,4B,"Para estimar en Andalucía la proporción de personas que practican natación como hábito deportivo, se ha
+seleccionado una muestra de personas, de las que practican natación
+a) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la
+proporción de personas que practican natación como hábito deportivo en Andalucía
+b) A la vista del intervalo obtenido, razone si se puede admitir que en Andalucía el de las
+personas practican natación como hábito deportivo
+c) Si mantenemos la misma proporción muestral, ¿cuántas personas, como mínimo, tendrían que
+formar parte de la muestra seleccionada para que, con un nivel de confianza del , el error cometido en la
+estimación de la proporción poblacional de quienes practican natación como hábito deportivo en Andalucía
+fuese como máximo del ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_3,1A,"2 𝑚 0 1 0 2 3
+Se consideran las matrices 𝐴 = (−1 𝑚 2), 𝐵 = (0 1 1), 𝐶 = ( 1 )
+0 𝑚 1 1 0 1 −1
+a) Calcule los valores de 𝑚 para que el rango de la matriz 𝐴 sea 3
+b) Para 𝑚 = 1, resuelva la ecuación matricial 𝐴𝑡 ∙𝑋−𝐵2 = 2∙𝑋
+c) ¿Es posible encontrar una matriz 𝐷 que satisfaga 𝐶𝑡 ·𝐴 = 𝐵·𝐷?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,matrices
+2026,mates_ccss,modelo_3,2A,"Los ingresos (en miles de euros) de una empresa que opera en mercados financieros en los últimos años vienen
+dados por la función
+21
+𝑓(𝑡) = −𝑡3 + 𝑡2 −30𝑡+80; 1 ≤ 𝑡 ≤ 6
+2
+siendo 𝑡 el tiempo medido en años
+a) Determine los intervalos de tiempo en los que los ingresos aumentaron y los intervalos en los
+que disminuyeron
+b) Calcule los momentos en los que la empresa obtuvo el mayor y el menor ingreso, así como los
+valores correspondientes
+c) Estudie la evolución de los ingresos de la empresa, obteniendo sus puntos de inflexión,
+realizando su gráfica e interpretándola",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,funciones
+2026,mates_ccss,modelo_3,2B,"El coste en euros de producción de 𝑥 toneladas de un determinado producto en una factoría es
+𝐶(𝑥) = 02𝑥2 +40𝑥 +5000
+El ingreso por venta es de 150 euros por tonelada Se vende todo lo que se produce
+a) Calcule la función 𝐵(𝑥) que expresa el beneficio obtenido al vender 𝑥 toneladas del producto
+b) Halle la cantidad de toneladas de producto que debe venderse para maximizar el beneficio Obtenga
+dicho beneficio
+c) Obtenga el beneficio cuando no hay producción y calcule para qué valores de la producción el
+beneficio es positivo ¿Para qué producción se obtiene un beneficio de 4000€?
+d) Estudie cuándo los beneficios van aumentando y cuándo van disminuyendo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,funciones
+2026,mates_ccss,modelo_3,3A,"Una urna contiene bolas de tres colores, siendo el 30% rojas, el 20% blancas y el resto azules Algunas bolas
+están premiadas: de cada 4 bolas rojas 1 contiene un premio de 20 €; de cada 2 bolas blancas 1 contiene un
+premio de 10 €; todas las bolas azules tienen premio (de cada 3 bolas azules 2 contienen un premio de 20 € y el
+resto contiene un premio de 10 €) Si se extrae una bola al azar, calcule la probabilidad de que:
+a) La bola contenga 20 € de premio
+b) La bola sea blanca o no contenga premio
+c) La bola no contenga premio, sabiendo que no es azul",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,probabilidad
+2026,mates_ccss,modelo_3,3B,"Con el propósito de estudiar el precio medio del litro de gasoil en una provincia andaluza un determinado día, se
+seleccionan al azar 16 estaciones de servicio, obteniéndose que el precio medio del litro de gasoil es 1458 € Se
+sabe que el precio del litro de gasoil en esa provincia sigue una distribución Normal de media desconocida y
+desviación típica 008 €
+a) Calcule un intervalo con un nivel de confianza del 975% para estimar el precio medio del litro de
+gasoil en dicha provincia ¿Qué error máximo de estimación se obtiene?
+b) Suponiendo que el precio medio del litro de gasoil en esa provincia es de 144 € y considerando
+muestras aleatorias de 7 estaciones de servicio, ¿qué distribución de probabilidad sigue la variable aleatoria
+precio medio muestral del litro de gasoil? ¿Cuál es la probabilidad de que el precio medio muestral del litro de
+gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,distribuciones
+2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
+𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
+a) Calcule la probabilidad de que:
+i) Suceda al menos uno de ellos
+ii) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
+b) Se realiza este experimento aleatorio 11 veces, calcule:
+i) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
+ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_4,1A,"Se consideran las matrices , siendo un número
+real
+a) Halle los valores de para que el rango de sea 
+b) Calcule los valores de para los que no tiene inversa
+c) Para , calcule y resuelva la ecuación 
+d) Para , clasifique el sistema atendiendo al número de soluciones que tiene",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,matrices
+2026,mates_ccss,modelo_4,1B,"Se considera la función cuando pertenece a la región factible delimitada por las
+inecuaciones:
+a) Dibuje la región factible y obtenga sus vértices
+b) Obtenga algún punto de la región factible con abscisa 
+c) ¿Para qué valores de e se alcanza el máximo de la función ? ¿Cuánto vale dicho máximo?
+Análogamente para el mínimo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,programacion_lineal
+2026,mates_ccss,modelo_4,2A,"El peso en kilogramos ( de una persona que inicia un determinado régimen alimenticio viene dado por la
+función:
+siendo el tiempo, en días, que lleva haciendo la dieta
+a) Compruebe que, si la persona sigue de manera continuada el régimen alimenticio, irá reduciendo
+peso paulatinamente ¿Cuál es el peso mínimo que podría llegar a alcanzar si pudiera seguir la dieta
+indefinidamente?
+b) ¿Cuántos días debe hacer de régimen para llegar a un peso de ?
+c) El índice de masa corporal viene dado por la función , siendo la estatura, en
+metros, de la persona Se considera que la persona tiene sobrepeso si el índice de masa corporal es superior
+a  Si la persona mide , determine si ha tenido sobrepeso durante la dieta, y en caso
+afirmativo, calcule los días que han de transcurrir para dejar de tenerlo",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,funciones
+2026,mates_ccss,modelo_4,3A,"De dos sucesos y de un mismo espacio muestral se sabe que:
+- La probabilidad de que ocurra alguno de ellos es 
+- La probabilidad de que ocurran simultáneamente es 
+- La probabilidad de que no ocurra es 
+a) Calcule la probabilidad de que ocurra sabiendo que no ocurre 
+b) Calcule la probabilidad de que ocurra solo uno de los dos sucesos
+c) Si repetimos el experimento en ocasiones, halle la probabilidad de que el suceso ocurra al
+menos veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,probabilidad
+2026,mates_ccss,modelo_4,3B,"Sea una variable aleatoria que sigue una distribución Normal de media y varianza  Se pide:
+a) Calcule la probabilidad de que la variable aleatoria tome valores comprendidos entre y
+
+b) Halle el valor de para el que 
+c) Se consideran muestras de tamaño , ¿qué distribución sigue la variable media muestral?
+¿Qué probabilidad hay de que, elegida una muestra al azar, la media sea superior a ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,distribuciones
+2026,mates_ccss,modelo_4,4A,"Una comunidad autónoma está analizando el rendimiento de sus estudiantes en la última convocatoria de la Prueba
+de Acceso a la Universidad (PAU) en una determinada materia De los estudiantes presentados,
+cursaron bachillerato en un centro público, lo hicieron en un centro concertado y el resto en un centro privado
+no concertado Para estimar la proporción de estudiantes que suspenden la materia en la PAU, se extrae una
+muestra aleatoria de estudiantes que han realizado el examen
+a) Determine el tamaño de la muestra que se debe de tomar de cada tipo de centro para realizar un
+muestreo con afijación proporcional
+b) Tras realizar el muestreo se obtuvo que de los estudiantes seleccionados suspendieron la
+asignatura
+i) Calcule un intervalo de confianza al , para determinar la proporción de estudiantes que
+suspenden la materia entre todos los presentados Basándonos en este intervalo, ¿puede afirmarse que el
+porcentaje de estudiantes que suspenden el examen de esta materia en la PAU no es del ?
+ii) Con el mismo nivel de confianza y la misma proporción muestral, ¿cuántos estudiantes, como
+mínimo, habría que seleccionar de forma aleatoria para que el error de estimación fuese inferior al ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_5,1A,"Una empresa fabrica dos productos, y , a partir de tres recursos productivos: mano de obra, energía y capital
+La disponibilidad anual de energía y de capital son unidades y unidades respectivamente Para poder
+optar a una ayuda del gobierno para el fomento del empleo, la empresa va a contratar, al menos, horas
+anuales Cada unidad de necesita para su fabricación horas de mano de obra, unidades de energía y
+unidades de capital; siendo el precio de cada unidad de euros Cada unidad de necesita para su
+fabricación horas de mano de obra y unidades de energía; vendiéndose a euros la unidad de 
+La empresa vende todo lo que produce y quiere maximizar sus ingresos anuales por la venta de los dos productos
+a) ¿Cuántas unidades de cada producto han de fabricarse anualmente para maximizar los
+ingresos? ¿Cuál es dicho ingreso óptimo?
+b) ¿Es posible alcanzar el máximo elaborando un único producto?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,programacion_lineal
+2026,mates_ccss,modelo_5,2A,"Sea la función definida por
+siendo y números reales
+a) Determine los valores de y para que sea continua en su dominio y su gráfica pase por el
+punto 
+b) Para :
+i) Determine las asíntotas de , en el caso de que existan
+ii) Estudie la monotonía de y calcule sus extremos relativos
+iii) Esboce la gráfica de",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,funciones
+2026,mates_ccss,modelo_5,2B,"Se considera la función 
+a) Halle su dominio y determine sus asíntotas
+b) Estudie la monotonía y la curvatura, calculando los extremos relativos y los puntos de inflexión
+c) Represente gráficamente 
+d) Determine la ecuación de la recta tangente a la gráfica de en todos aquellos puntos donde la
+pendiente de dicha recta vale",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,funciones
+2026,mates_ccss,modelo_5,3A,"Sea una variable aleatoria que sigue una ley Normal de media desconocida y desviación típica 
+a) Se selecciona una muestra de tamaño resultando una media de  Calcule un intervalo de
+confianza al para estimar la media poblacional ¿Qué error máximo se comete en la estimación?
+b) Manteniendo el mismo nivel de confianza, ¿qué tamaño mínimo debería tener una nueva
+muestra para que la amplitud del intervalo para la media fuese inferior a ?
+c) Razone qué efecto produciría sobre la amplitud del intervalo una disminución del nivel de
+confianza",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,distribuciones
+2026,mates_ccss,modelo_5,3B,"Sean y dos sucesos de un mismo espacio muestral tales que:
+a) ¿Son y independientes? ¿Son incompatibles?
+b) Calcule la probabilidad de que:
+i) Ocurra alguno de los sucesos contrarios
+ii) Ocurra sabiendo que no ha ocurrido 
+iii) Ocurra uno y solo uno de los dos sucesos",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,probabilidad
+2026,mates_ccss,modelo_5,4A,"Una empresa de alquiler de patinetes eléctricos quiere analizar el comportamiento de sus usuarios durante la hora
+punta de la mañana en una determinada ciudad La duración del trayecto de cada usuario (en minutos) se distribuye
+según una ley Normal con media y desviación típica 
+a) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
+b) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
+completar su trayecto sin incidencias Si usuarios desbloquean un patinete para moverse por la ciudad,
+¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,inferencia_estadistica
+2026,mates_ccss,modelo_6,1A,"En un festival de cine con tres sesiones se venden tres tipos de entradas: Estándar, Premium y VIP En la sesión
+inaugural se vendieron 5 entradas Premium, 20 Estándar y 20 VIP, obteniéndose una recaudación de 1800€ En
+la sesión nocturna se vendieron 10 VIP, 10 Estándar y 5 Premium, recaudándose 1000€ El día de la proyección
+de clausura, el número de entradas Premium superó en 4 al resto de entradas, que fueron 12 VIP y 4 Estándar,
+arrojando una recaudación de 1560€
+a) Calcule el precio de cada tipo de entrada y la recaudación total obtenida
+b) Determine el tipo de entrada con la que se obtuvo una mayor recaudación y el valor de dicha
+recaudación",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,programacion_lineal
+2026,mates_ccss,modelo_6,1B,"Una empresa maderera fabrica tableros de dos tipos, DM y aglomerado, a partir de madera triturada
+Para producir 1 𝑚2 de tablero DM se consumen 10 𝑚3 de madera triturada y se obtiene un beneficio de 10€ Para
+producir 1 𝑚2 de tablero aglomerado se consumen 30 𝑚3 de madera triturada y se obtiene un beneficio de 20€
+La empresa puede fabricar diariamente como máximo 12 𝑚2 de tableros DM y 18 𝑚2 de tableros de aglomerado
+Además, la capacidad total de la empresa limita la producción conjunta a 26 𝑚2 diarios y dispone de 600 𝑚3 de
+madera triturada al día Determine cuántos metros cuadrados de cada tipo de tablero deben producirse diariamente
+para maximizar el beneficio total y calcule cuál es ese beneficio",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,programacion_lineal
+2026,mates_ccss,modelo_6,2A,"Se considera la función
+𝑥2
+𝑠𝑖 0 ≤ 𝑥 < 20
+20
+𝑓(𝑥) = 𝑎+𝑏𝑥 𝑠𝑖 20 ≤ 𝑥 < 50
+𝑥2
+36− 𝑠𝑖 50 ≤ 𝑥 ≤ 60
+{ 100
+siendo 𝑎 y 𝑏 números reales
+a) Determine los valores de 𝑎 y 𝑏 para que la función 𝑓 sea continua en todo su dominio
+3
+b) Para 𝑎 = 26 y 𝑏 = − :
+10
+i) Calcule los extremos relativos de 𝑓
+ii) Represente gráficamente 𝑓
+iii) Calcule el área del recinto acotado limitado por el eje 𝑂𝑋 y la gráfica de la función 𝑓",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,funciones
+2026,mates_ccss,modelo_6,3A,"a) Dada la población {−5,−2,13,18,20}, se consideran todas las muestras de tamaño 3 obtenidas
+mediante muestreo aleatorio simple Calcule la media y la varianza de la distribución de la variable media
+muestral
+b) Dados dos sucesos 𝐴 y 𝐵 de un mismo espacio muestral, se sabe que 𝑃(𝐴) = 075, 𝑃(𝐵𝑐) =
+08 y 𝑃(𝐴⁄𝐵) = 06 Calcule las siguientes probabilidades:
+𝑃(𝐴∩𝐵), 𝑃(𝐵−𝐴), 𝑃(𝐴∪𝐵), 𝑃(𝐴𝑐 −𝐵)",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,probabilidad
+2026,mates_ccss,modelo_6,3B,"Sean 𝐴 y 𝐵 dos sucesos del espacio muestral asociado a un experimento aleatorio Se sabe que 𝑃(𝐴) es el
+doble de 𝑃(𝐵), 𝑃(𝐵𝑐⁄𝐴) = 075 y 𝑃(𝐴∩𝐵) = 02
+a) Calcule la probabilidad de que ocurra 𝐵
+b) Calcule la probabilidad de que no ocurra ni 𝐴 ni 𝐵 ¿Son los sucesos 𝐴𝑐 y 𝐵𝑐 incompatibles?
+c) Si el experimento se realiza 1350 veces de forma independiente:
+i) Determine la distribución de la variable aleatoria 𝑋: ""Número de veces que ocurre 𝐵""
+ii) Calcule la probabilidad de que 𝐵 ocurra a lo sumo 580 veces, pero más de 499 veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,distribuciones
+2026,mates_ccss,modelo_6,4A,"Una empresa de transporte contrata una consultora para optimizar sus recursos La consultora estudia la distancia
+en kilómetros que recorren en cada viaje los camiones de la empresa, sabiendo que la variable que mide dicha
+distancia se distribuye según una Normal de varianza 225 𝑘𝑚2 y media desconocida Para ello, toma
+aleatoriamente una muestra de 49 viajes y obtiene una media de 325 𝑘𝑚 recorridos por viaje
+a) Calcule un intervalo de confianza al 97% para que la consultora pueda estimar la distancia
+media que recorren por viaje los camiones de la empresa
+b) A la vista del intervalo obtenido, razone si la consultora puede considerar que los camiones de la
+empresa recorren por término medio 310 𝑘𝑚 por viaje que realizan
+c) ¿Cuántos viajes, como mínimo, tendría que seleccionar aleatoriamente la consultora para
+estimar la distancia media que recorren por viaje los camiones de la empresa mediante un intervalo de
+confianza del 99% que tuviera una amplitud inferior a 4 𝑘𝑚?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,inferencia_estadistica
 2025,mates_ccss,modelo_1,1A,"Se considera la matriz 
 a) (175 puntos) Resuelva el sistema de ecuaciones matriciales:
 b) (075 puntos) Halle el rango de las matrices y  ¿Son matrices invertibles?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf,matrices
