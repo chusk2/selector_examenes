@@ -147,10 +147,10 @@ def get_exam_information(file: Path) -> tuple:
     if subject_match:
         subject = subject_match[0]
 
-    modelo_match = re.search(r"modelo_\d{1}", file.name)
-    if modelo_match:
-        modelo = modelo_match[0]
-    return year, subject, modelo
+    exam_match = re.search(r"modelo_\d{1}", file.name)
+    if exam_match:
+        exam = exam_match[0]
+    return year, subject, exam
 
 
 def get_exercise_number(st, year):

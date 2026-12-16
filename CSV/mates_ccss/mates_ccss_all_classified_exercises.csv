@@ -30,7 +30,15 @@ a) Calcule la probabilidad de que un viaje sea ""rápido""
 b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
 ""rápidos""
 c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
-""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,inferencia_estadistica
+""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,distribucion_normal
+2026,mates_ccss,modelo_1,4A,"El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
+distribución Normal de media y desviación típica  La empresa clasifica un viaje como ""rápido"" si el autobús
+tarda menos de minutos en recorrer el trayecto
+a) Calcule la probabilidad de que un viaje sea ""rápido""
+b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
+""rápidos""
+c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
+""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,distribucion_binomial
 2026,mates_ccss,modelo_1,4B,"Un estudio sobre la diabetes en analítica de sangre, determina que la cantidad de hemoglobina glicosilada en
 sangre, en porcentaje, sigue una ley Normal de varianza  Se eligen de forma aleatoria analíticas de sangre
 y se anota la hemoglobina glicosilada, obteniéndose:
@@ -75,7 +83,14 @@ restantes jugadores Calcule la probabilidad de que Paco:
 i) Gane exactamente partidos
 ii) Gane como mucho partidos
 b) Si a lo largo de un año Paco juega partidos, ¿cuál es la probabilidad de que pierda más de
-pero menos de partidos ese año?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,inferencia_estadistica
+pero menos de partidos ese año?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,distribucion_normal
+2026,mates_ccss,modelo_2,4A,"La probabilidad de que Paco gane un partido de bádminton es 
+a) En un torneo participan jugadores (incluido Paco) y cada jugador juega un partido con cada uno de los
+restantes jugadores Calcule la probabilidad de que Paco:
+i) Gane exactamente partidos
+ii) Gane como mucho partidos
+b) Si a lo largo de un año Paco juega partidos, ¿cuál es la probabilidad de que pierda más de
+pero menos de partidos ese año?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_2.pdf,distribucion_binomial
 2026,mates_ccss,modelo_2,4B,"Para estimar en Andalucía la proporción de personas que practican natación como hábito deportivo, se ha
 seleccionado una muestra de personas, de las que practican natación
 a) Con un nivel de confianza del , calcule un intervalo de confianza para estimar la
@@ -129,7 +144,7 @@ gasoil en dicha provincia ¿Qué error máximo de estimación se obtiene?
 b) Suponiendo que el precio medio del litro de gasoil en esa provincia es de 144 € y considerando
 muestras aleatorias de 7 estaciones de servicio, ¿qué distribución de probabilidad sigue la variable aleatoria
 precio medio muestral del litro de gasoil? ¿Cuál es la probabilidad de que el precio medio muestral del litro de
-gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,distribuciones
+gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,probabilidad
 2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
 𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
 a) Calcule la probabilidad de que:
@@ -137,7 +152,7 @@ i) Suceda al menos uno de ellos
 ii) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
 b) Se realiza este experimento aleatorio 11 veces, calcule:
 i) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
-ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,inferencia_estadistica
+ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,distribucion_binomial
 2026,mates_ccss,modelo_4,1A,"Se consideran las matrices , siendo un número
 real
 a) Halle los valores de para que el rango de sea 
@@ -174,7 +189,7 @@ a) Calcule la probabilidad de que la variable aleatoria tome valores comprendido
 
 b) Halle el valor de para el que 
 c) Se consideran muestras de tamaño , ¿qué distribución sigue la variable media muestral?
-¿Qué probabilidad hay de que, elegida una muestra al azar, la media sea superior a ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,distribuciones
+¿Qué probabilidad hay de que, elegida una muestra al azar, la media sea superior a ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,probabilidad
 2026,mates_ccss,modelo_4,4A,"Una comunidad autónoma está analizando el rendimiento de sus estudiantes en la última convocatoria de la Prueba
 de Acceso a la Universidad (PAU) en una determinada materia De los estudiantes presentados,
 cursaron bachillerato en un centro público, lo hicieron en un centro concertado y el resto en un centro privado
@@ -219,7 +234,7 @@ confianza al para estimar la media poblacional ¿Qué error máximo se comete en
 b) Manteniendo el mismo nivel de confianza, ¿qué tamaño mínimo debería tener una nueva
 muestra para que la amplitud del intervalo para la media fuese inferior a ?
 c) Razone qué efecto produciría sobre la amplitud del intervalo una disminución del nivel de
-confianza",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,distribuciones
+confianza",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,probabilidad
 2026,mates_ccss,modelo_5,3B,"Sean y dos sucesos de un mismo espacio muestral tales que:
 a) ¿Son y independientes? ¿Son incompatibles?
 b) Calcule la probabilidad de que:
@@ -232,7 +247,7 @@ según una ley Normal con media y desviación típica
 a) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
 b) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
 completar su trayecto sin incidencias Si usuarios desbloquean un patinete para moverse por la ciudad,
-¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,inferencia_estadistica
+¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,distribucion_normal
 2026,mates_ccss,modelo_6,1A,"En un festival de cine con tres sesiones se venden tres tipos de entradas: Estándar, Premium y VIP En la sesión
 inaugural se vendieron 5 entradas Premium, 20 Estándar y 20 VIP, obteniéndose una recaudación de 1800€ En
 la sesión nocturna se vendieron 10 VIP, 10 Estándar y 5 Premium, recaudándose 1000€ El día de la proyección
@@ -240,7 +255,7 @@ de clausura, el número de entradas Premium superó en 4 al resto de entradas, q
 arrojando una recaudación de 1560€
 a) Calcule el precio de cada tipo de entrada y la recaudación total obtenida
 b) Determine el tipo de entrada con la que se obtuvo una mayor recaudación y el valor de dicha
-recaudación",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,programacion_lineal
+recaudación",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,sistemas_ecuaciones
 2026,mates_ccss,modelo_6,1B,"Una empresa maderera fabrica tableros de dos tipos, DM y aglomerado, a partir de madera triturada
 Para producir 1 𝑚2 de tablero DM se consumen 10 𝑚3 de madera triturada y se obtiene un beneficio de 10€ Para
 producir 1 𝑚2 de tablero aglomerado se consumen 30 𝑚3 de madera triturada y se obtiene un beneficio de 20€
@@ -276,7 +291,7 @@ a) Calcule la probabilidad de que ocurra 𝐵
 b) Calcule la probabilidad de que no ocurra ni 𝐴 ni 𝐵 ¿Son los sucesos 𝐴𝑐 y 𝐵𝑐 incompatibles?
 c) Si el experimento se realiza 1350 veces de forma independiente:
 i) Determine la distribución de la variable aleatoria 𝑋: ""Número de veces que ocurre 𝐵""
-ii) Calcule la probabilidad de que 𝐵 ocurra a lo sumo 580 veces, pero más de 499 veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,distribuciones
+ii) Calcule la probabilidad de que 𝐵 ocurra a lo sumo 580 veces, pero más de 499 veces",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,probabilidad
 2026,mates_ccss,modelo_6,4A,"Una empresa de transporte contrata una consultora para optimizar sus recursos La consultora estudia la distancia
 en kilómetros que recorren en cada viaje los camiones de la empresa, sabiendo que la variable que mide dicha
 distancia se distribuye según una Normal de varianza 225 𝑘𝑚2 y media desconocida Para ello, toma
@@ -320,6 +335,17 @@ b) (075 puntos) Si no ha sido recomendada correctamente, ¿qué probabilidad hay
 c) (05 puntos) De las recomendaciones correctas del género de ciencia ficción, el usuario queda satisfecho con la
 elección de la película en el de las ocasiones ¿Qué probabilidad hay de que la película sea de ciencia ficción,
 esté recomendada correctamente y el usuario haya quedado satisfecho?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf,probabilidad
+2025,mates_ccss,modelo_1,5C,"Un nuevo servicio de streaming utiliza un algoritmo para recomendar películas a sus usuarios en función de las
+películas vistas anteriormente Como la plataforma es de reciente creación, solo tiene disponibles tres géneros:
+ciencia ficción, terror y musicales El de las películas disponibles son de ciencia ficción, la cuarta parte son de
+terror y el resto musicales De las películas de ciencia ficción, el algoritmo hace una recomendación correcta en el
+de las ocasiones, de las de terror, el de las veces y de los musicales, el  Un usuario selecciona al
+azar una película de su lista de recomendaciones:
+a) (125 puntos) ¿Cuál es la probabilidad de que el algoritmo haya hecho una recomendación correcta?
+b) (075 puntos) Si no ha sido recomendada correctamente, ¿qué probabilidad hay de que la película sea de terror?
+c) (05 puntos) De las recomendaciones correctas del género de ciencia ficción, el usuario queda satisfecho con la
+elección de la película en el de las ocasiones ¿Qué probabilidad hay de que la película sea de ciencia ficción,
+esté recomendada correctamente y el usuario haya quedado satisfecho?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_1.pdf,distribucion_binomial
 2025,mates_ccss,modelo_1,6D,"El tiempo que tardan los usuarios de un sistema de salud en conseguir una cita en Atención Primaria sigue una
 distribución Normal con media desconocida y desviación típica días
 a) (175 puntos) Elegidos al azar usuarios, se obtiene que el tiempo medio que tardan en obtener cita en
@@ -392,6 +418,23 @@ hombres, y el resto empleados de nivel operativo, de los que el 5 son mujeres Se
 muestra estratificada de empleados, manteniendo la proporción de cada nivel jerárquico y la distribución de
 género dentro de cada nivel ¿Cuántos empleados deben seleccionarse en cada nivel jerárquico? y dentro de cada
 uno, ¿cuántos hombres y cuántas mujeres deben seleccionarse?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf,inferencia_estadistica
+2025,mates_ccss,modelo_2,7D,"a) (125 puntos) Dada la población , calcule la varianza de la distribución de las medias
+muestrales de tamaño obtenidas mediante muestreo aleatorio simple
+b) (125 puntos) Una empresa multinacional con empleados desea realizar un estudio sobre la brecha
+salarial de género en su organización La empresa está dividida en tres niveles jerárquicos, en los que se tiene
+empleados de nivel ejecutivo, siendo el mujeres, empleados de nivel medio, de los cuales el son
+hombres, y el resto empleados de nivel operativo, de los que el 5 son mujeres Se quiere seleccionar una
+muestra estratificada de empleados, manteniendo la proporción de cada nivel jerárquico y la distribución de
+género dentro de cada nivel ¿Cuántos empleados deben seleccionarse en cada nivel jerárquico? y dentro de cada
+uno, ¿cuántos hombres y cuántas mujeres deben seleccionarse?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_2.pdf,muestreo
+2025,mates_ccss,modelo_3,1A,"a) (175 puntos) En un festival gastronómico gaditano se han vendido entradas para tres eventos culinarios
+Concretamente, entradas para un taller de repostería, para una demostración de cocina gourmet y para
+una cata de vinos de la tierra de Cádiz El total recaudado por la venta de entradas ha sido de  Se sabe que
+el precio de entradas para el taller de repostería coincide con el coste de la suma de entradas para la cata de
+vinos y entrada para la demostración de cocina gourmet Además, el coste de entradas para el taller y entrada
+para la cata de vinos supera en al de entradas para la demostración de cocina gourmet ¿Cuánto cuesta la
+entrada de cada evento?
+b) (075 puntos) Dada la matriz , calcule el rango de y",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf,programacion_lineal
 2025,mates_ccss,modelo_3,1A,"a) (175 puntos) En un festival gastronómico gaditano se han vendido entradas para tres eventos culinarios
 Concretamente, entradas para un taller de repostería, para una demostración de cocina gourmet y para
 una cata de vinos de la tierra de Cádiz El total recaudado por la venta de entradas ha sido de  Se sabe que
@@ -432,6 +475,15 @@ tratamiento
 c) (05 puntos) ¿Cuántos pacientes se espera que mejoren al someterse a ese tratamiento?
 d) (05 puntos) ¿Cuántos pacientes deberían someterse al tratamiento para que el número esperado de pacientes
 que mejoren sea mayor o igual a 12?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf,probabilidad
+2025,mates_ccss,modelo_3,6C,"Un tratamiento experimental para tratar una determinada intolerancia alimentaria mejora al 60% de los pacientes a
+los que se les suministra Cinco pacientes deciden someterse a dicho tratamiento
+a) (075 puntos) Indique la distribución que sigue la variable “número de pacientes de entre los 5 que mejoran con
+este tratamiento” ¿Cuál es la probabilidad de que mejoren cuatro pacientes gracias al tratamiento?
+b) (075 puntos) Calcule la probabilidad de que al menos dos pacientes experimenten mejoría tras someterse al
+tratamiento
+c) (05 puntos) ¿Cuántos pacientes se espera que mejoren al someterse a ese tratamiento?
+d) (05 puntos) ¿Cuántos pacientes deberían someterse al tratamiento para que el número esperado de pacientes
+que mejoren sea mayor o igual a 12?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_3.pdf,distribucion_binomial
 2025,mates_ccss,modelo_3,7D,"En un invernadero de Palos de la Frontera (Huelva), se cultivan fresas y frambuesas Se desea estimar la proporción
 de fresas y frambuesas que se recolectan Para ello, se ha tomado una muestra aleatoria de , obteniéndose
 que de ellos son fresas y el resto frambuesas
@@ -494,6 +546,17 @@ cometido al estimar el peso medio de estas mochilas sea inferior al ?
 c) (05 puntos) El peso medio de las mochilas de los estudiantes de ESO de esa localidad es de y tomando
 una muestra aleatoria de mochilas, ¿qué distribución sigue la variable que mide el peso medio de estas
 mochilas? ¿Cuál es la probabilidad de que el peso medio no supere los ?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2025,mates_ccss,modelo_4,7D,"Se ha realizado un estudio para analizar el peso, en kilogramos, de las mochilas de los estudiantes de ESO de los
+institutos de una localidad Para ello, se seleccionó una muestra aleatoria de mochilas, obteniéndose los
+siguientes datos:
+El peso de las mochilas se distribuye según una ley Normal de desviación típica y media desconocida
+a) (125 puntos) Halle un intervalo de confianza, con un nivel de confianza del , para estimar el peso medio
+de las mochilas escolares
+b) (075 puntos) Para el mismo nivel de confianza, ¿qué tamaño muestral mínimo se debería tomar para que el error
+cometido al estimar el peso medio de estas mochilas sea inferior al ?
+c) (05 puntos) El peso medio de las mochilas de los estudiantes de ESO de esa localidad es de y tomando
+una muestra aleatoria de mochilas, ¿qué distribución sigue la variable que mide el peso medio de estas
+mochilas? ¿Cuál es la probabilidad de que el peso medio no supere los ?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_4.pdf,distribucion_normal
 2025,mates_ccss,modelo_5,1A,"a) (175 puntos) Plantee y resuelva el siguiente problema de forma matricial:
 El gerente de una empresa de productos hospitalarios desea introducir un nuevo producto en el mercado nacional
 Para ello contrata a 3 vendedores que se han encargado de las zonas A, B y C del país, respectivamente El
@@ -544,6 +607,16 @@ c) (05 puntos) Determine el valor esperado del número de personas que contratar
 seleccionadas
 d) (05 puntos) ¿Cuántas personas, de entre las que han visto el anuncio, se deberían seleccionar para que el
 número esperado de personas que contraten el servicio sea mayor o igual a 13?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf,probabilidad
+2025,mates_ccss,modelo_5,5C,"Una empresa de marketing ha lanzado una campaña publicitaria para promocionar un nuevo servicio de energía
+solar para hogares Según estudios previos, se estima que el 20% de las personas que ven el anuncio terminan
+contratando el servicio Para analizar más en profundidad la efectividad de la campaña, se seleccionan
+aleatoriamente a 20 personas que han visto el anuncio
+a) (075 puntos) Calcule la probabilidad de que exactamente 10 personas contraten el servicio
+b) (075 puntos) Determine la probabilidad de que al menos 2 personas contraten el servicio
+c) (05 puntos) Determine el valor esperado del número de personas que contratarán el servicio de entre las
+seleccionadas
+d) (05 puntos) ¿Cuántas personas, de entre las que han visto el anuncio, se deberían seleccionar para que el
+número esperado de personas que contraten el servicio sea mayor o igual a 13?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf,distribucion_binomial
 2025,mates_ccss,modelo_5,6D,"El tiempo de estudio semanal de los estudiantes andaluces, medido en horas, se distribuye según una ley Normal de
 media desconocida y desviación típica 5 horas A partir de una muestra de 81 estudiantes se ha obtenido que el
 intervalo de confianza para la media poblacional es (10794,13206), con un nivel de confianza del 97%
@@ -617,6 +690,13 @@ media muestral del tiempo de adaptación? ¿Cuál es la probabilidad de que el t
 muestra supere los días?
 b) (125 puntos) ¿Qué porcentaje de muestras de tamaño nos proporcionará un tiempo medio de adaptación
 entre y días?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf,inferencia_estadistica
+2025,mates_ccss,modelo_6,7D,"El tiempo de adaptación a la guardería, en días, de los menores de dos años andaluces, sigue una distribución
+Normal de media días y desviación típica días
+a) (125 puntos) Se toma una muestra aleatoria de menores de estas características ¿Qué distribución sigue la
+media muestral del tiempo de adaptación? ¿Cuál es la probabilidad de que el tiempo medio de adaptación de esta
+muestra supere los días?
+b) (125 puntos) ¿Qué porcentaje de muestras de tamaño nos proporcionará un tiempo medio de adaptación
+entre y días?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6.pdf,distribucion_normal
 2024,mates_ccss,modelo_1,1,"0 −  3 2
  − 
 Se consideran las matrices 𝐴 =# ), 𝐵 =,  0- y 𝐶 = ,  -
@@ -660,7 +740,7 @@ mujeres que compran ropa en esa tienda usan la talla 𝑀 y el 10 % la talla �
 talla 𝐿 y el 4% la 𝑋𝐿
 a) (1 punto) ¿Qué porcentaje de mujeres que compran ropa en esa tienda no usan la talla 𝑋𝐿?
 b) (07 puntos) Halle el porcentaje de clientes que no usan la talla 𝐿
-c) (07 puntos) De los clientes que usan la talla 𝑀, ¿qué porcentaje son mujeres?",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_1.pdf,probabilidad
+c) (07 puntos) De los clientes que usan la talla 𝑀, ¿qué porcentaje son mujeres?",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_1.pdf,
 2024,mates_ccss,modelo_1,6,"El 75% de los estudiantes de un centro aprueba la asignatura 𝐴 y un 55% aprueba la asignatura 𝐵 Además, un
 35% del total de estudiantes aprueba ambas Elegido un estudiante al azar de este centro, calcule las siguientes
 probabilidades:
@@ -687,6 +767,16 @@ calcule el error máximo cometido para estimar la cuota mensual media
 c) (1 punto) Si en otra ciudad la cuota mensual de las hipotecas sigue una distribución Normal de media 540 € y
 desviación típica de 150 € , calcule la probabilidad de que la cuota de una hipoteca elegida al azar en dicha ciudad
 esté comprendida entre 600 y 700 euros",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2024,mates_ccss,modelo_1,8,"La cuota mensual de las hipotecas en una ciudad es una variable aleatoria que sigue una distribución Normal de
+media desconocida y desviación típica igual a 140 €
+a) (1 punto) Se toma una muestra aleatoria de hipotecas en dicha ciudad y se obtiene que el intervalo de confianza
+al 95% para la media de las cuotas mensuales es (51765 ,55195) Calcule el valor de la media muestral y el
+tamaño de la muestra elegida
+b) (05 puntos) Escogida otra muestra de 7 hipotecas en esa ciudad y con un nivel de confianza del 97%,
+calcule el error máximo cometido para estimar la cuota mensual media
+c) (1 punto) Si en otra ciudad la cuota mensual de las hipotecas sigue una distribución Normal de media 540 € y
+desviación típica de 150 € , calcule la probabilidad de que la cuota de una hipoteca elegida al azar en dicha ciudad
+esté comprendida entre 600 y 700 euros",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_1.pdf,distribucion_normal
 2024,mates_ccss,modelo_2,1,"Se consideran las matrices
 0  3 2  0
 𝐴 = ( ) 𝐵 = ( ) 𝐶 = ( )
@@ -749,7 +839,17 @@ b) El peso de las sandías sigue una distribución Normal de media 385 𝑘𝑔 
 selecciona, de forma aleatoria, una muestra de 121 sandías
 b1) (05 puntos) Indique la distribución que sigue la media muestral del peso de las sandías
 b2) (1 punto) Calcule la probabilidad de que el peso medio de la muestra esté comprendido entre 36 𝑘𝑔 y
-4 𝑘𝑔",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_2.pdf,inferencia_estadistica
+4 𝑘𝑔",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_2.pdf,distribucion_normal
+2024,mates_ccss,modelo_2,7,"En un invernadero de Almería se realiza un estudio sobre dos de sus productos, melones y sandías
+a) (1 punto) De los 4000 melones recolectados en un determinado periodo, 1420 son de la variedad 𝐴, 980 de
+la 𝐵, 20 de la 𝐶 y el resto de la 𝐷 Si se selecciona una muestra de 200 de estos melones, ¿cuál debe ser la
+composición que debe tener dicha muestra si se realiza mediante muestreo aleatorio estratificado con afijación
+proporcional?
+b) El peso de las sandías sigue una distribución Normal de media 385 𝑘𝑔 y desviación típica 132 𝑘𝑔 Se
+selecciona, de forma aleatoria, una muestra de 121 sandías
+b1) (05 puntos) Indique la distribución que sigue la media muestral del peso de las sandías
+b2) (1 punto) Calcule la probabilidad de que el peso medio de la muestra esté comprendido entre 36 𝑘𝑔 y
+4 𝑘𝑔",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_2.pdf,muestreo
 2024,mates_ccss,modelo_2,8,"Una empresa farmacéutica desea revisar la efectividad de un nuevo medicamento antipirético (reduce la fiebre) Se
 conoce que el tiempo en el que este medicamento comienza a hacer efecto sigue una ley Normal de media
 desconocida y desviación típica de 5 minutos Para estimar la media poblacional, se ha seleccionado una muestra
@@ -762,6 +862,18 @@ que el medicamento comienza a hacer efecto es superior a 35 minutos
 b) (1 punto) Un estudio posterior ha revelado que el tiempo de respuesta a este medicamento sigue una ley Normal
 de media 272 minutos y desviación típica de 5 minutos Determine la probabilidad de que a un paciente con
 fiebre que ha ingerido el medicamento no le haya hecho efecto hasta pasados 20 minutos",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_2.pdf,inferencia_estadistica
+2024,mates_ccss,modelo_2,8,"Una empresa farmacéutica desea revisar la efectividad de un nuevo medicamento antipirético (reduce la fiebre) Se
+conoce que el tiempo en el que este medicamento comienza a hacer efecto sigue una ley Normal de media
+desconocida y desviación típica de 5 minutos Para estimar la media poblacional, se ha seleccionado una muestra
+aleatoria de 10 individuos con fiebre y tras administrarse el medicamento, se han anotado los tiempos en los que
+comienza a remitir Los tiempos obtenidos, en minutos, fueron:
+20, 25, 30, 35, 35, 20, 20, 25, 30, 30
+a) (15 puntos) Determine un intervalo, con un nivel de confianza del 9%, para estimar el tiempo medio de
+respuesta de este medicamento Según el intervalo obtenido, razone si puede admitirse que el tiempo medio en el
+que el medicamento comienza a hacer efecto es superior a 35 minutos
+b) (1 punto) Un estudio posterior ha revelado que el tiempo de respuesta a este medicamento sigue una ley Normal
+de media 272 minutos y desviación típica de 5 minutos Determine la probabilidad de que a un paciente con
+fiebre que ha ingerido el medicamento no le haya hecho efecto hasta pasados 20 minutos",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_2.pdf,distribucion_normal
 2024,mates_ccss,modelo_3,1,"Se consideran las matrices
  0  2  0
 𝑃 = #0  0 ' 𝐽 = #0 2 0 '
@@ -882,6 +994,15 @@ media desconocida y desviación típica de 20 minutos En un mes ese carpintero h
 obteniendo un tiempo medio de fabricación de 40 minutos Halle un intervalo de confianza para el tiempo medio
 de fabricación de una puerta con un nivel de confianza del 97% Determine el error máximo cometido al realizar
 la estimación",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2024,mates_ccss,modelo_4,8,"a) (125 puntos) El tiempo que un carpintero necesita para fabricar una mesa sigue una distribución Normal de
+media 60 minutos y desviación típica de 30 minutos Si en un mes ese carpintero ha fabricado 100 mesas,
+calcule la probabilidad de que el tiempo medio de fabricación de las mesas de esa muestra sea superior a 54
+minutos
+b) (125 puntos) El tiempo que un carpintero necesita para fabricar una puerta sigue una distribución Normal de
+media desconocida y desviación típica de 20 minutos En un mes ese carpintero ha fabricado 25 puertas,
+obteniendo un tiempo medio de fabricación de 40 minutos Halle un intervalo de confianza para el tiempo medio
+de fabricación de una puerta con un nivel de confianza del 97% Determine el error máximo cometido al realizar
+la estimación",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_4.pdf,distribucion_normal
 2024,mates_ccss,modelo_5,1,"Se consideran las matrices
   −2
 𝐴 = (𝑎−3 𝑎− ) 𝐵 = (− 3 2) 𝐶 = (−2  4), siendo 𝑎 un número real
@@ -946,7 +1067,7 @@ tiene 500 individuos y que el 𝐸 tiene 400, determine el tamaño de cada estra
 3
 las muestras en cada estrato
 b) (1 punto) Dada la población {−3,−1,2,5,}, se consideran todas las muestras posibles de tamaño 2 obtenidas
-mediante muestreo aleatorio simple Calcule la media y la varianza de la distribución de las medias muestrales",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_5.pdf,inferencia_estadistica
+mediante muestreo aleatorio simple Calcule la media y la varianza de la distribución de las medias muestrales",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_5.pdf,muestreo
 2024,mates_ccss,modelo_5,8,"Se desea conocer la proporción de habitantes de una determinada ciudad que realizan turismo sostenible durante
 sus vacaciones Para ello se selecciona al azar una muestra de 2500 habitantes, resultando que 125 realizan
 turismo sostenible
@@ -1004,7 +1125,7 @@ BLOQUE D",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_6.pdf,p
 a) (1 punto) ¿Qué porcentaje de plantas tiene una altura comprendida entre 135 𝑐𝑚 y 155 𝑐𝑚?
 b) (05 puntos) ¿Qué altura, como mínimo, debe tener una planta para estar entre el 50% de las más altas?
 c) (1 punto) Se selecciona una muestra aleatoria de 16 plantas Halle la probabilidad de que la altura media de las
-plantas de esta muestra esté comprendida entre 140 𝑐𝑚 y 151 𝑐𝑚",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_6.pdf,inferencia_estadistica
+plantas de esta muestra esté comprendida entre 140 𝑐𝑚 y 151 𝑐𝑚",PDF/examenes_mates_ccss/2024_mates_ccss/2024_mates_ccss_modelo_6.pdf,distribucion_normal
 2024,mates_ccss,modelo_6,8,"Se desea estimar la proporción de personas que viajan en tren con su mascota Para ello, se selecciona una muestra
 aleatoria de 300 viajeros, obteniéndose que 12 de ellos viajan con su mascota
 a) (125 puntos) Obtenga un intervalo, con un nivel de confianza del 97%, para estimar la proporción de personas
@@ -1078,6 +1199,14 @@ receta Se dispone de dos proveedores, siendo la matriz de precios en euros por k
  Los costes de transporte en euros por lata según cada proveedor vienen dados por la matriz
  La conservera quiere obtener un beneficio de céntimos por lata Una distribuidora compra
 latas de la primera receta, siendo del primer proveedor, y otras de la segunda receta, siendo
+del primer proveedor ¿Cuánto debe cobrar la conservera por el pedido de esta distribuidora?",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_2.pdf,programacion_lineal
+2023,mates_ccss,modelo_2,1,"(25 puntos) Una conservera fabrica latas de pisto con tomate, cebolla y pimiento siguiendo dos recetas distintas
+La matriz indica los gramos necesarios de cada producto para conseguir una lata de cada
+receta Se dispone de dos proveedores, siendo la matriz de precios en euros por kilo de cada producto
+ Los costes de producción de cada receta en euros por lata vienen dados por la matriz
+ Los costes de transporte en euros por lata según cada proveedor vienen dados por la matriz
+ La conservera quiere obtener un beneficio de céntimos por lata Una distribuidora compra
+latas de la primera receta, siendo del primer proveedor, y otras de la segunda receta, siendo
 del primer proveedor ¿Cuánto debe cobrar la conservera por el pedido de esta distribuidora?",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_2.pdf,matrices
 2023,mates_ccss,modelo_2,2,"(5 puntos) Una compañía de transporte marítimo de mercancías dispone de dos barcos y para realizar
 una determinada ruta, durante un año, entre dos ciudades costeras europeas El barco no puede realizar más
@@ -1128,7 +1257,7 @@ a) (125 puntos) Si se toma una muestra aleatoria de individuos que han comenzado
 de gafas, ¿qué distribución sigue la media muestral del tiempo de adaptación? ¿Cuál es la probabilidad de que
 el tiempo medio de adaptación a las gafas progresivas para dicha muestra supere los días?
 b) (125 puntos) Si la muestra elegida es de tamaño ¿Cuál es la probabilidad de que el tiempo medio
-muestral de adaptación a las gafas progresivas diste de días a lo sumo día?",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_2.pdf,inferencia_estadistica
+muestral de adaptación a las gafas progresivas diste de días a lo sumo día?",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_2.pdf,distribucion_normal
 2023,mates_ccss,modelo_3,1,"(25 puntos) El aforo de un campo de fútbol es de personas Según el reglamento establecido por la
 federación de fútbol, como máximo deben ponerse a la venta entradas para los aficionados del equipo
 visitante y por cada aficionado visitante debe haber dos aficionados locales como mínimo y cuatro aficionados
@@ -1172,6 +1301,12 @@ a) (125 puntos) Se elige una muestra aleatoria de gambas obteniéndose una media
 Calcule un intervalo de confianza al para estimar el peso medio de la gamba roja
 b) (125 puntos) Sabiendo que la media poblacional es y escogiendo una muestra aleatoria de
 gambas, calcule la probabilidad de que el peso medio de la muestra sea superior a",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_3.pdf,inferencia_estadistica
+2023,mates_ccss,modelo_3,7,"El peso de la gamba roja de Garrucha, en gramos, sigue una distribución Normal de media poblacional
+desconocida y desviación típica 
+a) (125 puntos) Se elige una muestra aleatoria de gambas obteniéndose una media de 
+Calcule un intervalo de confianza al para estimar el peso medio de la gamba roja
+b) (125 puntos) Sabiendo que la media poblacional es y escogiendo una muestra aleatoria de
+gambas, calcule la probabilidad de que el peso medio de la muestra sea superior a",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_3.pdf,distribucion_normal
 2023,mates_ccss,modelo_3,8,"Se desea estimar la proporción de clientes de una compañía de seguros que han requerido el servicio de
 asistencia en carretera Para ello, se ha recogido una muestra aleatoria de asegurados resultando que
 han requerido este servicio
@@ -1233,6 +1368,15 @@ tomar la muestra para obtener un intervalo de confianza con una amplitud máxima
 c) (1 punto) Suponiendo que la media poblacional es de y tomando muestras aleatorias de
 piezas, ¿qué distribución de probabilidad sigue la variable aleatoria diámetro medio muestral? ¿Cuál es la
 probabilidad de que el diámetro medio muestral esté comprendido entre y ?",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2023,mates_ccss,modelo_4,7,"Una empresa fabrica piezas cuyo diámetro sigue una distribución Normal de media desconocida y varianza
+
+a) (05 puntos) Se seleccionan al azar piezas obteniéndose un diámetro medio de  Determine
+un intervalo de confianza al para estimar el diámetro medio de las piezas fabricadas por la empresa
+b) (05 puntos) Con el mismo nivel de confianza del apartado anterior, ¿de qué tamaño mínimo habría que
+tomar la muestra para obtener un intervalo de confianza con una amplitud máxima de ?
+c) (1 punto) Suponiendo que la media poblacional es de y tomando muestras aleatorias de
+piezas, ¿qué distribución de probabilidad sigue la variable aleatoria diámetro medio muestral? ¿Cuál es la
+probabilidad de que el diámetro medio muestral esté comprendido entre y ?",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_4.pdf,distribucion_normal
 2023,mates_ccss,modelo_4,8,"Se selecciona una muestra aleatoria de habitantes de una ciudad, a los que se les pregunta si creen que
 llevan una dieta saludable De las personas encuestadas, han contestado afirmativamente, mientras que el
 resto ha respondido que no
@@ -1273,6 +1417,14 @@ sin importar el orden
 c) (0 puntos) Halle la probabilidad de que, al lanzar dos veces la moneda, se obtenga al menos una cara
 d) (07 puntos) Si al lanzar la moneda dos veces observamos que ha salido al menos una cara, halle la
 probabilidad de que se obtengan dos caras",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_5.pdf,probabilidad
+2023,mates_ccss,modelo_5,5,"Disponemos de una moneda trucada en la que la probabilidad de obtener cara, al lanzarla, es el doble de la de
+obtener cruz
+a) (0 puntos) Halle la probabilidad de que, al lanzar la moneda, se obtenga cara
+b) (07 puntos) Halle la probabilidad de que, al lanzar dos veces la moneda, se obtenga una cara y una cruz
+sin importar el orden
+c) (0 puntos) Halle la probabilidad de que, al lanzar dos veces la moneda, se obtenga al menos una cara
+d) (07 puntos) Si al lanzar la moneda dos veces observamos que ha salido al menos una cara, halle la
+probabilidad de que se obtengan dos caras",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_5.pdf,distribucion_binomial
 2023,mates_ccss,modelo_5,6,"En una base de datos de correos electrónicos se ha observado que el de los correos recibidos son spam
 Además, se ha observado que la palabra ""lottery"" ha aparecido en el de los correos que son spam y en el
 de los correos que no lo son
@@ -1291,7 +1443,7 @@ b) En un centro de enseñanza la calificación media de los estudiantes fue de p
 típica de puntos Se seleccionó aleatoriamente una muestra de estudiantes
 b1) (025 puntos) Indique la distribución que sigue la media de las muestras de tamaño 
 b2) (1 punto) Calcule la probabilidad de que la media de las calificaciones de los estudiantes de una de
-esas muestras esté comprendida entre y puntos",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_5.pdf,inferencia_estadistica
+esas muestras esté comprendida entre y puntos",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_5.pdf,muestreo
 2023,mates_ccss,modelo_5,8,"Se desea estimar la proporción de donantes de sangre en una universidad Para ello se toma una muestra
 aleatoria de personas de esa universidad, resultando que son donantes de sangre
 a) (125 puntos) Calcule un intervalo de confianza, con un nivel del , para estimar la proporción
@@ -1348,7 +1500,7 @@ juveniles, adultos y seniors Se quiere seleccionar una muestra de personas del g
 utilizando un muestreo estratificado con afijación proporcional ¿Cuál será la composición que debe tener dicha
 muestra?
 b) (15 puntos) Dada la población , calcule la varianza de la distribución de las medias
-muestrales de tamaño obtenidas mediante muestreo aleatorio simple",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_6.pdf,inferencia_estadistica
+muestrales de tamaño obtenidas mediante muestreo aleatorio simple",PDF/examenes_mates_ccss/2023_mates_ccss/2023_mates_ccss_modelo_6.pdf,muestreo
 2023,mates_ccss,modelo_6,8,"En el otoño de 2021, el municipio de El Paso en la Isla de La Palma sufrió la erupción del volcán Cumbre Vieja Al
 finalizar la erupción, se escogió una muestra de casas resultando que de ellas estaban afectadas por la
 erupción
@@ -1419,6 +1571,15 @@ cometido, al estimar el número medio de días que estos titulados tardan en enc
 c) (05 puntos) Suponiendo 𝜇 = 761 días y tomando muestras aleatorias de 36 titulados, ¿qué distribución de
 probabilidad sigue la variable aleatoria media muestral? ¿Cuál es la probabilidad de que la media muestral sea
 superior a  días?",PDF/examenes_mates_ccss/2022_mates_ccss/2022_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2022,mates_ccss,modelo_1,8,"El número de días que los titulados en un cierto máster tardan en encontrar su primer trabajo sigue una distribución
+Normal de media 𝜇 desconocida y desviación típica 3 días
+a) (1 punto) Se elige una muestra aleatoria de 100 titulados obteniéndose una media muestral de 1 días Calcule
+un intervalo de confianza al 97% para estimar la media poblacional
+b) (1 punto) Con un nivel de confianza del 92%, calcule el tamaño muestral mínimo necesario para que el error
+cometido, al estimar el número medio de días que estos titulados tardan en encontrar trabajo, sea inferior a un día
+c) (05 puntos) Suponiendo 𝜇 = 761 días y tomando muestras aleatorias de 36 titulados, ¿qué distribución de
+probabilidad sigue la variable aleatoria media muestral? ¿Cuál es la probabilidad de que la media muestral sea
+superior a  días?",PDF/examenes_mates_ccss/2022_mates_ccss/2022_mates_ccss_modelo_1.pdf,distribucion_normal
 2022,mates_ccss,modelo_2,1,"(25 puntos) Una pastelería decide preparar dos tipos de cajas de pastelitos para regalar a los clientes en su
 inauguración En total dispone de 20 piononos y 50 pestiños En la caja del primer tipo habrá 3 piononos y 2
 pestiños y en la del segundo tipo 4 piononos y 6 pestiños Deben preparar al menos 9 cajas del segundo tipo
@@ -1525,7 +1686,7 @@ personas En dicha población se realiza un muestreo estratificado por afijación
 personas del tercer estrato Determine el tamaño total de la muestra y su composición
 b) (125 puntos) Dada la población {1,4,}, establezca todas las muestras posibles de tamaño 2 que se puedan
 formar mediante muestreo aleatorio simple y determinar la media y la desviación típica de las medias muestrales
-obtenidas con todas estas muestras",PDF/examenes_mates_ccss/2022_mates_ccss/2022_mates_ccss_modelo_3.pdf,inferencia_estadistica
+obtenidas con todas estas muestras",PDF/examenes_mates_ccss/2022_mates_ccss/2022_mates_ccss_modelo_3.pdf,muestreo
 2022,mates_ccss,modelo_3,8,"Se desea estimar la proporción de estudiantes de una universidad que proceden de otras provincias, para ello se
 selecciona una muestra de tamaño 2100 de los que 630 lo cumplen
 a) (125 puntos) Calcule un intervalo de confianza con un nivel del 975% para estimar la proporción poblacional
@@ -2014,7 +2175,7 @@ el cuarto 6000 Sabiendo que el muestreo se hace con a(cid:28)jaci(cid:243)n prop
 35 personas del primer tramo, calcule el tamaæo de la muestra total y su composici(cid:243)n
 b) (125puntos) Dada la poblaci(cid:243)n {1, 3, 5}, establezca todas las muestras posibles de tamaæo 2 que
 se puedan formar mediante muestreo aleatorio simple y determine la media y la desviaci(cid:243)n t(cid:23)pica
-de las medias muestrales obtenidas con todas estas muestras",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_4.pdf,inferencia_estadistica
+de las medias muestrales obtenidas con todas estas muestras",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_4.pdf,muestreo
 2021,mates_ccss,modelo_4,8,"Se quiere estimar la proporci(cid:243)n de imprentas de una regi(cid:243)n que incluyen el uso de celulosa reciclada en
 los libros que imprimen Para ello, se ha tomado una muestra aleatoria de 50 imprentas de esa regi(cid:243)n y
 en ella hay 12 que usan dicho material
@@ -2083,6 +2244,16 @@ suma de los pesos ha sido de 63744g Halle un intervalo de con(cid:2)anza al 90% 
 medio real de los paquetes de arroz de esa marca
 c) (025puntos)Alavistadelintervaloobtenidoyteniendoencuentaqueelpesoquemarcaelpaquete
 es de 1000g, (cid:190)cree que la denuncia tiene base?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5.pdf,inferencia_estadistica
+2021,mates_ccss,modelo_5,8,"El peso de los paquetes de arroz de una marca comercial concreta sigue una ley Normal de media 1000g
+y varianza 256g2
+a) (075puntos) Calcule la probabilidad de que el peso medio de las muestras de tamaæo 64 sea menor
+que 996g
+b) (15 puntos) Tras varias denuncias presentadas por falta de peso en los citados paquetes, una or-
+ganizaci(cid:243)n de consumidores ha procedido a tomar una muestra de 64 paquetes, resultando que la
+suma de los pesos ha sido de 63744g Halle un intervalo de con(cid:2)anza al 90% para estimar el peso
+medio real de los paquetes de arroz de esa marca
+c) (025puntos)Alavistadelintervaloobtenidoyteniendoencuentaqueelpesoquemarcaelpaquete
+es de 1000g, (cid:190)cree que la denuncia tiene base?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5.pdf,distribucion_normal
 2021,mates_ccss,modelo_6,1,"(25puntos) Una empresa de recambios industriales produce dos tipos de bater(cid:237)as, A y B Su producci(cid:243)n
 semanal debe ser de al menos 0 bater(cid:237)as en total y el nœmero de bater(cid:237)as de tipo B no puede superar en
 mÆs de 0 unidades a las fabricadas de tipo A Cada bater(cid:237)a de tipo A tiene unos gastos de producci(cid:243)n de
@@ -2144,6 +2315,14 @@ proporcional al nœmero de matriculados en cada titulaci(cid:243)n
 2 (cid:190)CuÆntos alumnos debe haber en la muestra y cuÆntos de cada titulaci(cid:243)n?
 b) (1punto) Dada la poblaci(cid:243)n {a, 10, 12, 11, 18}, (cid:190)cuÆnto debe valer a, sabiendo que la media de las
 medias muestrales de tamaæo 3, obtenidas mediante muestreo aleatorio simple, es 132?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_6.pdf,inferencia_estadistica
+2021,mates_ccss,modelo_6,7,"a) (15 puntos) En una Escuela PolitØcnica hay matriculados en el œltimo curso 60 estudiantes de
+Ingenier(cid:23)a ElØctrica, 40 de Ingenier(cid:23)a InformÆtica, 30 de Ingenier(cid:23)a Civil, 50 de Ingenier(cid:23)a MecÆnica
+y20deIngenier(cid:23)aAeronÆuticaSequierehacerunaencuestaal20%deestosestudiantes,demanera
+proporcional al nœmero de matriculados en cada titulaci(cid:243)n
+1 (cid:190)QuØ tipo de muestreo se debe emplear?
+2 (cid:190)CuÆntos alumnos debe haber en la muestra y cuÆntos de cada titulaci(cid:243)n?
+b) (1punto) Dada la poblaci(cid:243)n {a, 10, 12, 11, 18}, (cid:190)cuÆnto debe valer a, sabiendo que la media de las
+medias muestrales de tamaæo 3, obtenidas mediante muestreo aleatorio simple, es 132?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_6.pdf,muestreo
 2021,mates_ccss,modelo_6,8,"Se desea estimar la proporci(cid:243)n de individuos mayores de edad de una localidad que estÆn en contra de
 la construcci(cid:243)n de una central nuclear en su tØrmino municipal Para ello, se pregunta a 100 individuos
 mayores de edad de esa localidad, elegidos de forma aleatoria, resultando que 45 de ellos rechazan la
@@ -2217,7 +2396,7 @@ ti(cid:28)cado con a(cid:28)jaci(cid:243)n proporcional, en el que se han elegid
 Determine el tamaæo de la muestra total obtenida con este muestreo y su composici(cid:243)n
 b) (15 puntos) Dada la poblaci(cid:243)n P = {2,4,6}, construya todas las muestras posibles de tamaæo 2
 que se puedan formar mediante muestreo aleatorio simple y halle la desviaci(cid:243)n t(cid:23)pica de las medias
-muestrales obtenidas con todas esas muestras",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf,inferencia_estadistica
+muestrales obtenidas con todas esas muestras",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_1.pdf,muestreo
 2020,mates_ccss,modelo_1,8,"Se ha tomado una muestra de 16 pacientes tratados por un especialista y se ha observado que el tiempo
 de espera en su consulta, en minutos, ha sido de:
  92 10 5 12 9 113 7 5 3 76 9 94 105 9 6
@@ -2362,7 +2541,7 @@ b) (05 puntos) Si se consideran muestras de hogares andaluces de tamaæo 100, (c
 probabilidad sigue la variable aleatoria (cid:16)Renta media anual muestral(cid:17)?
 c) (1 punto) Suponiendo que la renta media anual poblacional de los hogares andaluces es µ = 24,
 (cid:190)cuÆl es la probabilidad de que en una muestra de tamaæo 100 la renta media anual muestral sea
-superior a 25?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf,inferencia_estadistica
+superior a 25?",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_3.pdf,distribucion_normal
 2020,mates_ccss,modelo_4,1,"(25puntos) Un cocinero tiene que hacer el postre para una cena y le han encargado dos de sus mejores
 creaciones: Delicia Roja y Delicia Negra Para elaborar  kg de Delicia Roja son necesarias 3 tarrinas de
 fresas y  tableta de chocolate y para elaborar  kg de Delicia Negra se necesita  tarrina de fresas y 2
@@ -2425,7 +2604,7 @@ b) (1punto)Calculeelporcentajedeprofesoresquenoocupancargosdirectivosnipertenece
 comisi(cid:243)n
 c) (05 puntos) De los profesores que ocupan un cargo directivo, (cid:190)quØ porcentaje pertenece a alguna
 comisi(cid:243)n?
-BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf,probabilidad
+BLOQUED",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_4.pdf,
 2020,mates_ccss,modelo_4,7,"La distancia en kil(cid:243)metros recorrida al d(cid:23)a por los veh(cid:23)culos de una empresa de coches de alquiler sigue
 una distribuci(cid:243)n Normal de media desconocida y varianza 225 Se toma una muestra aleatoria simple de
 36 coches y se obtiene el intervalo de con(cid:28)anza (15365, 16235) para la media poblacional
@@ -2575,6 +2754,15 @@ b) (1punto) Calcule un intervalo de con(cid:2)anza al 97% para estimar la cantid
 que suministra la mÆquina
 c) (1punto) Calcule, con el mismo nivel de con(cid:2)anza, el tamaæo muestral m(cid:237)nimo que se ha de tomar
 para que, al estimar la cantidad media de cafØ por taza, el error cometido sea inferior a 02 cm3",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf,inferencia_estadistica
+2020,mates_ccss,modelo_6,8,"LacantidaddecafØportazaquesuministraunamÆquinadecafØsigueunadistribuci(cid:243)nNormalconmedia
+desconocida y desviaci(cid:243)n t(cid:237)pica 0 cm3 En una muestra de 45 tazas suministradas por esa mÆquina, se
+ha medido un total de 5400 cm3 de cafØ
+a) (05 puntos) Calcule el estimador puntual para la cantidad media de cafØ por taza que suministra
+la mÆquina
+b) (1punto) Calcule un intervalo de con(cid:2)anza al 97% para estimar la cantidad media de cafØ por taza
+que suministra la mÆquina
+c) (1punto) Calcule, con el mismo nivel de con(cid:2)anza, el tamaæo muestral m(cid:237)nimo que se ha de tomar
+para que, al estimar la cantidad media de cafØ por taza, el error cometido sea inferior a 02 cm3",PDF/examenes_mates_ccss/2020_mates_ccss/2020_mates_ccss_modelo_6.pdf,distribucion_normal
 2019,mates_ccss,modelo_1,1A,"a) (1punto) Se considera el recinto cuadrado de vØrtices (1, 0), (0, 1),(−1, 0) y (0, −1)
 Indique en quØ puntos del recinto se alcanzan el valor mÆximo de la funci(cid:243)n F(x,y) = 3x+2y+7
 y el valor m(cid:237)nimo de la funci(cid:243)n G(x,y) = x+y+6, calculando dichos valores
@@ -2582,7 +2770,7 @@ b) (15puntos) Resuelva la ecuaci(cid:243)n matricial (A−At)·X = B, siendo A y
 (cid:18) (cid:19) (cid:18) (cid:19)
 5 −2 −1 3
 A = B =
-3 1 2 −1",PDF/examenes_mates_ccss/2019_mates_ccss/2019_mates_ccss_modelo_1.pdf,matrices
+3 1 2 −1",PDF/examenes_mates_ccss/2019_mates_ccss/2019_mates_ccss_modelo_1.pdf,programacion_lineal
 2019,mates_ccss,modelo_1,1B,"Se consideran las matrices
  
 (cid:18) (cid:19) 2 0 (cid:18) (cid:19)
@@ -2747,6 +2935,14 @@ a cada refresco
 b) (1punto) (cid:190)CuÆl debe ser el tamaæo m(cid:237)nimo de la muestra para que el intervalo de con(cid:28)anza corres-
 pondiente al 80% tenga una amplitud como mÆximo de 5mg?
 OPCIÓN B",PDF/examenes_mates_ccss/2019_mates_ccss/2019_mates_ccss_modelo_3.pdf,inferencia_estadistica
+2019,mates_ccss,modelo_3,4A,"La cantidad de azœcar que aæade un fabricante de refrescos a sus productos sigue una ley Normal cuya
+varianza es 225mg2 Se ha seleccionado al azar una muestra de 25 refrescos de ese fabricante, en la que
+se ha obtenido una media de 175mg de azœcar aæadido por refresco
+a) (15puntos) Determine un intervalo de con(cid:28)anza al 90% para la cantidad media de azœcar aæadida
+a cada refresco
+b) (1punto) (cid:190)CuÆl debe ser el tamaæo m(cid:237)nimo de la muestra para que el intervalo de con(cid:28)anza corres-
+pondiente al 80% tenga una amplitud como mÆximo de 5mg?
+OPCIÓN B",PDF/examenes_mates_ccss/2019_mates_ccss/2019_mates_ccss_modelo_3.pdf,distribucion_normal
 2019,mates_ccss,modelo_3,4B,"o
 La Consejer(cid:237)a de Educaci(cid:243)n elige una muestra de 5000 estudiantes de 1 de Bachillerato de Ciencias
 Sociales y los encuesta para conocer la opini(cid:243)n que tienen sobre la elecci(cid:243)n de cierta materia entre las
@@ -2998,6 +3194,15 @@ b) (1 punto) Calcule el tamaño mínimo de la muestra que se ha de tomar, para q
 peso medio de esa variedad de ciruelas con un nivel de confianza del 99%, el error cometido sea
 inferior a 1 gramo
 OPCIÓN B",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2018,mates_ccss,modelo_1,4A,"El peso de las ciruelas de una determinada variedad sigue una distribución Normal con media
+desconocida y desviación típica 3 gramos Se eligen al azar 25 ciruelas de esa variedad y se pesan,
+resultando un peso medio de 60 gramos
+a) (15 puntos) Calcule un intervalo al 95% de confianza para estimar el peso medio de las ciruelas
+de esa variedad
+b) (1 punto) Calcule el tamaño mínimo de la muestra que se ha de tomar, para que al estimar el
+peso medio de esa variedad de ciruelas con un nivel de confianza del 99%, el error cometido sea
+inferior a 1 gramo
+OPCIÓN B",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_1.pdf,distribucion_normal
 2018,mates_ccss,modelo_1,4B,"Se desea estimar el porcentaje de jóvenes que utilizan una determinada red social Para ello se escoge
 una muestra aleatoria simple de 500 jóvenes y de ellos 410 afirman utilizarla
 a) (15 puntos) Calcule el intervalo de confianza para la proporción de jóvenes que usa esa red
@@ -3131,6 +3336,16 @@ clientes que han comprado ese día
 c) (1 punto) Si deseamos que el error máximo cometido, con el mismo nivel de confianza, sea
 2 euros, ¿cuál ha de ser el tamaño mínimo de la muestra?
 OPCIÓN B",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_3.pdf,inferencia_estadistica
+2018,mates_ccss,modelo_3,4A,"A la salida de unos grandes almacenes se ha tomado una muestra aleatoria simple de 100
+clientes, a los que se les ha preguntado por el gasto que han realizado, obteniéndose una media
+muestral de 110 euros Se sabe que el gasto sigue una distribución Normal con desviación
+típica 20 euros
+a) (05 puntos) ¿Qué distribución de probabilidad sigue la media muestral?
+b) (1 punto) Obtenga un intervalo de confianza al 90%, para el gasto medio de todos los
+clientes que han comprado ese día
+c) (1 punto) Si deseamos que el error máximo cometido, con el mismo nivel de confianza, sea
+2 euros, ¿cuál ha de ser el tamaño mínimo de la muestra?
+OPCIÓN B",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_3.pdf,distribucion_normal
 2018,mates_ccss,modelo_3,4B,"Se quiere estimar la proporción de estudiantes que asiste de forma regular al cine Para ello, se
 toma una muestra aleatoria simple de tamaño 300 y se obtiene que de ellos, 210 acuden con
 regularidad al cine
@@ -3255,7 +3470,7 @@ en la zona B?",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_5.
 2018,mates_ccss,modelo_5,4A,"Se dispone de cuatro tornillos de 1, 2, 3 y 4 gramos de peso respectivamente
 a) (125 puntos) Mediante muestreo aleatorio simple, exprese todas las muestras posibles de tamaño 2
 b) (125 puntos) Determine la media y la varianza de los pesos medios muestrales
-OPCIÓN B",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_5.pdf,inferencia_estadistica
+OPCIÓN B",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_5.pdf,muestreo
 2018,mates_ccss,modelo_5,4B,"En un estudio sobre la utilización de nuevas tecnologías entre los estudiantes de Bachillerato, se ha
 realizado una encuesta a 500 estudiantes elegidos mediante muestreo aleatorio simple, resultando que
 380 de ellos son usuarios de una determinada red social
@@ -3432,7 +3647,7 @@ b) (1 punto) Para a =3 y b = −2, estudie la monotonía y curvatura de la funci
 % de la población escucha la cadena A, el 40 % escucha la cadena B y el 20 % oye ambas
 a) (1 punto) Halle el porcentaje de la población que escucha alguna de las dos cadenas
 b) (05 puntos) Calcule el porcentaje de la población que escucha solo la cadena B
-c) (1 punto) Halle el porcentaje de la población que escucha solo una de las dos cadenas",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_2.pdf,probabilidad
+c) (1 punto) Halle el porcentaje de la población que escucha solo una de las dos cadenas",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_2.pdf,
 2017,mates_ccss,modelo_2,3B,"A una asamblea en la Universidad asisten 420 alumnos de los cuales 180 son de
 Empresariales, 72 de Relaciones Laborales y el resto de Derecho Un tercio de los alumnos
 de Empresariales, dos tercios de los de Derecho y 16 alumnos de Relaciones Laborales
@@ -3532,6 +3747,13 @@ a) (125 puntos) ¿Qué amplitud tendrá dicho intervalo?
 b) (125 puntos) Obtenga el intervalo sabiendo que los pesos, en gramos, de los paquetes
 son:
 10 99 1004 95 101 98 102 10 103",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_3.pdf,inferencia_estadistica
+2017,mates_ccss,modelo_3,4B,"El peso de los paquetes de levadura de una marca sigue una ley Normal de desviación
+típica 03 g Se desea construir un intervalo de confianza, al 98 %, para estimar la media
+Para ello, se toma una muestra aleatoria de 9 paquetes
+a) (125 puntos) ¿Qué amplitud tendrá dicho intervalo?
+b) (125 puntos) Obtenga el intervalo sabiendo que los pesos, en gramos, de los paquetes
+son:
+10 99 1004 95 101 98 102 10 103",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_3.pdf,distribucion_normal
 2017,mates_ccss,modelo_4,1A,"2 1  1 1 2 4  1 0 1
 Sean las matrices A  , B   , C   y D  
        
@@ -3654,7 +3876,7 @@ media 165 cm y desviación típica 10 cm
 a) (1 punto) ¿Qué distribución sigue la altura media de las muestras de tamaño 25?
 b) (15 puntos) Se elige al azar una muestra de 25 estudiantes y se les mide la altura
 ¿Cuál es la probabilidad de que la altura media de esa muestra supere 160 cm?
-OPCIÓN B",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_5.pdf,inferencia_estadistica
+OPCIÓN B",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_5.pdf,distribucion_normal
 2017,mates_ccss,modelo_5,4B,"La puntuación obtenida por los participantes en una prueba es una variable aleatoria que
 sigue una distribución Normal con una desviación típica de 6 puntos Se toma una muestra
 aleatoria de 64 participantes en esa prueba, resultando una puntuación media de 35 puntos
@@ -3714,6 +3936,15 @@ especie de tortugas
 b) (1 punto) Calcule el tamaño mínimo que debe tener una muestra para que el error de
 estimación de la vida media no sea superior a 5 años, con un nivel de confianza del 98 %
 OPCIÓN B",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_6.pdf,inferencia_estadistica
+2017,mates_ccss,modelo_6,4A,"El tiempo de vida de una determinada especie de tortuga es una variable aleatoria que
+sigue una ley Normal de desviación típica 10 años Se toma una muestra aleatoria simple
+de 10 tortugas y se obtienen los siguientes valores:
+46 38 59 29 34 32 38 21 44 34
+a) (15 puntos) Determine un intervalo de confianza, al 95 %, para la vida media de dicha
+especie de tortugas
+b) (1 punto) Calcule el tamaño mínimo que debe tener una muestra para que el error de
+estimación de la vida media no sea superior a 5 años, con un nivel de confianza del 98 %
+OPCIÓN B",PDF/examenes_mates_ccss/2017_mates_ccss/2017_mates_ccss_modelo_6.pdf,distribucion_normal
 2017,mates_ccss,modelo_6,4B,"En una muestra, elegida al azar, de 100 estudiantes de una Universidad, se ha observado
 que 25 desayunan en la cafetería del campus
 a) (125 puntos) Determine, con un nivel de confianza del 95 %, un intervalo de confianza
@@ -4001,7 +4232,7 @@ desviación típica 8 kg
 a) (075 puntos) ¿Qué distribución sigue la media de los pesos de las muestras de habitantes de
 tamaño 64 extraídas de esa ciudad?
 b) (175 puntos) Si se extrae una muestra aleatoria de tamaño 100 de esa ciudad, ¿cuál es la
-probabilidad de que el peso medio de esa muestra esté comprendido entre 64 y 65 kg?",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_4.pdf,inferencia_estadistica
+probabilidad de que el peso medio de esa muestra esté comprendido entre 64 y 65 kg?",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_4.pdf,distribucion_normal
 2016,mates_ccss,modelo_5,1A," 1 2  2 1 3 1 1 0 
 Sean las matrices A  , B   y C   
      
@@ -4062,7 +4293,7 @@ tamaño de la muestra total y su composición, sabiendo que el muestreo se hace 
 afijación proporcional y se han elegido al azar 375 personas del primer estrato
 b) (125 puntos) Dada la población 2,4,6 construya todas las muestras posibles de
 tamaño 2, que se puedan formar mediante muestreo aleatorio simple, y halle la varianza de
-las medias muestrales de todas las muestras",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_5.pdf,inferencia_estadistica
+las medias muestrales de todas las muestras",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_5.pdf,muestreo
 2015,mates_ccss,modelo_1,1A,"2 1  3 2
 Sean las matrices A  y B  
    
@@ -4197,6 +4428,10 @@ OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2.pdf,
 a) (2 puntos) Calcule un intervalo de confianza, al 992%, para la proporción de veces
 que se obtiene un tres
 b) (05 puntos) Calcule el error máximo admisible cometido con ese intervalo",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2.pdf,inferencia_estadistica
+2015,mates_ccss,modelo_2,4B,"Se ha lanzado un dado 400 veces, y en 72 de ellas ha salido un tres
+a) (2 puntos) Calcule un intervalo de confianza, al 992%, para la proporción de veces
+que se obtiene un tres
+b) (05 puntos) Calcule el error máximo admisible cometido con ese intervalo",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2.pdf,distribucion_binomial
 2015,mates_ccss,modelo_3,1A," 8 4
  1 2  1 2 2  
 Sean las matrices A
@@ -4355,6 +4590,16 @@ de los diámetros de los tubos que fabrica
 b) (1 punto) Halle el tamaño mínimo que debe tener una muestra de esa distribución
 para que la amplitud de un intervalo de confianza, con ese mismo nivel de confianza,
 sea inferior a 2 mm",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2015,mates_ccss,modelo_4,4B,"Un fabricante de tuberías de PVC sabe que la distribución de los diámetros interiores de
+los tubos de conducción de agua que produce sigue una ley Normal con varianza
+2 2
+  025mm  Para estimar el diámetro medio de esas tuberías, toma una muestra
+aleatoria de 64 tubos y comprueba que el diámetro medio de esa muestra es de 20 mm
+a) (15 puntos) Calcule un intervalo de confianza, con un nivel del 98%, para la media
+de los diámetros de los tubos que fabrica
+b) (1 punto) Halle el tamaño mínimo que debe tener una muestra de esa distribución
+para que la amplitud de un intervalo de confianza, con ese mismo nivel de confianza,
+sea inferior a 2 mm",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_4.pdf,distribucion_normal
 2015,mates_ccss,modelo_5,1A,"Sean las matrices
 0 1 1 1 2 1
 A , B   y C  
@@ -4577,6 +4822,11 @@ fuma habitualmente Elegidos al azar dos adultos españoles, calcule las probabil
 de los siguientes sucesos:
 a) (125 puntos) Los dos sean no fumadores
 b) (125 puntos) Uno de ellos sea no fumador y el otro sea fumador ocasional",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_3.pdf,probabilidad
+2014,mates_ccss,modelo_3,3A,"El 65% de la población española adulta no fuma, el 15% fuma ocasionalmente y el resto
+fuma habitualmente Elegidos al azar dos adultos españoles, calcule las probabilidades
+de los siguientes sucesos:
+a) (125 puntos) Los dos sean no fumadores
+b) (125 puntos) Uno de ellos sea no fumador y el otro sea fumador ocasional",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_3.pdf,distribucion_binomial
 2014,mates_ccss,modelo_3,3B,"Se sabe que el 80% de los visitantes de un determinado museo son andaluces y que el
 55% son andaluces y adultos Además, el 17% de los visitantes son no andaluces y
 adultos Se elige, al azar, un visitante del museo:
@@ -4596,7 +4846,7 @@ b) (1 punto) Una empresa fabrica cuatro productos A, B, C y D, de los que elabor
 diariamente 40, 15, 25 y 120 unidades respectivamente
 Si un día se quiere elaborar una muestra de 40 unidades con los productos fabricados,
 por muestreo aleatorio estratificado con afijación proporcional, ¿qué número de
-unidades de cada producto se debe elegir?",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_3.pdf,inferencia_estadistica
+unidades de cada producto se debe elegir?",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_3.pdf,muestreo
 2014,mates_ccss,modelo_4,1A,"2 1  3 −2
 Se consideran las matrices A=    y B =   
 3 −2 1 4 
@@ -4612,7 +4862,7 @@ A=   , C =    y D =   
 2 0 −1 2 2 −1
 b) (1 punto) Si A(0, 2), B(2, 0), C(4, 0), D(6, 3) y E(3,6) son los vértices de una
 región factible, determine, en esa región, el valor mínimo y el valor máximo de la
-función F(x,y) = 4x−3y+8 e indique los puntos donde se alcanzan",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_4.pdf,matrices
+función F(x,y) = 4x−3y+8 e indique los puntos donde se alcanzan",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_4.pdf,programacion_lineal
 2014,mates_ccss,modelo_4,2A,"e−2x+x2
 (25 puntos) Sean las funciones f(x) = (2x2 −1)3 ln(x4) y g(x) = 
 x2 +1
@@ -4855,6 +5105,15 @@ que navegan al menos una vez en semana
 b) (1 punto) A la vista del resultado, se pretende repetir la experiencia para conseguir
 una cota del error de 01 con el mismo nivel de confianza del apartado anterior ¿Cuántos
 individuos debe tener al menos la muestra?",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2013,mates_ccss,modelo_1,4B,"En una población próxima a un puerto deportivo se quiere estimar la proporción de
+habitantes que navegan al menos una vez a la semana Se toma una muestra, al azar, de
+400 habitantes de la población, de los que 160 afirman navegar al menos una vez en
+semana
+a) (15 puntos) Halle el intervalo de confianza del 90% para la proporción de habitantes
+que navegan al menos una vez en semana
+b) (1 punto) A la vista del resultado, se pretende repetir la experiencia para conseguir
+una cota del error de 01 con el mismo nivel de confianza del apartado anterior ¿Cuántos
+individuos debe tener al menos la muestra?",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_1.pdf,distribucion_binomial
 2013,mates_ccss,modelo_2,1A,"(25 puntos) Un fabricante elabora dos tipos de anillos a base de oro y plata Cada
 anillo del primer tipo precisa 4 g de oro y 2 de plata, mientras que cada uno del
 segundo necesita 3 g de oro y 1 de plata Sabiendo que dispone de 48 g de oro y 20 de
@@ -4871,7 +5130,7 @@ Calcule el valor de k e indique dónde se alcanza el máximo y dónde el mínimo
 b) (15 puntos) Sean las matrices A= 1 - 2 3, B =  - 1, C = 1 1 - 1
    
  1  1 3 2 
-Resuelva, si es posible, la ecuación matricial B(cid:215) A+2X =C",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_2.pdf,matrices
+Resuelva, si es posible, la ecuación matricial B(cid:215) A+2X =C",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_2.pdf,programacion_lineal
 2013,mates_ccss,modelo_2,2A,"- x2 +6x- 5 si 2£ x £ 4
 
 Consideremos la función f(x) =  
@@ -4918,7 +5177,7 @@ muestreo y su composición
 { }
 b) (125 puntos) Dada la población 1,4,7 , construya todas las muestras posibles de
 tamaño 2 que puedan formarse mediante muestreo aleatorio simple, y halle la varianza
-de las medias muestrales de todas esas muestras",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_2.pdf,inferencia_estadistica
+de las medias muestrales de todas esas muestras",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_2.pdf,muestreo
 2013,mates_ccss,modelo_3,1A,"2 - 1 - 1 1
 Sean las matrices A=     y B =    
 a b   3 0
@@ -5105,6 +5364,14 @@ Bachillerato a los que se les preguntó si poseían una determinada marca de tel
 móvil, resultando que 80 de ellos contestaron afirmativamente Obtenga un intervalo de
 confianza, al 92%, para estimar la proporción de estudiantes de Bachillerato que poseen
 esa marca de teléfono móvil",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_5.pdf,inferencia_estadistica
+2013,mates_ccss,modelo_5,4B,"a) (125 puntos) Se considera la población {2, 4, 6} Escriba todas las posibles muestras
+de tamaño dos elegidas mediante muestreo aleatorio simple y determine la desviación
+típica de las medias muestrales
+b) (125 puntos) En una ciudad se seleccionó una muestra aleatoria de 500 alumnos de
+Bachillerato a los que se les preguntó si poseían una determinada marca de teléfono
+móvil, resultando que 80 de ellos contestaron afirmativamente Obtenga un intervalo de
+confianza, al 92%, para estimar la proporción de estudiantes de Bachillerato que poseen
+esa marca de teléfono móvil",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_5.pdf,muestreo
 2013,mates_ccss,modelo_6,1A,"Sea R la región factible definida por las siguientes inecuaciones x ‡ 3y, x £ 5, y ‡ 1
 a) (05 puntos) Razone si el punto (45, 155) pertenece a R
 b) (15 puntos) Dada la función objetivo F(x,y) = 2x- 3y, calcule sus valores extremos
@@ -5281,6 +5548,12 @@ contrato De una encuesta realizada a 950 personas, elegida al azar, 200 de ellas
 manifestaron que tenían teléfono móvil de contrato A la vista de estos resultados y con
 un nivel de significación del 5%, ¿puede admitirse que la proporción de personas con
 contrato en su teléfono móvil ha disminuido? Utilice para la resolución del problema un
+contraste de hipótesis con hipótesis nula “la proporción p es mayor o igual que 025”",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_2.pdf,inferencia_estadistica
+2012,mates_ccss,modelo_2,4B,"(25 puntos) Se cree que al menos el 25% de los usuarios de teléfonos móviles son de
+contrato De una encuesta realizada a 950 personas, elegida al azar, 200 de ellas
+manifestaron que tenían teléfono móvil de contrato A la vista de estos resultados y con
+un nivel de significación del 5%, ¿puede admitirse que la proporción de personas con
+contrato en su teléfono móvil ha disminuido? Utilice para la resolución del problema un
 contraste de hipótesis con hipótesis nula “la proporción p es mayor o igual que 025”",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_2.pdf,contraste_hipotesis
 2012,mates_ccss,modelo_3,1A,"(25 puntos) Halle la matriz X que verifique la ecuación matricial ,
 siendo A, B y C las matrices",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_3.pdf,matrices
@@ -5330,7 +5603,7 @@ una muestra de tamaño 54 utilizando muestreo estratificado por sexos, con afija
 proporcional, ¿cuál sería la composición de la muestra?
 b) (15 puntos) A partir de una población de elementos 1, 2, 3, 4 se seleccionan,
 mediante muestreo aleatorio simple, todas las muestras de tamaño 2
-Escriba dichas muestras y calcule la varianza de las medias muestrales",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_3.pdf,inferencia_estadistica
+Escriba dichas muestras y calcule la varianza de las medias muestrales",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_3.pdf,muestreo
 2012,mates_ccss,modelo_4,1A,"Sea el recinto limitado por las siguientes inecuaciones:
 a) (1 punto) Represente gráficamente dicho recinto
 b) (1 punto) Calcule sus vértices
@@ -5376,6 +5649,14 @@ b) (1 punto) Manteniendo la misma confianza, ¿cuál debe ser el tamaño mínimo
 muestra para estimar la proporción de alumnos aptos, cometiendo un error inferior al
 5%?
 OPCIÓN B",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2012,mates_ccss,modelo_4,4B,"Se considera que, a lo sumo, el 5% de los artículos guardados en un almacén son
+defectuosos Pasado un tiempo, la persona encargada del mantenimiento del almacén
+decide investigar si esa estimación es adecuada Para ello, escoge aleatoriamente 300
+artículos de los que 35 están defectuosos
+a) (15 puntos) Plantee un contraste de hipótesis ( ) para determinar si ha
+aumentado la proporción de artículos defectuosos Obtenga la región crítica del
+contraste para un nivel de significación del 5%
+b) (1 punto) ¿Qué conclusión se obtiene con los datos muestrales observados?",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_4.pdf,inferencia_estadistica
 2012,mates_ccss,modelo_4,4B,"Se considera que, a lo sumo, el 5% de los artículos guardados en un almacén son
 defectuosos Pasado un tiempo, la persona encargada del mantenimiento del almacén
 decide investigar si esa estimación es adecuada Para ello, escoge aleatoriamente 300
@@ -5443,6 +5724,19 @@ a) (2 puntos) Halle el tamaño mínimo de la muestra que se ha de elegir para, c
 nivel de confianza del 95%, estimar el peso medio con un error menor de 450 g
 b) (05 puntos) Para el mismo nivel de confianza, indique, razonando la respuesta, si el
 error aumenta o disminuye al aumentar el tamaño de la muestra",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_5.pdf,inferencia_estadistica
+2012,mates_ccss,modelo_6,1A,"Una empresa vende tres artículos diferentes A, B y C, cada uno de ellos en dos formatos,
+grande y normal En la matriz F se indican las cantidades de los tres artículos, en cada uno de
+los dos formatos, que ha vendido la empresa en un mes En la matriz G se indican las ganancias,
+en euros, que obtiene la empresa por cada unidad que ha vendido de cada artículo en cada
+formato
+A B C A B C
+a) (1 punto) Efectúe los productos
+b) (075 puntos) Indique en qué matriz se pueden encontrar las ganancias que ha recibido la
+empresa en ese mes por el total de las unidades vendidas de cada uno de los tres artículos y
+especifique cuáles son esas ganancias
+c) (075 puntos) Indique en qué matriz se pueden encontrar las ganancias que ha recibido la
+empresa en ese mes por el total de las unidades vendidas en cada uno de los dos formatos,
+especifique cuáles son esas ganancias y halle la ganancia total",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_6.pdf,programacion_lineal
 2012,mates_ccss,modelo_6,1A,"Una empresa vende tres artículos diferentes A, B y C, cada uno de ellos en dos formatos,
 grande y normal En la matriz F se indican las cantidades de los tres artículos, en cada uno de
 los dos formatos, que ha vendido la empresa en un mes En la matriz G se indican las ganancias,
@@ -5554,6 +5848,13 @@ b) (15 puntos) El peso de los individuos de una población se distribuye según 
 Normal de desviación típica 6 kg Calcule el tamaño mínimo de la muestra para estimar,
 con un nivel de confianza del 95%, el peso medio en la población con un error no
 superior a 1 kg",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_1.pdf,inferencia_estadistica
+2011,mates_ccss,modelo_1,4B,"a) (1 punto) Una población de tamaño 1000 se ha dividido en 4 estratos de tamaño 150,
+400, 250 y 200 Utilizando muestreo aleatorio estratificado con afijación proporcional
+se han seleccionado 10 individuos del tercer estrato, ¿cuál es el tamaño de la muestra?
+b) (15 puntos) El peso de los individuos de una población se distribuye según una ley
+Normal de desviación típica 6 kg Calcule el tamaño mínimo de la muestra para estimar,
+con un nivel de confianza del 95%, el peso medio en la población con un error no
+superior a 1 kg",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_1.pdf,muestreo
 2011,mates_ccss,modelo_2,1A,"a) (12 puntos) Represente gráficamente el recinto determinado por las siguientes
 inecuaciones 6x- y+9‡ 0, 2x+5y- 13£ 0, 2x- 3y- 5£ 0
 b) (09 puntos) Determine los vértices del recinto anterior
@@ -5603,6 +5904,12 @@ no lo hay, un 5% de las veces Si se selecciona un día del año al azar,
 a) (125 puntos) ¿cuál es la probabilidad de que Pedro no haya cogido el paraguas ese día?
 b) (125 puntos) ¿cuál es la probabilidad de que exista riesgo de lluvia, si sabemos que ese
 día Pedro ha cogido el paraguas?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_2.pdf,probabilidad
+2011,mates_ccss,modelo_2,3B,"Pedro vive en una ciudad donde el 40% de los días del año hay riesgo de lluvia y el resto no
+lo hay Cuando hay riesgo de lluvia, Pedro coge el paraguas un 98% de las veces y cuando
+no lo hay, un 5% de las veces Si se selecciona un día del año al azar,
+a) (125 puntos) ¿cuál es la probabilidad de que Pedro no haya cogido el paraguas ese día?
+b) (125 puntos) ¿cuál es la probabilidad de que exista riesgo de lluvia, si sabemos que ese
+día Pedro ha cogido el paraguas?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_2.pdf,distribucion_binomial
 2011,mates_ccss,modelo_2,4A,"El director de una televisión afirma que un nuevo programa que va a emitirse será visto, al
 menos, por un 30% de personas Una vez emitido se realizó una encuesta a 500 personas,
 elegidas al azar, y ésta reveló que 130 de ellas habían visto ese programa
@@ -5668,7 +5975,7 @@ vida El porcentaje de operaciones en las que no se producen retrasos en los pago
 a) (15 puntos) Halle el porcentaje de operaciones en las que no se producen retrasos en
 los pagos
 b) (1 punto) De las operaciones que han sufrido retrasos en los pagos, ¿qué porcentaje
-corresponde a los seguros de vida?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3.pdf,probabilidad
+corresponde a los seguros de vida?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3.pdf,
 2011,mates_ccss,modelo_3,4A,"El director de un banco afirma que la cantidad media de dinero extraído, por cliente, de
 un cajero automático de su sucursal no supera los 120 euros Para contrastar esta
 hipótesis elige al azar 100 extracciones de este cajero y obtiene una media muestral de
@@ -5689,6 +5996,15 @@ media de la distribución de estaturas
 b) (125 puntos) Halle el tamaño mínimo que debe tener una muestra de esta población,
 para que la amplitud de un intervalo de la media con este nivel de confianza sea inferior
 a 008 m",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3.pdf,inferencia_estadistica
+2011,mates_ccss,modelo_3,4B,"Se sabe que la estatura de las personas de una población es una variable aleatoria que
+sigue una distribución Normal cuya desviación típica es de 004 m Para estimar la
+media de esta variable se ha tomado una muestra aleatoria de 60 personas de esa
+población y se ha encontrado una estatura media de 173 m
+a) (125 puntos) Obtenga un intervalo de confianza, con un nivel del 97%, para la
+media de la distribución de estaturas
+b) (125 puntos) Halle el tamaño mínimo que debe tener una muestra de esta población,
+para que la amplitud de un intervalo de la media con este nivel de confianza sea inferior
+a 008 m",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3.pdf,distribucion_normal
 2011,mates_ccss,modelo_4,1A," 2 −5  3 −1 2  1 2 3
 Sean las matrices A=  ,B=  ,C= 
  1 −3  0 1 1  −1 5 3
@@ -5747,6 +6063,13 @@ b) (15 puntos) El peso de los individuos de una población se distribuye según 
 Normal de desviación típica 6 kg Calcule el tamaño mínimo de la muestra para estimar,
 con un nivel de confianza del 95%, el peso medio en la población con un error no
 superior a 1 kg",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2011,mates_ccss,modelo_4,4B,"a) (1 punto) Una población de tamaño 1000 se ha dividido en 4 estratos de tamaño 150,
+400, 250 y 200 Utilizando muestreo aleatorio estratificado con afijación proporcional
+se han seleccionado 10 individuos del tercer estrato, ¿cuál es el tamaño de la muestra?
+b) (15 puntos) El peso de los individuos de una población se distribuye según una ley
+Normal de desviación típica 6 kg Calcule el tamaño mínimo de la muestra para estimar,
+con un nivel de confianza del 95%, el peso medio en la población con un error no
+superior a 1 kg",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_4.pdf,muestreo
 2011,mates_ccss,modelo_5,1A,"Se considera el recinto R del plano, determinado por las siguientes inecuaciones:
 x+ y ‡ 2, x+3y £ 15, 3x- y £ 15, x ‡ 0, y ‡ 0
 a) (15 puntos) Represente gráficamente el recinto R y calcule sus vértices
@@ -5802,7 +6125,7 @@ OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5.pdf,
 muestras de tamaño 16
 a) (1 punto) ¿Cuál es la distribución de la media muestral?
 b) (15 puntos) ¿Cuál es la probabilidad de que la media muestral esté comprendida
-entre 475 y 525?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5.pdf,inferencia_estadistica
+entre 475 y 525?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5.pdf,distribucion_normal
 2011,mates_ccss,modelo_6,1A,"1 5 6
  
 ( )
@@ -5856,7 +6179,7 @@ aleatoriamente, una muestra de tamaño 25
 a) (1 punto) Indique la distribución de la media de las muestras de tamaño 25
 b) (15 puntos) ¿Cuál es la probabilidad de que la media de las calificaciones de los
 alumnos de una de esas muestras esté comprendida entre 6 y 66 puntos?
-OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_6.pdf,inferencia_estadistica
+OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_6.pdf,distribucion_normal
 2011,mates_ccss,modelo_6,4B,"(25 puntos) Un estudio sociológico afirma que el 70% de las familias cena viendo la
 televisión Se desea contrastar la veracidad de esta afirmación y, para ello, se toma una
 muestra de 500 familias, en la que se observa que 340 ven la televisión mientras cenan
@@ -5911,13 +6234,20 @@ aparato al azar en el servicio técnico:
 a) (125 puntos) ¿Cuál es la probabilidad de que haya sido reparado en otra ocasión?
 b) (125 puntos) Si es la primera vez que ha llegado al servicio técnico, ¿cuál es la
 probabilidad de que esté en garantía?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_7.pdf,probabilidad
+2011,mates_ccss,modelo_7,3B,"El 30% de los aparatos que llegan a un servicio técnico para ser reparados están en
+garantía De los que no están en garantía, el 20% ya fueron reparados en otra ocasión y
+de los que sí lo están, solamente un 5% fueron reparados anteriormente Se elige un
+aparato al azar en el servicio técnico:
+a) (125 puntos) ¿Cuál es la probabilidad de que haya sido reparado en otra ocasión?
+b) (125 puntos) Si es la primera vez que ha llegado al servicio técnico, ¿cuál es la
+probabilidad de que esté en garantía?",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_7.pdf,distribucion_binomial
 2011,mates_ccss,modelo_7,4A,"El peso de los adultos de una determinada población sigue una distribución Normal de
 media 70 kg y desviación típica 16 kg Si elegimos, al azar, muestras de tamaño 4,
 a) (05 puntos) ¿cuál es la distribución de la media muestral?
 b) (1 punto) ¿cuál es la probabilidad de que el peso medio de una de esas muestras esté
 comprendido entre 65 y 72 kg?
 c) (1 punto) ¿cuál es la probabilidad de que ese peso medio sea menor que 70kg?
-OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_7.pdf,inferencia_estadistica
+OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_7.pdf,distribucion_normal
 2011,mates_ccss,modelo_7,4B,"Con el fin de estudiar el peso medio de los perros recién nacidos de una determinada
 raza, se tomó una muestra en una clínica veterinaria y se obtuvieron los siguientes
 pesos, medidos en kg: 12 09 1 12 11 1 08 11
@@ -5965,6 +6295,13 @@ a) (075 puntos) La probabilidad de que llegue a tiempo a clase y haya ido en aut
 b) (075 puntos) La probabilidad de que llegue tarde a clase
 c) (1 punto) Si ha llegado a tiempo a clase, ¿cuál es la probabilidad de que no haya ido
 en autobús?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_1.pdf,probabilidad
+2010,mates_ccss,modelo_1,3A,"Un alumno va a la Facultad en autobús el 80% de los días y el resto en su coche
+Cuando va en autobús llega tarde el 20% de las veces y cuando va en coche llega a
+tiempo sólo el 10% de las veces Elegido un día cualquiera al azar, determine:
+a) (075 puntos) La probabilidad de que llegue a tiempo a clase y haya ido en autobús
+b) (075 puntos) La probabilidad de que llegue tarde a clase
+c) (1 punto) Si ha llegado a tiempo a clase, ¿cuál es la probabilidad de que no haya ido
+en autobús?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_1.pdf,distribucion_binomial
 2010,mates_ccss,modelo_1,3B,"De las 180 personas que asisten a un congreso médico, 100 son mujeres Observando
 las especialidades de los congresistas, vemos que de las 60 personas que son pediatras
 20 son mujeres Se elige al azar una persona asistente al congreso
@@ -6169,7 +6506,29 @@ A la vista de estos datos, y tomando como nivel de significación 0015, ¿se pue
 afirmar que existe evidencia estadística suficiente para rechazar la hipótesis
 H : p ≥04, donde p es la proporción, y por lo tanto aceptar la eficacia del fármaco?
 0
+OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2010,mates_ccss,modelo_4,4A,"(25 puntos) En una determinada especie animal el porcentaje de mortalidad debida a
+una enfermedad vírica es de al menos un 40%
+Se está realizando un estudio para probar la eficacia de un fármaco que permite tratar
+esa enfermedad y, consecuentemente, reducir el porcentaje de mortalidad en esa
+especie Para ello, se suministró el fármaco a 50 sujetos enfermos, elegidos al azar, de
+los que murieron 14
+A la vista de estos datos, y tomando como nivel de significación 0015, ¿se puede
+afirmar que existe evidencia estadística suficiente para rechazar la hipótesis
+H : p ≥04, donde p es la proporción, y por lo tanto aceptar la eficacia del fármaco?
+0
 OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,contraste_hipotesis
+2010,mates_ccss,modelo_4,4A,"(25 puntos) En una determinada especie animal el porcentaje de mortalidad debida a
+una enfermedad vírica es de al menos un 40%
+Se está realizando un estudio para probar la eficacia de un fármaco que permite tratar
+esa enfermedad y, consecuentemente, reducir el porcentaje de mortalidad en esa
+especie Para ello, se suministró el fármaco a 50 sujetos enfermos, elegidos al azar, de
+los que murieron 14
+A la vista de estos datos, y tomando como nivel de significación 0015, ¿se puede
+afirmar que existe evidencia estadística suficiente para rechazar la hipótesis
+H : p ≥04, donde p es la proporción, y por lo tanto aceptar la eficacia del fármaco?
+0
+OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,distribucion_binomial
 2010,mates_ccss,modelo_4,4B,"a) (125 puntos) La altura de los alumnos de una Universidad sigue una distribución
 Normal de media desconocida y desviación típica 11 cm Calcule el tamaño mínimo que
 ha de tener una muestra aleatoria de esos alumnos para que el error cometido al estimar
@@ -6178,6 +6537,14 @@ la altura media sea inferior a 1cm, con un nivel de confianza del 98%
 b) (125 puntos) Dada la población 10,12,17 , escriba todas las muestras de tamaño
 2 mediante muestreo aleatorio simple y calcule la media y la desviación típica de las
 medias muestrales",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,inferencia_estadistica
+2010,mates_ccss,modelo_4,4B,"a) (125 puntos) La altura de los alumnos de una Universidad sigue una distribución
+Normal de media desconocida y desviación típica 11 cm Calcule el tamaño mínimo que
+ha de tener una muestra aleatoria de esos alumnos para que el error cometido al estimar
+la altura media sea inferior a 1cm, con un nivel de confianza del 98%
+{ }
+b) (125 puntos) Dada la población 10,12,17 , escriba todas las muestras de tamaño
+2 mediante muestreo aleatorio simple y calcule la media y la desviación típica de las
+medias muestrales",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,distribucion_normal
 2010,mates_ccss,modelo_5,1A,"Sea el recinto del plano definido por el siguiente sistema de inecuaciones:
 x+ y ≤3; −x+ y ≤3; x ≤ 2; y ≥0
 a) (1 punto) Represéntelo gráficamente
@@ -6229,7 +6596,13 @@ afijación proporcional, ¿cuál sería la composición de la muestra?
 b) (125 puntos) Dada la población { 6, 8,11, a }, ¿cuánto debe valer a sabiendo que la
 media de las medias muestrales de tamaño 3, obtenidas mediante muestreo aleatorio
 simple, es 103?
-OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5.pdf,inferencia_estadistica
+OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5.pdf,muestreo
+2010,mates_ccss,modelo_5,4B,"(25 puntos) Una máquina de envasado está diseñada para llenar bolsas con 300 g de
+almendras Para comprobar si funciona correctamente, se toma una muestra de 100
+bolsas y se observa que su peso medio es de 297 g Suponiendo que la variable “peso”
+tiene una distribución Normal con varianza 16, y utilizando un contraste bilateral ¿es
+aceptable, a un nivel de significación de 005, que el funcionamiento de la máquina es
+correcto?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5.pdf,distribucion_normal
 2010,mates_ccss,modelo_5,4B,"(25 puntos) Una máquina de envasado está diseñada para llenar bolsas con 300 g de
 almendras Para comprobar si funciona correctamente, se toma una muestra de 100
 bolsas y se observa que su peso medio es de 297 g Suponiendo que la variable “peso”

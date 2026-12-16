@@ -1,38 +1,107 @@
 {
     "bloque_a": {
-        "default_topic": "programacion_lineal",
+        "programacion_lineal": [
+            "beneficio",
+            "coste",
+            "cuesta",
+            "ganancia",
+            "dos tipos",
+            "maxim(?:o|a|izar)",
+            "minim(?:o|a|izar)",
+            "optim(?:o|a|izar)",
+            "region factible",
+            "vertices?",
+            "recinto",
+            "funcion objetivo",
+            "puntos? donde se alcanzan?",
+            "ventas?",
+            "asciende"
+        ],
         "matrices": [
             "matriz",
             "matrices",
             "matricial",
             "determinante",
-            "traspuesta"
+            "traspuesta",
+            "\\brango\\b",
+            "\\binversas?\\b",
+            "invertible",
+            "dimension(?:es)?"
         ],
         "sistemas_ecuaciones": [
             "sistema de ecuaciones",
             "sistema lineal",
             "compatible",
-            "gauss"
+            "gauss",
+            "solucion(?:es)?",
+            "incognita"
         ]
     },
     "bloque_b": {
         "default_topic": "funciones"
     },
     "bloque_c": {
-        "default_topic": "probabilidad",
-        "distribuciones": [
+        "probabilidad": [
+            "sucesos?",
+            "(?:in)?dependientes",
+            "(?:in)?compatibles",
+            "probabilidad",
+            "espacio muestral",
+            "ocurr(?:a|ido)",
+            "sabiendo que",
+            "urna",
+            "dado",
+            "al azar",
+            "aleatori(?:o|a|amente)"
+        ],
+        "distribucion_binomial": [
             "binomial",
-            "distribucion normal",
-            "tipific",
-            "variable aleatoria"
+            "veces",
+            "(?:ocurra )?(?:al menos|a lo sumo|como mucho|exactamente)",
+            "(?:numero|valor) esperado",
+            "ocasion(?:es)?"
         ]
     },
     "bloque_d": {
-        "default_topic": "inferencia_estadistica",
+        "inferencia_estadistica" :[
+            "intervalo de confianza",
+            "nivel de confianza",
+            "error\\s*(?:cometido|de estimacion)?",
+            "media poblacional",
+            "amplitud\\s*(?:del intervalo)",
+            "(?:tamaño)?\\s*mínimo",
+            "proporcion\\s*(?:muestral)?",
+            "estimacion",
+            "9[1-9](?:\\.\\d{1,2})?%"   
+        ],
+        "distribucion_normal" : [
+            "(?:distribucion|ley)?\\s*normal",
+            "probabilidad",
+            "sea superior a",
+            "sea inferior a",
+            "este comprendido entre"
+        ],
         "contraste_hipotesis": [
-            "contraste",
+            "contrast(?:e|ar)",
             "hipotesis",
-            "significacion"
+            "significacion",
+            "rechazo",
+            "nivel de significacion"
+        ],
+        "distribucion_binomial": [
+            "binomial",
+            "veces",
+            "(?:ocurra )?(?:al menos|a lo sumo|como mucho|exactamente)",
+            "(?:numero|valor) esperado",
+            "experimento",
+            "ocasion(?:es)?"
+        ],
+        "muestreo": [
+            "de tamaño \\d{1}",
+            "\\{\\s*[-−]?\\s*\\d+(?:\\s*,\\s*[-−]?\\s*\\d+)*\\s*\\}",
+            "estratificado",
+            "afijacion",
+            "muestreo"
         ]
     }
 }

@@ -15,20 +15,42 @@ def beautify_topic(topic):
     return topic.replace("_", " ").capitalize()
 
 
+# TEMAS = {
+#     "programacion_lineal": "programación lineal",
+#     "matrices": "matrices",
+#     "sistemas_ecuaciones": "sistemas de ecuaciones",
+#     "derivadas": "derivadas y rectas tangentes",
+#     "continuidad_derivabilidad": "continuidad y derivabilidad",
+#     "monotonia_curvatura": "monotonía, extremos y curvatura",
+#     "asintotas_representacion": "asíntotas y representación",
+#     "integrales": "integrales y áreas",
+#     "probabilidad_sucesos": "probabilidad y sucesos",
+#     "probabilidad_condicionada": "probabilidad condicionada y total",
+#     "distribuciones": "distribución binomial y normal",
+#     "intervalo_confianza_media": "intervalo de confianza (media)",
+#     "intervalo_confianza_proporcion": "intervalo de confianza (proporción)",
+#     "contraste_hipotesis": "contraste de hipótesis",
+#     "muestreo": "muestreo y distribución muestral",
+# }
+
 TEMAS = {
     "programacion_lineal": "programación lineal",
     "matrices": "matrices",
     "sistemas_ecuaciones": "sistemas de ecuaciones",
-    "derivadas": "derivadas y rectas tangentes",
-    "continuidad_derivabilidad": "continuidad y derivabilidad",
-    "monotonia_curvatura": "monotonía, extremos y curvatura",
-    "asintotas_representacion": "asíntotas y representación",
-    "integrales": "integrales y áreas",
-    "probabilidad_sucesos": "probabilidad y sucesos",
-    "probabilidad_condicionada": "probabilidad condicionada y total",
-    "distribuciones": "distribución binomial y normal",
-    "intervalo_confianza_media": "intervalo de confianza (media)",
-    "intervalo_confianza_proporcion": "intervalo de confianza (proporción)",
+    "funciones" : "funciones",
+    # "derivadas": "derivadas y rectas tangentes",
+    # "continuidad_derivabilidad": "continuidad y derivabilidad",
+    # "monotonia_curvatura": "monotonía, extremos y curvatura",
+    # "asintotas_representacion": "asíntotas y representación",
+    # "integrales": "integrales y áreas",
+    # "probabilidad_sucesos": "probabilidad y sucesos",
+    # "probabilidad_condicionada": "probabilidad condicionada y total",
+    "distribucion_binomial": "distribución binomial",
+    "distribucion_normal" : "distribucion normal",
+    # "intervalo_confianza_media": "intervalo de confianza (media)",
+    # "intervalo_confianza_proporcion": "intervalo de confianza (proporción)",
+    "probabilidad" : "probabilidad",
+    "inferencia_estadistica" : "inferencia estadística",
     "contraste_hipotesis": "contraste de hipótesis",
     "muestreo": "muestreo y distribución muestral",
 }
@@ -74,9 +96,9 @@ with st.container(horizontal=True):
 
     # CONVOCATORIA
     modelos_selected_year = sorted(
-        df.loc[mask, "modelo"].unique())
+        df.loc[mask, "exam"].unique())
 
-    selected_modelo = st.selectbox(
+    selected_exam = st.selectbox(
         label="Examen",
         placeholder="Selecciona un examen",
         options=modelos_selected_year,
@@ -85,8 +107,8 @@ with st.container(horizontal=True):
     )
 
     # con convocatoria seleccionada, añadir la máscara y habilitar widget de ejercicio
-    if selected_modelo:
-        mask &= df.modelo == selected_modelo
+    if selected_exam:
+        mask &= df.exam == selected_exam
 
     # TEMA
     available_topics = sorted(df.loc[mask, "topic"].dropna().unique())
@@ -96,8 +118,7 @@ with st.container(horizontal=True):
         placeholder="Selecciona tema",
         options=available_topics,
         format_func=lambda x: TEMAS[x].capitalize(),
-        index=None,
-        disabled=not selected_year,
+        index=None
     )
 
     # con ejercicio seleccionado, añadir la máscara
@@ -105,31 +126,31 @@ with st.container(horizontal=True):
         mask &= df.topic == selected_topic
 
     # EJERCICIO
-    available_exercises = sorted(df.loc[mask, "exercise_label"].unique())
+    available_exercises = sorted(df.loc[mask, "exercise_number"].unique())
 
     selected_exercise = st.selectbox(
         label="Ejercicio",
         placeholder="Ejercicio",
         options=available_exercises,
         index=None,
-        disabled=not selected_modelo,
+        disabled=not selected_exam,
     )
 
     # con ejercicio seleccionado, añadir la máscara
     if selected_exercise:
-        mask &= df.exercise_label == selected_exercise
+        mask &= df.exercise_number == selected_exercise
 
 
 # un ejercicio con varios temas aparece una vez por tema: mostrarlo solo una vez
 filtered_df = (
     df[mask]
-    .drop_duplicates(["year", "modelo", "exercise_label"])
-    .sort_values(["year", "modelo", "exercise_label"], ascending=[False, True, True])
+    .drop_duplicates(["year", "exam", "exercise_number"])
+    .sort_values(["year", "exam", "exercise_number"], ascending=[False, True, True])
 )
 
 # mostrar los ejercicios del examen o ejercicio específico
-if selected_year:
-    modelo_string = selected_modelo if selected_modelo else "todos los exámenes"
+if selected_year or selected_topic:
+    modelo_string = selected_exam if selected_exam else "todos los exámenes"
     topic_string = (
         TEMAS[selected_topic] if selected_topic else "todos los temas"
     )
@@ -138,13 +159,14 @@ if selected_year:
 
     for idx, row in filtered_df.iterrows():
         exercise_name = (
-            f"{row.year} - {row.modelo}, {row.exercise_label}"
+            f"{row.year} - {row.exam}, {row.exercise_number}"
         )
         st.markdown(exercise_name)
-        img_path = ROOT / row.img_path
-        if img_path.exists():
-            st.image(str(img_path))
-        else:
-            st.warning(f"No se encuentra la imagen: {img_path}")
+        st.text(row.statement)
+        # img_path = ROOT / row.img_path
+        # if img_path.exists():
+        #     st.image(str(img_path))
+        # else:
+        #     st.warning(f"No se encuentra la imagen: {img_path}")
 
         st.divider()
