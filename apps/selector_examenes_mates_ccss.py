@@ -159,14 +159,14 @@ if selected_year or selected_topic:
 
     for idx, row in filtered_df.iterrows():
         exercise_name = (
-            f"{row.year} - {row.exam}, {row.exercise_number}"
+            f"{row.year} - examen {row.exam.replace("_", " ")}, ejercicio {row.exercise_number}"
         )
         st.markdown(exercise_name)
-        st.text(row.statement)
-        # img_path = ROOT / row.img_path
-        # if img_path.exists():
-        #     st.image(str(img_path))
-        # else:
-        #     st.warning(f"No se encuentra la imagen: {img_path}")
+        #st.text(row.statement)
+        img_path = ROOT / row.img_path
+        if img_path.exists():
+            st.image(str(img_path))
+        else:
+            st.warning(f"No se encuentra la imagen: {img_path}")
 
         st.divider()
