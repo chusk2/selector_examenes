@@ -69,7 +69,7 @@
             "error\\s*(?:cometido|de estimacion)?",
             "media poblacional",
             "amplitud\\s*(?:del intervalo)",
-            "(?:tamaño)?\\s*mínimo",
+            "(?:tamaño)?\\s*minimo",
             "proporcion\\s*(?:muestral)?",
             "estimacion",
             "9[1-9](?:\\.\\d{1,2})?%"   
