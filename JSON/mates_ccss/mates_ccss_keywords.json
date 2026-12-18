@@ -56,7 +56,7 @@
         ],
         "distribucion_binomial": [
             "binomial",
-            "veces",
+            "\\d+ veces",
             "(?:ocurra )?(?:al menos|a lo sumo|como mucho|exactamente)",
             "(?:numero|valor) esperado",
             "ocasion(?:es)?"
@@ -90,7 +90,7 @@
         ],
         "distribucion_binomial": [
             "binomial",
-            "veces",
+            "\\d+ veces",
             "(?:ocurra )?(?:al menos|a lo sumo|como mucho|exactamente)",
             "(?:numero|valor) esperado",
             "experimento",

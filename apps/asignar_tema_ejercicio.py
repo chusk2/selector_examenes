@@ -25,17 +25,6 @@ df = load_data(CSV_PATH, CSV_PATH.stat().st_mtime)
 # años de exámenes
 years = sorted(df.loc[~df.revisado, "year"].unique(), reverse=True)
 
-# convocatorias con orden personalizado
-convocatorias = [
-    "Junio",
-    "Reserva 1",
-    "Reserva 2",
-    "Reserva 3",
-    "Reserva 4",
-    "Septiembre",
-    "Julio",
-]
-convocatorias_dict = {c: index for index, c in enumerate(convocatorias)}
 
 # temas
 available_topics = sorted([beautify_topic(i) for i in df.topic.dropna().unique()])

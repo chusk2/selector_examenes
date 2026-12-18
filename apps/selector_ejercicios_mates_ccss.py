@@ -15,24 +15,6 @@ def beautify_topic(topic):
     return topic.replace("_", " ").capitalize()
 
 
-# TEMAS = {
-#     "programacion_lineal": "programación lineal",
-#     "matrices": "matrices",
-#     "sistemas_ecuaciones": "sistemas de ecuaciones",
-#     "derivadas": "derivadas y rectas tangentes",
-#     "continuidad_derivabilidad": "continuidad y derivabilidad",
-#     "monotonia_curvatura": "monotonía, extremos y curvatura",
-#     "asintotas_representacion": "asíntotas y representación",
-#     "integrales": "integrales y áreas",
-#     "probabilidad_sucesos": "probabilidad y sucesos",
-#     "probabilidad_condicionada": "probabilidad condicionada y total",
-#     "distribuciones": "distribución binomial y normal",
-#     "intervalo_confianza_media": "intervalo de confianza (media)",
-#     "intervalo_confianza_proporcion": "intervalo de confianza (proporción)",
-#     "contraste_hipotesis": "contraste de hipótesis",
-#     "muestreo": "muestreo y distribución muestral",
-# }
-
 TEMAS = {
     "programacion_lineal": "programación lineal",
     "matrices": "matrices",
@@ -157,9 +139,11 @@ if selected_year or selected_topic:
 
     st.markdown(f"#### {selected_year} - {modelo_string}, {topic_string}")
 
-    for idx, row in filtered_df.iterrows():
+    for idx, row in filtered_df.dropna(subset=["topic"]).iterrows():
+        topic = row.topic.replace("_", " ")
         exercise_name = (
-            f"{row.year} - examen {row.exam.replace("_", " ")}, ejercicio {row.exercise_number}"
+            f"{row.year} - examen {row.exam.replace("_", " ")}, "
+            f"ejercicio {row.exercise_number}, tema: **{topic}**."
         )
         st.markdown(exercise_name)
         #st.text(row.statement)
