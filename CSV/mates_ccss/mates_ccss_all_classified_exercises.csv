@@ -61,7 +61,7 @@ condiciones del problema y determine la región crítica para un nivel de signif
 α=005
 b) (1 punto) Con los datos de esta muestra, ¿qué conclusión debe obtener el agricultor
 sobre la producción media por naranjo de su finca, utilizando ese mismo nivel de
-significación?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_1_exercise_images/2010_mates_ccss_modelo_1_ejercicio_4B.png,False
+significación?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_1_exercise_images/2010_mates_ccss_modelo_1_ejercicio_4B.png,True
 2010,mates_ccss,modelo_2,1A,"(25 puntos) Un comerciante quiere dar salida a 400 kg de avellanas, 300 kg de nueces
 y 400 kg de almendras Para ello hace dos tipos de lotes: los de tipo A contienen 2 kg de
 avellanas, 2 kg de nueces y 1 kg de almendras; y los de tipo B contienen 3 kg de
@@ -191,7 +191,7 @@ a) (05 puntos) Determine las hipótesis del contraste que se plantea en este enu
 b) (1 punto) Halle la región crítica de este contraste para α=001
 c) (1 punto) Con los datos de la muestra tomada, ¿puede decirse que existe evidencia
 estadística suficiente para rechazar la hipótesis del agente de ventas de la cooperativa, al
-nivel de significación α=001?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_3_exercise_images/2010_mates_ccss_modelo_3_ejercicio_4B.png,False
+nivel de significación α=001?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_3_exercise_images/2010_mates_ccss_modelo_3_ejercicio_4B.png,True
 2010,mates_ccss,modelo_4,1A,"Sea el recinto del plano definido por el siguiente sistema de inecuaciones:
 3x+ y ≥ 4; x+ y ≤6; 0≤y ≤5
 a) (1 punto) Represéntelo gráficamente
@@ -240,7 +240,7 @@ A la vista de estos datos, y tomando como nivel de significación 0015, ¿se pue
 afirmar que existe evidencia estadística suficiente para rechazar la hipótesis
 H : p ≥04, donde p es la proporción, y por lo tanto aceptar la eficacia del fármaco?
 0
-OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4_exercise_images/2010_mates_ccss_modelo_4_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_4_exercise_images/2010_mates_ccss_modelo_4_ejercicio_4A.png,True
 2010,mates_ccss,modelo_4,4B,"a) (125 puntos) La altura de los alumnos de una Universidad sigue una distribución
 Normal de media desconocida y desviación típica 11 cm Calcule el tamaño mínimo que
 ha de tener una muestra aleatoria de esos alumnos para que el error cometido al estimar
@@ -314,7 +314,7 @@ almendras Para comprobar si funciona correctamente, se toma una muestra de 100
 bolsas y se observa que su peso medio es de 297 g Suponiendo que la variable “peso”
 tiene una distribución Normal con varianza 16, y utilizando un contraste bilateral ¿es
 aceptable, a un nivel de significación de 005, que el funcionamiento de la máquina es
-correcto?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5_exercise_images/2010_mates_ccss_modelo_5_ejercicio_4B.png,False
+correcto?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_5_exercise_images/2010_mates_ccss_modelo_5_ejercicio_4B.png,True
 2010,mates_ccss,modelo_6,1A,"a 1 1 b 1 3
 Sean las matrices A= , B =  y C = 
      
@@ -377,7 +377,7 @@ OPCIÓN B",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6.pdf,
 variable aleatoria Normal con desviación típica 89 años Una muestra aleatoria de 100
 individuos de esa población mostró una vida media de 718 años Mediante un contraste
 de hipótesis unilateral, ¿puede afirmarse con los datos anteriores que la vida media es
-mayor de 70 años, a un nivel de significación α=005?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6_exercise_images/2010_mates_ccss_modelo_6_ejercicio_4B.png,False
+mayor de 70 años, a un nivel de significación α=005?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6_exercise_images/2010_mates_ccss_modelo_6_ejercicio_4B.png,True
 2011,mates_ccss,modelo_1,1A,"2 - 5 3 - 1 2  1 2 3
 Sean las matrices A=     , B =     , C =    
 1 - 3 0 1 1  - 1 5 3
@@ -430,7 +430,7 @@ b) (1 punto) Determine la región de aceptación de la hipótesis nula de ese co
 para un nivel de significación a = 0025
 c) (1 punto) Con los datos de la muestra y usando el contraste de hipótesis del primer
 apartado, ¿qué conclusión se obtendría sobre la longitud media de las piezas fabricadas?
-OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_1_exercise_images/2011_mates_ccss_modelo_1_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_1_exercise_images/2011_mates_ccss_modelo_1_ejercicio_4A.png,True
 2011,mates_ccss,modelo_1,4B,"a) (1 punto) Una población de tamaño 1000 se ha dividido en 4 estratos de tamaño 150,
 400, 250 y 200 Utilizando muestreo aleatorio estratificado con afijación proporcional
 se han seleccionado 10 individuos del tercer estrato, ¿cuál es el tamaño de la muestra?
@@ -518,7 +518,7 @@ del director
 b) (1 punto) Halle la región crítica de ese contraste para un nivel de significación del 55%
 c) (1 punto) Según el dato obtenido en el apartado anterior ¿qué conclusión se obtiene sobre
 la afirmación realizada por el director de esa televisión?
-OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_2_exercise_images/2011_mates_ccss_modelo_2_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_2_exercise_images/2011_mates_ccss_modelo_2_ejercicio_4A.png,True
 2011,mates_ccss,modelo_2,4B,"El peso neto de las tabletas de chocolate de una determinada marca es una variable aleatoria
 Normal con media m y desviación típica 7 gramos Se sabe que 36 tabletas, elegidas al azar,
 han dado un peso total de 5274 gramos
@@ -595,7 +595,7 @@ a) (05 puntos) Plantee el contraste de hipótesis asociado al enunciado
 b) (1 punto) Determine la región de aceptación, para un nivel de significación a =005
 c) (1 punto) Con los datos muestrales tomados, ¿existe evidencia estadística para
 rechazar la hipótesis de este director, con el mismo nivel de significación anterior?
-OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3_exercise_images/2011_mates_ccss_modelo_3_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_3_exercise_images/2011_mates_ccss_modelo_3_ejercicio_4A.png,True
 2011,mates_ccss,modelo_3,4B,"Se sabe que la estatura de las personas de una población es una variable aleatoria que
 sigue una distribución Normal cuya desviación típica es de 004 m Para estimar la
 media de esta variable se ha tomado una muestra aleatoria de 60 personas de esa
@@ -664,7 +664,7 @@ a) (05 puntos) Formule el contraste de hipótesis que indica el enunciado
 b) (1 punto) Determine la región crítica a un nivel de significación del 5%
 c) (1 punto) Con los datos muestrales, ¿existe evidencia estadística para rechazar la
 hipótesis a ese nivel de significación?
-OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_4_exercise_images/2011_mates_ccss_modelo_4_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_4_exercise_images/2011_mates_ccss_modelo_4_ejercicio_4A.png,True
 2011,mates_ccss,modelo_4,4B,"Sea X una variable aleatoria Normal de media 50 y desviación típica 4 Se toman
 muestras de tamaño 16
 a) (1 punto) ¿Cuál es la distribución de la media muestral?
@@ -728,7 +728,7 @@ OPCIÓN B",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5.pdf,
 televisión Se desea contrastar la veracidad de esta afirmación y, para ello, se toma una
 muestra de 500 familias, en la que se observa que 340 ven la televisión mientras cenan
 Decida, mediante un contraste de hipótesis, si la afirmación es cierta con un nivel de
-significación de 001",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5_exercise_images/2011_mates_ccss_modelo_5_ejercicio_4B.png,False
+significación de 001",PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2011_mates_ccss/2011_mates_ccss_modelo_5_exercise_images/2011_mates_ccss_modelo_5_ejercicio_4B.png,True
 2011,mates_ccss,modelo_6,1A,"a) (15 puntos) De una matriz cuadrada, A, de orden 3 se conocen los siguientes
 elementos
 a = a = - 2, a = a = 0, a = a =1
@@ -851,7 +851,7 @@ a) (15 puntos) Establezca un contraste, con hipótesis nula , para verificar
 la afirmación del Ayuntamiento e indique la región crítica de dicho contraste para un
 nivel de significación del 5%
 b) (1 punto) Con este nivel de significación ¿podría aceptarse el informe del
-Ayuntamiento?",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_1_exercise_images/2012_mates_ccss_modelo_1_ejercicio_4B.png,False
+Ayuntamiento?",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_1_exercise_images/2012_mates_ccss_modelo_1_ejercicio_4B.png,True
 2012,mates_ccss,modelo_2,1A,"(25 puntos) Un comerciante dispone de 1200 euros para comprar dos tipos de
 manzanas A y B Las del tipo A las compra a 060 euros/kg y las vende a 090 euros/kg,
 mientras que las del tipo B las compra a 1 euro/kg y las vende a 135 euros/kg
@@ -910,7 +910,7 @@ contrato De una encuesta realizada a 950 personas, elegida al azar, 200 de ellas
 manifestaron que tenían teléfono móvil de contrato A la vista de estos resultados y con
 un nivel de significación del 5%, ¿puede admitirse que la proporción de personas con
 contrato en su teléfono móvil ha disminuido? Utilice para la resolución del problema un
-contraste de hipótesis con hipótesis nula “la proporción p es mayor o igual que 025”",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_2_exercise_images/2012_mates_ccss_modelo_2_ejercicio_4B.png,False
+contraste de hipótesis con hipótesis nula “la proporción p es mayor o igual que 025”",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_2_exercise_images/2012_mates_ccss_modelo_2_ejercicio_4B.png,True
 2012,mates_ccss,modelo_3,1A,"(25 puntos) Halle la matriz X que verifique la ecuación matricial ,
 siendo A, B y C las matrices",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_3.pdf,matrices,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_3_exercise_images/2012_mates_ccss_modelo_3_ejercicio_1A.png,True
 2012,mates_ccss,modelo_3,1B,"a) (19 puntos) Represente la región definida por las siguientes inecuaciones
@@ -1025,7 +1025,7 @@ artículos de los que 35 están defectuosos
 a) (15 puntos) Plantee un contraste de hipótesis ( ) para determinar si ha
 aumentado la proporción de artículos defectuosos Obtenga la región crítica del
 contraste para un nivel de significación del 5%
-b) (1 punto) ¿Qué conclusión se obtiene con los datos muestrales observados?",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_4_exercise_images/2012_mates_ccss_modelo_4_ejercicio_4B.png,False
+b) (1 punto) ¿Qué conclusión se obtiene con los datos muestrales observados?",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_4_exercise_images/2012_mates_ccss_modelo_4_ejercicio_4B.png,True
 2012,mates_ccss,modelo_5,1A,"(25 puntos) Un empresario fabrica camisas y pantalones para jóvenes Para hacer una
 camisa se necesitan 2 metros de tela y 5 botones, y para hacer un pantalón hacen falta 3
 metros de tela, 2 botones y 1 cremallera La empresa dispone de 1050 metros de tela,
@@ -1090,7 +1090,7 @@ contratación de estos planes de pensiones Halle la región de aceptación de es
 contraste de hipótesis para un nivel de significación del 5%
 b) (1 punto) Según el resultado del apartado anterior, ¿qué conclusión podemos obtener
 sobre la medida tomada por el director de esta sucursal?
-OPCIÓN B",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_5_exercise_images/2012_mates_ccss_modelo_5_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_5_exercise_images/2012_mates_ccss_modelo_5_ejercicio_4A.png,True
 2012,mates_ccss,modelo_5,4B,"El peso de las calabazas de una determinada plantación sigue una ley Normal con
 desviación típica 1200 g
 a) (2 puntos) Halle el tamaño mínimo de la muestra que se ha de elegir para, con un
@@ -1155,7 +1155,7 @@ según una ley Normal con desviación típica 2 Elegida una muestra de 18 alumno
 de primaria, se obtiene una media muestral de 108 en dicho índice Mediante el uso de un
 contraste de hipótesis, ¿se puede aceptar, con un nivel de significación del 1%, la hipótesis nula
 de que la media del índice de madurez lectora de los alumnos de este centro no es inferior a 11?
-OPCIÓN B",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_6_exercise_images/2012_mates_ccss_modelo_6_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2012_mates_ccss/2012_mates_ccss_modelo_6_exercise_images/2012_mates_ccss_modelo_6_ejercicio_4A.png,True
 2012,mates_ccss,modelo_6,4B,"La velocidad a la que circulan los conductores por una autopista sigue una distribución
  En un control efectuado a 100 conductores elegidos al azar ha resultado una
 velocidad media de 110 km/h
@@ -1222,7 +1222,7 @@ IMC medio de 26 Sabiendo que el IMC sigue una distribución Normal con desviaci�
 típica 5 discuta, mediante un contraste de hipótesis con H :m £ 25, si la afirmación del
 0
 director sanitario es correcta, con un nivel de significación del 5%
-OPCIÓN B",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_1_exercise_images/2013_mates_ccss_modelo_1_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_1_exercise_images/2013_mates_ccss_modelo_1_ejercicio_4A.png,True
 2013,mates_ccss,modelo_1,4B,"En una población próxima a un puerto deportivo se quiere estimar la proporción de
 habitantes que navegan al menos una vez a la semana Se toma una muestra, al azar, de
 400 habitantes de la población, de los que 160 afirman navegar al menos una vez en
@@ -1418,7 +1418,7 @@ votantes será al menos del 35% Para confirmarlo eligen una muestra al azar de 1
 votantes y obtienen que 336 de ellos son partidarios de votarles Mediante un contraste
 de hipótesis, con H : p 035, y a un nivel de significación del 001, ¿se puede
 0
-admitir como cierta la creencia de los representantes del partido político?",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_4_exercise_images/2013_mates_ccss_modelo_4_ejercicio_4B.png,False
+admitir como cierta la creencia de los representantes del partido político?",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_4_exercise_images/2013_mates_ccss_modelo_4_ejercicio_4B.png,True
 2013,mates_ccss,modelo_5,1A,"8
 2 3 3 - 5 3   5
 Sean las matrices A=    , B =    , C = 3, D =    
@@ -1549,7 +1549,7 @@ varianza 25, analice mediante un contraste de hipótesis bilateral (H :m =750) s
 0
 puede aceptar, con un nivel de significación de 005, que la máquina envasadora funciona
 correctamente
-OPCIÓN B",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_6_exercise_images/2013_mates_ccss_modelo_6_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2013_mates_ccss/2013_mates_ccss_modelo_6_exercise_images/2013_mates_ccss_modelo_6_ejercicio_4A.png,True
 2013,mates_ccss,modelo_6,4B,"El gasto mensual de las familias de un municipio se distribuye según una variable Normal
 con desviación típica igual a 180 euros Seleccionadas 30 familias al azar, han tenido un
 gasto medio mensual de 900 euros
@@ -1614,7 +1614,7 @@ que 215 de ellas usan esa marca Utilizando un contraste de hipótesis (H :p ≥ 
 0
 a) (15 puntos) ¿Podemos afirmar con estos datos y con un nivel de significación del
 5% que al menos el 25% de toda la población usa esa marca de ropa?
-b) (1 punto) ¿Y con un nivel de significación del 1%?",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_1_exercise_images/2014_mates_ccss_modelo_1_ejercicio_4B.png,False
+b) (1 punto) ¿Y con un nivel de significación del 1%?",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_1_exercise_images/2014_mates_ccss_modelo_1_ejercicio_4B.png,True
 2014,mates_ccss,modelo_2,1A,"a) (175 puntos) Represente gráficamente la región definida por las siguientes
 inecuaciones y calcule sus vértices: x+2y ≤3, x− y ≤1, x≥ −1, y ≥0
 b) (075 puntos) Calcule los valores máximo y mínimo de la función objetivo
@@ -1800,7 +1800,7 @@ a) (15 puntos) Mediante un contraste de hipótesis, H :p ≥ 065 ,con un nivel d
 significación del 10%, ¿se puede decir que tienen razón los responsables de tráfico de
 esa ciudad?
 b) (1 punto) ¿Se concluiría lo mismo si el nivel de significación fuera del 1%?
-OPCIÓN B",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_4_exercise_images/2014_mates_ccss_modelo_4_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_4_exercise_images/2014_mates_ccss_modelo_4_ejercicio_4A.png,True
 2014,mates_ccss,modelo_4,4B,"Para estimar la proporción de habitantes que es favorable a la construcción de un centro
 comercial en un municipio, se ha obtenido el intervalo de confianza (031, 039), al
 94%
@@ -1870,7 +1870,7 @@ Para contrastar la veracidad de tal afirmación se toma una muestra aleatoria de
 jóvenes de esa ciudad, y se obtiene que 340 de ellos utilizan la red para comunicarse
 Analice mediante un contraste de hipótesis bilateral, (H :p =07), si se puede aceptar,
 0
-con un nivel de significación del 1%, que dicha afirmación es cierta",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_5_exercise_images/2014_mates_ccss_modelo_5_ejercicio_4B.png,False
+con un nivel de significación del 1%, que dicha afirmación es cierta",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_5_exercise_images/2014_mates_ccss_modelo_5_ejercicio_4B.png,True
 2014,mates_ccss,modelo_6,1A,"1 −7  1 0
 Sean las matrices A=  y B =  
    
@@ -1930,7 +1930,7 @@ azar una muestra de 100 jóvenes, de entre 15 y 20 años, y se obtiene una media
 horas de dedicación a la lectura Supuesto que el tiempo dedicado a la lectura sigue una
 ley Normal con desviación típica igual a 1 hora, ¿qué se puede decir, a un nivel de
 significación del 5%, sobre la afirmación de la concejalía?
-OPCIÓN B",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_6_exercise_images/2014_mates_ccss_modelo_6_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2014_mates_ccss/2014_mates_ccss_modelo_6_exercise_images/2014_mates_ccss_modelo_6_ejercicio_4A.png,True
 2014,mates_ccss,modelo_6,4B,"El peso de los huevos de una granja sigue una ley Normal de media desconocida y
 desviación típica 123 gramos Para estimar la media poblacional se ha tomado una
 muestra de dos docenas de huevos que han dado un peso total de 16152 gramos
@@ -1993,7 +1993,7 @@ una muestra de 64 estudiantes de esa Universidad, cuya talla media ha resultado 
 H :170 , determine la región crítica de ese contraste y razone si se puede concluir
 0
 que la talla media poblacional ha aumentado
-OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_1_exercise_images/2015_mates_ccss_modelo_1_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_1_exercise_images/2015_mates_ccss_modelo_1_ejercicio_4A.png,True
 2015,mates_ccss,modelo_1,4B,"El tiempo en horas dedicado cada día al uso de una aplicación de mensajería instantánea
 por los estudiantes de bachillerato de una ciudad, es una variable aleatoria que sigue una
 ley Normal con desviación típica 05 horas Se toma una muestra aleatoria de 10
@@ -2067,7 +2067,7 @@ Sobre ella se formula un contraste de hipótesis bilateral con H :55 a un 
 significación del 8% Se extrae una muestra aleatoria simple de tamaño 25 que
 proporciona una media muestral de 63 Plantee dicho contraste, determine su región
 crítica y razone si se puede aceptar la hipótesis nula
-OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2_exercise_images/2015_mates_ccss_modelo_2_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_2_exercise_images/2015_mates_ccss_modelo_2_ejercicio_4A.png,True
 2015,mates_ccss,modelo_2,4B,"Se ha lanzado un dado 400 veces, y en 72 de ellas ha salido un tres
 a) (2 puntos) Calcule un intervalo de confianza, al 992%, para la proporción de veces
 que se obtiene un tres
@@ -2145,7 +2145,7 @@ límite máximo de 80 mg/kg permitido por la normativa sanitaria H :80
 a) (15 puntos) Determine la región crítica de este contraste a un nivel de significación
 del 5%
 b) (1 punto) ¿Debe rechazarse esta hipótesis nula, al nivel del 5%, si en esa muestra de
-36 moluscos se encuentra una concentración media de arsénico de 82 mg/kg?",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_3_exercise_images/2015_mates_ccss_modelo_3_ejercicio_4B.png,False
+36 moluscos se encuentra una concentración media de arsénico de 82 mg/kg?",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_3_exercise_images/2015_mates_ccss_modelo_3_ejercicio_4B.png,True
 2015,mates_ccss,modelo_4,1A,"(25 puntos) Con motivo de su inauguración, una heladería quiere repartir dos tipos de
 tarrinas de helados El primer tipo de tarrina está compuesto por 100 g de helado de
 chocolate, 200 g de helado de straciatella y 1 barquillo El segundo tipo llevará 150 g de
@@ -2219,7 +2219,7 @@ plantee el contraste unilateral correspondiente H :5 , determine la regió
 razone si la creencia es fundada o no
 b) (075 puntos) ¿Obtendría la misma respuesta si el nivel de significación fuese del
 15%?
-OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_4_exercise_images/2015_mates_ccss_modelo_4_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_4.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_4_exercise_images/2015_mates_ccss_modelo_4_ejercicio_4A.png,True
 2015,mates_ccss,modelo_4,4B,"Un fabricante de tuberías de PVC sabe que la distribución de los diámetros interiores de
 los tubos de conducción de agua que produce sigue una ley Normal con varianza
 2 2
@@ -2288,7 +2288,7 @@ plantee un contraste de hipótesis H :7 , con un nivel de significación d
 0
 determine la región crítica de este contraste y razone si se puede aceptar que ese
 servicio funciona de forma eficaz
-OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_5_exercise_images/2015_mates_ccss_modelo_5_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_5.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_5_exercise_images/2015_mates_ccss_modelo_5_ejercicio_4A.png,True
 2015,mates_ccss,modelo_5,4B,"De una población Normal de media desconocida  y desviación típica 2 se extrae la
 siguiente muestra aleatoria simple de tamaño 10:
 38 63 43 6 62 58 15 33 34 29
@@ -2367,7 +2367,7 @@ especie sigue una distribución Normal con desviación típica igual a 6 g
 Plantee un contraste de hipótesis H :110 , con un nivel de significación del 5%,
 0
 determine la región crítica de este contraste y, utilizando ésta, razone si con ese nivel se
-puede aceptar que los biólogos del parque están en lo cierto",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_6_exercise_images/2015_mates_ccss_modelo_6_ejercicio_4B.png,False
+puede aceptar que los biólogos del parque están en lo cierto",PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2015_mates_ccss/2015_mates_ccss_modelo_6_exercise_images/2015_mates_ccss_modelo_6_ejercicio_4B.png,True
 2016,mates_ccss,modelo_1,1A,"1 - 1
 1 2    1 4 0
 Sean las matrices A=     , B=0 2  y C =     
@@ -2438,7 +2438,7 @@ enviados diariamente sigue una distribución Normal de desviación típica 2 Con
 ( )
 de significación del 5% plantee un contraste, H : m ‡ 40 , determine la región de rechazo
 0
-y concluya si ¿se puede aceptar la afirmación del artículo de internet?",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_1_exercise_images/2016_mates_ccss_modelo_1_ejercicio_4B.png,False
+y concluya si ¿se puede aceptar la afirmación del artículo de internet?",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_1.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_1_exercise_images/2016_mates_ccss_modelo_1_ejercicio_4B.png,True
 2016,mates_ccss,modelo_2,1A,"Sea la región factible definida por las siguientes inecuaciones:
 x+ y £ 20 x- y ‡ 0 5x- 13y+8£ 0
 a) (15 puntos) Represéntela gráficamente y calcule sus vértices
@@ -2499,7 +2499,7 @@ a) (175 puntos) Plantee un contraste de hipótesis, y para un nivel de significa
 obtenga la región de rechazo del contraste ¿Se puede confirmar la sospecha?
 b) (075 puntos) ¿Y para un nivel de significación del 3%, se puede confirmar la
 sospecha?
-OPCIÓN B",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_2_exercise_images/2016_mates_ccss_modelo_2_ejercicio_4A.png,False
+OPCIÓN B",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_2.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_2_exercise_images/2016_mates_ccss_modelo_2_ejercicio_4A.png,True
 2016,mates_ccss,modelo_2,4B,"El peso de los paquetes de azúcar de una marca, medido en gramos, sigue una distribución
 Normal con desviación típica de 16 gramos A partir de una muestra de 100 paquetes de
 azúcar de dicha marca, se obtuvo un peso medio de 247 gramos
@@ -2570,7 +2570,7 @@ esta proporción ha descendido Para contrastar esta hipótesis se han elegido al
 estos hospitales, a 200 recién nacidos, de los cuales 70 nacieron con luna llena Decida
 mediante un contraste de hipótesis, con H : p‡ 045, si la afirmación del estudio es
 0
-correcta con un nivel de significación del 1%, indicando la región de rechazo",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_3_exercise_images/2016_mates_ccss_modelo_3_ejercicio_4B.png,False
+correcta con un nivel de significación del 1%, indicando la región de rechazo",PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_3.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2016_mates_ccss/2016_mates_ccss_modelo_3_exercise_images/2016_mates_ccss_modelo_3_ejercicio_4B.png,True
 2016,mates_ccss,modelo_4,1A,"Las filas de la matriz P indican los respectivos precios de tres artículos A , A y A en dos
 1 2 3
 25 20 15
@@ -3180,24 +3180,6 @@ negras
 Sabiendo que cada collar del tipo A le supone a la joyería un beneficio de 600 euros y cada collar
 del tipo B, 500 euros, calcule cuál debe ser la producción para obtener el máximo beneficio, así
 como a cuánto asciende el mismo ¿Es posible fabricar 40 collares del tipo A y 20 del tipo B?",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2.pdf,programacion_lineal,PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2_exercise_images/2018_mates_ccss_modelo_2_ejercicio_1A.png,False
-2018,mates_ccss,modelo_2,1B,"a) (125 puntos) Resuelva el sistema de ecuaciones matriciales:
-7 2 4 3
-2A- 5B=  ; 3A- =B  
-7 8 4 - 1
-3 - 2  0 1
-b) (125 puntos) Dadas las matrices C =   y D=  , resuelva la ecuación
-1 1  - 1 2
-matricial X (cid:215) C- D=2 I
-2",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2.pdf,matrices,PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2_exercise_images/2018_mates_ccss_modelo_2_ejercicio_1B.png,True
-2018,mates_ccss,modelo_2,1B,"a) (125 puntos) Resuelva el sistema de ecuaciones matriciales:
-7 2 4 3
-2A- 5B=  ; 3A- =B  
-7 8 4 - 1
-3 - 2  0 1
-b) (125 puntos) Dadas las matrices C =   y D=  , resuelva la ecuación
-1 1  - 1 2
-matricial X (cid:215) C- D=2 I
-2",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2.pdf,sistemas_ecuaciones,PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2_exercise_images/2018_mates_ccss_modelo_2_ejercicio_1B.png,False
 2018,mates_ccss,modelo_2,2A,"Los costes de producción de una empresa, en miles de euros, dependen de la cantidad de
 producto fabricada x, medida en toneladas, según la función f(x)=30- 9x+ 6x2- x3 La
 capacidad máxima de producción es de 2 toneladas
@@ -6423,7 +6405,7 @@ entre y días?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_6
 2026,mates_ccss,modelo_1,1A,"Considere el sistema de ecuaciones lineales:
 a) Clasifique el sistema de ecuaciones y, si es posible, resuélvalo
 b) ¿Existe alguna solución donde la incógnita es el doble de ? En caso afirmativo, obténgala
-c) Indique si existe alguna solución del sistema en la que  En caso afirmativo, obténgala",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,sistemas_ecuaciones,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1_exercise_images/2026_mates_ccss_modelo_1_ejercicio_1A.png,False
+c) Indique si existe alguna solución del sistema en la que  En caso afirmativo, obténgala",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,sistemas_ecuaciones,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1_exercise_images/2026_mates_ccss_modelo_1_ejercicio_1A.png,True
 2026,mates_ccss,modelo_1,1B,"Consideremos el recinto definido por las siguientes inecuaciones:
 a) Represente gráficamente el recinto y calcule sus vértices
 b) Indique razonadamente si los puntos y pertenecen al recinto
@@ -6677,7 +6659,7 @@ de clausura, el número de entradas Premium superó en 4 al resto de entradas, q
 arrojando una recaudación de 1560€
 a) Calcule el precio de cada tipo de entrada y la recaudación total obtenida
 b) Determine el tipo de entrada con la que se obtuvo una mayor recaudación y el valor de dicha
-recaudación",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,sistemas_ecuaciones,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6_exercise_images/2026_mates_ccss_modelo_6_ejercicio_1A.png,False
+recaudación",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6.pdf,sistemas_ecuaciones,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_6_exercise_images/2026_mates_ccss_modelo_6_ejercicio_1A.png,True
 2026,mates_ccss,modelo_6,1B,"Una empresa maderera fabrica tableros de dos tipos, DM y aglomerado, a partir de madera triturada
 Para producir 1 𝑚2 de tablero DM se consumen 10 𝑚3 de madera triturada y se obtiene un beneficio de 10€ Para
 producir 1 𝑚2 de tablero aglomerado se consumen 30 𝑚3 de madera triturada y se obtiene un beneficio de 20€
@@ -6737,3 +6719,12 @@ a) Halle los valores de para que el rango de sea
 b) Calcule los valores de para los que no tiene inversa
 c) Para , calcule y resuelva la ecuación 
 d) Para , clasifique el sistema atendiendo al número de soluciones que tiene",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4.pdf,sistemas_ecuaciones,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_4_exercise_images/2026_mates_ccss_modelo_4_ejercicio_1A.png,True
+2018,mates_ccss,modelo_2,1B,"a) (125 puntos) Resuelva el sistema de ecuaciones matriciales:
+7 2 4 3
+2A- 5B=  ; 3A- =B  
+7 8 4 - 1
+3 - 2  0 1
+b) (125 puntos) Dadas las matrices C =   y D=  , resuelva la ecuación
+1 1  - 1 2
+matricial X (cid:215) C- D=2 I
+2",PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2.pdf,matrices,PDF/examenes_mates_ccss/2018_mates_ccss/2018_mates_ccss_modelo_2_exercise_images/2018_mates_ccss_modelo_2_ejercicio_1B.png,True

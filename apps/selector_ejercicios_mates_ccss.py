@@ -217,4 +217,5 @@ if selected_year or selected_topic:
     if st.button("Mark all as reviewed"):
         df.loc[mask, "reviewed"] = True
         df.to_csv(CSV_PATH, index=False, encoding="utf-8")
-        st.success("Todos los ejercicios han sido marcados como revisados.")
+        st.toast("Todos los ejercicios han sido marcados como revisados.")
+        st.rerun()
