@@ -34,8 +34,31 @@ TEMAS = {
     "probabilidad" : "probabilidad",
     "inferencia_estadistica" : "inferencia estadística",
     "contraste_hipotesis": "contraste de hipótesis",
-    "muestreo": "muestreo y distribución muestral",
+    "muestreo": "muestreo",
 }
+
+
+def save_topic(idx, new_topic_key):
+    """Callback del botón: guarda el tema en el CSV y reinicia los widgets."""
+    new_topics = st.session_state[new_topic_key]
+    if not new_topics:
+        return
+
+    # cargar los datos
+    data = pd.read_csv(CSV_PATH)
+    # copiar los datos de la fila a modificar
+    base_row = data.loc[idx]
+    # crear máscara de filas a modificar
+    mask = (data.year == base_row.year) & (
+        data.exam == base_row.exam) & (
+            data.exercise_number == base_row.exercise_number
+            ) 
+    # excluir filas de la máscara
+    data = data[~mask]
+    
+    new_rows = pd.DataFrame([{**base_row.to_dict(), "topic": t} for t in new_topics])
+    data = pd.concat([data, new_rows], ignore_index=True)
+    data.to_csv(CSV_PATH, index=False)
 
 
 def encode_topic(topic):
@@ -61,7 +84,7 @@ st.title("Ejercicios de Matemáticas CCSS - PAU Andalucía")
 selected_topic = None
 selected_exercise = None
 
-with st.container(horizontal=True):
+with st.container(horizontal=True, vertical_alignment="center"):
     # seleccionar un ejercicio en particular
     years = sorted(df.year.unique(), reverse=True)
     selected_year = st.selectbox(
@@ -122,13 +145,22 @@ with st.container(horizontal=True):
     if selected_exercise:
         mask &= df.exercise_number == selected_exercise
 
+    reassign_topic_toggle = st.toggle("Reasignar tema")
 
-# un ejercicio con varios temas aparece una vez por tema: mostrarlo solo una vez
-filtered_df = (
-    df[mask]
-    .drop_duplicates(["year", "exam", "exercise_number"])
-    .sort_values(["year", "exam", "exercise_number"], ascending=[False, True, True])
+# lista de ejercicios multitema
+multitopic_rows = (df
+                   .dropna(subset=["topic"])
+                   .groupby(["year", "exam", "exercise_number"])["topic"]
+                   .agg(lambda x: sorted(x.unique()))
 )
+
+filtered_df = (df[mask]
+               .drop_duplicates(["year", "exam", "exercise_number"])
+               .sort_values(["year", "exam", "exercise_number"],
+                            ascending=[False, True, True])
+)
+# un ejercicio con varios temas aparece una vez por tema: mostrarlo solo una vez
+# y al mismo tiempo, mostrar la lista de temas que tiene asignados
 
 # mostrar los ejercicios del examen o ejercicio específico
 if selected_year or selected_topic:
@@ -140,13 +172,30 @@ if selected_year or selected_topic:
     st.markdown(f"#### {selected_year} - {modelo_string}, {topic_string}")
 
     for idx, row in filtered_df.dropna(subset=["topic"]).iterrows():
-        topic = row.topic.replace("_", " ")
+
+        # obtener lista de temas asociados al ejercicio
+        exercise_topics = multitopic_rows.get(
+            (row.year, row.exam, row.exercise_number), [row.topic])
+        topics_string = ", ".join(t.replace("_", " ") for t in exercise_topics)
+        # preparar el string del nombre del ejercicio
         exercise_name = (
-            f"{row.year} - examen {row.exam.replace("_", " ")}, "
-            f"ejercicio {row.exercise_number}, tema: **{topic}**."
+            f"{row.year} - examen {row.exam.replace('_', ' ')}, "
+            f"ejercicio {row.exercise_number}, temas: **{topics_string}**."
         )
+
         st.markdown(exercise_name)
         #st.text(row.statement)
+        # asignar nuevo tema si está activado el modo edición
+        if reassign_topic_toggle:
+            nt_key = f"reassigned_topic_selection_key_{idx}"
+            st.multiselect(label="Nuevo tema",
+                         options=list(TEMAS.keys()),
+                         format_func=lambda x: TEMAS[x],
+                         default=exercise_topics,
+                         key=nt_key)
+            st.button("Guardar", key=f"save_topic_key_{idx}",
+                      on_click=save_topic, args=(idx, nt_key))
+
         img_path = ROOT / row.img_path
         if img_path.exists():
             st.image(str(img_path))

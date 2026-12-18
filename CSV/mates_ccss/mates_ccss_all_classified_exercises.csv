@@ -23,14 +23,6 @@ a) Calcule la probabilidad de que ocurra alguno de los dos sucesos
 b) Calcule la probabilidad de que ocurran los dos sucesos a la vez
 c) Calcule la probabilidad de que ocurra uno y solo uno de los sucesos
 d) ¿Son dependientes los sucesos y ?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,probabilidad,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1_exercise_images/2026_mates_ccss_modelo_1_ejercicio_3A.png
-2026,mates_ccss,modelo_1,4A,"El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
-distribución Normal de media y desviación típica  La empresa clasifica un viaje como ""rápido"" si el autobús
-tarda menos de minutos en recorrer el trayecto
-a) Calcule la probabilidad de que un viaje sea ""rápido""
-b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
-""rápidos""
-c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
-""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,distribucion_normal,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1_exercise_images/2026_mates_ccss_modelo_1_ejercicio_4A.png
 2026,mates_ccss,modelo_1,4B,"Un estudio sobre la diabetes en analítica de sangre, determina que la cantidad de hemoglobina glicosilada en
 sangre, en porcentaje, sigue una ley Normal de varianza  Se eligen de forma aleatoria analíticas de sangre
 y se anota la hemoglobina glicosilada, obteniéndose:
@@ -129,7 +121,7 @@ gasoil en dicha provincia ¿Qué error máximo de estimación se obtiene?
 b) Suponiendo que el precio medio del litro de gasoil en esa provincia es de 144 € y considerando
 muestras aleatorias de 7 estaciones de servicio, ¿qué distribución de probabilidad sigue la variable aleatoria
 precio medio muestral del litro de gasoil? ¿Cuál es la probabilidad de que el precio medio muestral del litro de
-gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,probabilidad,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3_exercise_images/2026_mates_ccss_modelo_3_ejercicio_3B.png
+gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,inferencia_estadistica,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3_exercise_images/2026_mates_ccss_modelo_3_ejercicio_3B.png
 2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
 𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
 a) Calcule la probabilidad de que:
@@ -226,13 +218,6 @@ b) Calcule la probabilidad de que:
 i) Ocurra alguno de los sucesos contrarios
 ii) Ocurra sabiendo que no ha ocurrido 
 iii) Ocurra uno y solo uno de los dos sucesos",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,probabilidad,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5_exercise_images/2026_mates_ccss_modelo_5_ejercicio_3B.png
-2026,mates_ccss,modelo_5,4A,"Una empresa de alquiler de patinetes eléctricos quiere analizar el comportamiento de sus usuarios durante la hora
-punta de la mañana en una determinada ciudad La duración del trayecto de cada usuario (en minutos) se distribuye
-según una ley Normal con media y desviación típica 
-a) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
-b) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
-completar su trayecto sin incidencias Si usuarios desbloquean un patinete para moverse por la ciudad,
-¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,distribucion_normal,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5_exercise_images/2026_mates_ccss_modelo_5_ejercicio_4A.png
 2026,mates_ccss,modelo_6,1A,"En un festival de cine con tres sesiones se venden tres tipos de entradas: Estándar, Premium y VIP En la sesión
 inaugural se vendieron 5 entradas Premium, 20 Estándar y 20 VIP, obteniéndose una recaudación de 1800€ En
 la sesión nocturna se vendieron 10 VIP, 10 Estándar y 5 Premium, recaudándose 1000€ El día de la proyección
@@ -553,26 +538,6 @@ a) (1 punto) No haya acertado con la llave seleccionada
 b) (05 puntos) El llavero sea el tercero y la llave abra el trastero
 c) (05 puntos) Sabiendo que la llave elegida abre el trastero, esta pertenezca al primer o al tercer llavero
 d) (05 puntos) Si la llave no abre el trastero, esta no pertenezca al primer llavero",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf,probabilidad,PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5_exercise_images/2025_mates_ccss_modelo_5_ejercicio_4C.png
-2025,mates_ccss,modelo_5,5C,"Una empresa de marketing ha lanzado una campaña publicitaria para promocionar un nuevo servicio de energía
-solar para hogares Según estudios previos, se estima que el 20% de las personas que ven el anuncio terminan
-contratando el servicio Para analizar más en profundidad la efectividad de la campaña, se seleccionan
-aleatoriamente a 20 personas que han visto el anuncio
-a) (075 puntos) Calcule la probabilidad de que exactamente 10 personas contraten el servicio
-b) (075 puntos) Determine la probabilidad de que al menos 2 personas contraten el servicio
-c) (05 puntos) Determine el valor esperado del número de personas que contratarán el servicio de entre las
-seleccionadas
-d) (05 puntos) ¿Cuántas personas, de entre las que han visto el anuncio, se deberían seleccionar para que el
-número esperado de personas que contraten el servicio sea mayor o igual a 13?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf,probabilidad,PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5_exercise_images/2025_mates_ccss_modelo_5_ejercicio_5C.png
-2025,mates_ccss,modelo_5,5C,"Una empresa de marketing ha lanzado una campaña publicitaria para promocionar un nuevo servicio de energía
-solar para hogares Según estudios previos, se estima que el 20% de las personas que ven el anuncio terminan
-contratando el servicio Para analizar más en profundidad la efectividad de la campaña, se seleccionan
-aleatoriamente a 20 personas que han visto el anuncio
-a) (075 puntos) Calcule la probabilidad de que exactamente 10 personas contraten el servicio
-b) (075 puntos) Determine la probabilidad de que al menos 2 personas contraten el servicio
-c) (05 puntos) Determine el valor esperado del número de personas que contratarán el servicio de entre las
-seleccionadas
-d) (05 puntos) ¿Cuántas personas, de entre las que han visto el anuncio, se deberían seleccionar para que el
-número esperado de personas que contraten el servicio sea mayor o igual a 13?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf,distribucion_binomial,PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5_exercise_images/2025_mates_ccss_modelo_5_ejercicio_5C.png
 2025,mates_ccss,modelo_5,6D,"El tiempo de estudio semanal de los estudiantes andaluces, medido en horas, se distribuye según una ley Normal de
 media desconocida y desviación típica 5 horas A partir de una muestra de 81 estudiantes se ha obtenido que el
 intervalo de confianza para la media poblacional es (10794,13206), con un nivel de confianza del 97%
@@ -2157,16 +2122,6 @@ de COVID-19 en dicha poblaci(cid:243)n
 b) (1 punto) Determine el tamaæo muestral m(cid:23)nimo para que, con el mismo nivel de con(cid:28)anza y la
 mismaproporci(cid:243)nmuestralanteriores,elerrorquesecometaalestimarlaproporci(cid:243)ndeciudadanos
 enfermos de COVID-19 en esa poblaci(cid:243)n sea inferior al 1%",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5.pdf,inferencia_estadistica,PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5_exercise_images/2021_mates_ccss_modelo_5_ejercicio_7.png
-2021,mates_ccss,modelo_5,8,"El peso de los paquetes de arroz de una marca comercial concreta sigue una ley Normal de media 1000g
-y varianza 256g2
-a) (075puntos) Calcule la probabilidad de que el peso medio de las muestras de tamaæo 64 sea menor
-que 996g
-b) (15 puntos) Tras varias denuncias presentadas por falta de peso en los citados paquetes, una or-
-ganizaci(cid:243)n de consumidores ha procedido a tomar una muestra de 64 paquetes, resultando que la
-suma de los pesos ha sido de 63744g Halle un intervalo de con(cid:2)anza al 90% para estimar el peso
-medio real de los paquetes de arroz de esa marca
-c) (025puntos)Alavistadelintervaloobtenidoyteniendoencuentaqueelpesoquemarcaelpaquete
-es de 1000g, (cid:190)cree que la denuncia tiene base?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5.pdf,distribucion_normal,PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5_exercise_images/2021_mates_ccss_modelo_5_ejercicio_8.png
 2021,mates_ccss,modelo_6,1,"(25puntos) Una empresa de recambios industriales produce dos tipos de bater(cid:237)as, A y B Su producci(cid:243)n
 semanal debe ser de al menos 0 bater(cid:237)as en total y el nœmero de bater(cid:237)as de tipo B no puede superar en
 mÆs de 0 unidades a las fabricadas de tipo A Cada bater(cid:237)a de tipo A tiene unos gastos de producci(cid:243)n de
@@ -6415,3 +6370,97 @@ variable aleatoria Normal con desviación típica 89 años Una muestra aleatoria
 individuos de esa población mostró una vida media de 718 años Mediante un contraste
 de hipótesis unilateral, ¿puede afirmarse con los datos anteriores que la vida media es
 mayor de 70 años, a un nivel de significación α=005?",PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6.pdf,contraste_hipotesis,PDF/examenes_mates_ccss/2010_mates_ccss/2010_mates_ccss_modelo_6_exercise_images/2010_mates_ccss_modelo_6_ejercicio_4B.png
+2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
+𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
+a) Calcule la probabilidad de que:
+i) Suceda al menos uno de ellos
+ii) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
+b) Se realiza este experimento aleatorio 11 veces, calcule:
+i) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
+ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,probabilidad,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3_exercise_images/2026_mates_ccss_modelo_3_ejercicio_4A.png
+2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
+𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
+a) Calcule la probabilidad de que:
+i) Suceda al menos uno de ellos
+ii) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
+b) Se realiza este experimento aleatorio 11 veces, calcule:
+i) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
+ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,probabilidad,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3_exercise_images/2026_mates_ccss_modelo_3_ejercicio_4A.png
+2026,mates_ccss,modelo_3,4A,"Sean 𝐴 y 𝐵 dos sucesos asociados a un mismo experimento aleatorio de los que se sabe que
+𝑃(𝐴∩𝐵𝑐) = 03; 𝑃(𝐴𝑐) = 035; 𝑃(𝐵) = 055
+a) Calcule la probabilidad de que:
+i) Suceda al menos uno de ellos
+ii) Ocurra 𝐵, sabiendo que no ha ocurrido 𝐴
+b) Se realiza este experimento aleatorio 11 veces, calcule:
+i) La probabilidad de que el suceso 𝐵 ocurra exactamente 8 veces
+ii) El número esperado de veces que ocurre el suceso 𝐵",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,probabilidad,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3_exercise_images/2026_mates_ccss_modelo_3_ejercicio_4A.png
+2026,mates_ccss,modelo_3,3B,"Con el propósito de estudiar el precio medio del litro de gasoil en una provincia andaluza un determinado día, se
+seleccionan al azar 16 estaciones de servicio, obteniéndose que el precio medio del litro de gasoil es 1458 € Se
+sabe que el precio del litro de gasoil en esa provincia sigue una distribución Normal de media desconocida y
+desviación típica 008 €
+a) Calcule un intervalo con un nivel de confianza del 975% para estimar el precio medio del litro de
+gasoil en dicha provincia ¿Qué error máximo de estimación se obtiene?
+b) Suponiendo que el precio medio del litro de gasoil en esa provincia es de 144 € y considerando
+muestras aleatorias de 7 estaciones de servicio, ¿qué distribución de probabilidad sigue la variable aleatoria
+precio medio muestral del litro de gasoil? ¿Cuál es la probabilidad de que el precio medio muestral del litro de
+gasoil en esa provincia esté comprendido entre 1383 € y 14523 €?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3.pdf,distribucion_normal,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_3_exercise_images/2026_mates_ccss_modelo_3_ejercicio_3B.png
+2025,mates_ccss,modelo_5,5C,"Una empresa de marketing ha lanzado una campaña publicitaria para promocionar un nuevo servicio de energía
+solar para hogares Según estudios previos, se estima que el 20% de las personas que ven el anuncio terminan
+contratando el servicio Para analizar más en profundidad la efectividad de la campaña, se seleccionan
+aleatoriamente a 20 personas que han visto el anuncio
+a) (075 puntos) Calcule la probabilidad de que exactamente 10 personas contraten el servicio
+b) (075 puntos) Determine la probabilidad de que al menos 2 personas contraten el servicio
+c) (05 puntos) Determine el valor esperado del número de personas que contratarán el servicio de entre las
+seleccionadas
+d) (05 puntos) ¿Cuántas personas, de entre las que han visto el anuncio, se deberían seleccionar para que el
+número esperado de personas que contraten el servicio sea mayor o igual a 13?",PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5.pdf,distribucion_binomial,PDF/examenes_mates_ccss/2025_mates_ccss/2025_mates_ccss_modelo_5_exercise_images/2025_mates_ccss_modelo_5_ejercicio_5C.png
+2026,mates_ccss,modelo_1,4A,"El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
+distribución Normal de media y desviación típica  La empresa clasifica un viaje como ""rápido"" si el autobús
+tarda menos de minutos en recorrer el trayecto
+a) Calcule la probabilidad de que un viaje sea ""rápido""
+b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
+""rápidos""
+c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
+""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,distribucion_normal,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1_exercise_images/2026_mates_ccss_modelo_1_ejercicio_4A.png
+2026,mates_ccss,modelo_1,4A,"El tiempo, en minutos, que tardan los autobuses de cierta ciudad en recorrer la ruta principal, sigue una
+distribución Normal de media y desviación típica  La empresa clasifica un viaje como ""rápido"" si el autobús
+tarda menos de minutos en recorrer el trayecto
+a) Calcule la probabilidad de que un viaje sea ""rápido""
+b) Calcule la probabilidad de que al menos de trayectos seleccionados de esta ruta hayan sido
+""rápidos""
+c) Seleccionados trayectos de esta ruta, calcule la probabilidad de que a lo sumo sean
+""rápidos""",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1.pdf,distribucion_binomial,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_1_exercise_images/2026_mates_ccss_modelo_1_ejercicio_4A.png
+2026,mates_ccss,modelo_5,4A,"Una empresa de alquiler de patinetes eléctricos quiere analizar el comportamiento de sus usuarios durante la hora
+punta de la mañana en una determinada ciudad La duración del trayecto de cada usuario (en minutos) se distribuye
+según una ley Normal con media y desviación típica 
+a) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
+b) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
+completar su trayecto sin incidencias Si usuarios desbloquean un patinete para moverse por la ciudad,
+¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,distribucion_normal,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5_exercise_images/2026_mates_ccss_modelo_5_ejercicio_4A.png
+2026,mates_ccss,modelo_5,4A,"Una empresa de alquiler de patinetes eléctricos quiere analizar el comportamiento de sus usuarios durante la hora
+punta de la mañana en una determinada ciudad La duración del trayecto de cada usuario (en minutos) se distribuye
+según una ley Normal con media y desviación típica 
+a) ¿Cuál es la probabilidad de que un usuario tarde menos de minutos en hacer su trayecto?
+b) Se sabe que cada usuario que desbloquea un patinete tiene una probabilidad de de
+completar su trayecto sin incidencias Si usuarios desbloquean un patinete para moverse por la ciudad,
+¿cuál es la probabilidad de que al menos completen el trayecto sin incidencias?",PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5.pdf,distribucion_binomial,PDF/examenes_mates_ccss/2026_mates_ccss/2026_mates_ccss_modelo_5_exercise_images/2026_mates_ccss_modelo_5_ejercicio_4A.png
+2021,mates_ccss,modelo_5,8,"El peso de los paquetes de arroz de una marca comercial concreta sigue una ley Normal de media 1000g
+y varianza 256g2
+a) (075puntos) Calcule la probabilidad de que el peso medio de las muestras de tamaæo 64 sea menor
+que 996g
+b) (15 puntos) Tras varias denuncias presentadas por falta de peso en los citados paquetes, una or-
+ganizaci(cid:243)n de consumidores ha procedido a tomar una muestra de 64 paquetes, resultando que la
+suma de los pesos ha sido de 63744g Halle un intervalo de con(cid:2)anza al 90% para estimar el peso
+medio real de los paquetes de arroz de esa marca
+c) (025puntos)Alavistadelintervaloobtenidoyteniendoencuentaqueelpesoquemarcaelpaquete
+es de 1000g, (cid:190)cree que la denuncia tiene base?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5.pdf,distribucion_normal,PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5_exercise_images/2021_mates_ccss_modelo_5_ejercicio_8.png
+2021,mates_ccss,modelo_5,8,"El peso de los paquetes de arroz de una marca comercial concreta sigue una ley Normal de media 1000g
+y varianza 256g2
+a) (075puntos) Calcule la probabilidad de que el peso medio de las muestras de tamaæo 64 sea menor
+que 996g
+b) (15 puntos) Tras varias denuncias presentadas por falta de peso en los citados paquetes, una or-
+ganizaci(cid:243)n de consumidores ha procedido a tomar una muestra de 64 paquetes, resultando que la
+suma de los pesos ha sido de 63744g Halle un intervalo de con(cid:2)anza al 90% para estimar el peso
+medio real de los paquetes de arroz de esa marca
+c) (025puntos)Alavistadelintervaloobtenidoyteniendoencuentaqueelpesoquemarcaelpaquete
+es de 1000g, (cid:190)cree que la denuncia tiene base?",PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5.pdf,inferencia_estadistica,PDF/examenes_mates_ccss/2021_mates_ccss/2021_mates_ccss_modelo_5_exercise_images/2021_mates_ccss_modelo_5_ejercicio_8.png
