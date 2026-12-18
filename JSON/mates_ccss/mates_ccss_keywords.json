@@ -97,7 +97,8 @@
             "ocasion(?:es)?"
         ],
         "muestreo": [
-            "de tamaño \\d{1}",
+            "de tamaño \\d{1}\\b",
+            "el regex de debajo captura: { -5 , 10, -20 }",
             "\\{\\s*[-−]?\\s*\\d+(?:\\s*,\\s*[-−]?\\s*\\d+)*\\s*\\}",
             "estratificado",
             "afijacion",

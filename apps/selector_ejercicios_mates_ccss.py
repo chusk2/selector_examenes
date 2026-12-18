@@ -56,9 +56,12 @@ def save_topic(idx, new_topic_key):
     # excluir filas de la máscara
     data = data[~mask]
     
-    new_rows = pd.DataFrame([{**base_row.to_dict(), "topic": t} for t in new_topics])
+    new_rows = pd.DataFrame([{**base_row.to_dict(), "topic": t, "reviewed" : True} for t in new_topics])
     data = pd.concat([data, new_rows], ignore_index=True)
     data.to_csv(CSV_PATH, index=False)
+
+    # disable toggle
+    st.session_state[f"reassign_toggle_{idx}"] = False
 
 
 def encode_topic(topic):
@@ -145,7 +148,9 @@ with st.container(horizontal=True, vertical_alignment="center"):
     if selected_exercise:
         mask &= df.exercise_number == selected_exercise
 
-    reassign_topic_toggle = st.toggle("Reasignar tema")
+# show only not reviewed
+if st.toggle("Not Reviewed?"):
+    mask &= (~df.reviewed)
 
 # lista de ejercicios multitema
 multitopic_rows = (df
@@ -186,14 +191,20 @@ if selected_year or selected_topic:
         st.markdown(exercise_name)
         #st.text(row.statement)
         # asignar nuevo tema si está activado el modo edición
-        if reassign_topic_toggle:
-            nt_key = f"reassigned_topic_selection_key_{idx}"
+        if st.toggle(label="Reasignar tema",
+                     key=f"reassign_toggle_{idx}"):
+            # clave estable: identidad del ejercicio + temas actuales
+            # (idx cambia al reescribir el CSV, y si los temas cambian el
+            # widget se reinicia con el nuevo default)
+            exercise_id = f"{row.year}_{row.exam}_{row.exercise_number}"
+            nt_key = (f"reassigned_topic_selection_key_{exercise_id}_"
+                      f"{'-'.join(exercise_topics)}")
             st.multiselect(label="Nuevo tema",
                          options=list(TEMAS.keys()),
                          format_func=lambda x: TEMAS[x],
                          default=exercise_topics,
                          key=nt_key)
-            st.button("Guardar", key=f"save_topic_key_{idx}",
+            st.button("Guardar", key=f"save_topic_key_{exercise_id}",
                       on_click=save_topic, args=(idx, nt_key))
 
         img_path = ROOT / row.img_path
@@ -203,3 +214,7 @@ if selected_year or selected_topic:
             st.warning(f"No se encuentra la imagen: {img_path}")
 
         st.divider()
+    if st.button("Mark all as reviewed"):
+        df.loc[mask, "reviewed"] = True
+        df.to_csv(CSV_PATH, index=False, encoding="utf-8")
+        st.success("Todos los ejercicios han sido marcados como revisados.")

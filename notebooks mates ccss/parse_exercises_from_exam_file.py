@@ -30,6 +30,11 @@ def extract_exercises_from_pdf(file: Path) -> str:
             page_text = page.extract_text()
 
             match = re.search(start_string, page_text)
+            # páginas que continúan ejercicios sin cabecera propia (p. ej. 2014
+            # modelos 1 y 2: "OPCIÓN B" queda al final de la 1ª página y la 2ª
+            # empieza directamente por "EJERCICIO 1"): cortar desde el ejercicio
+            if not match:
+                match = re.search(r"EJERCICIO\s*\d", page_text)
 
             # recortar líneas iniciales hasta start_string
             if match:
