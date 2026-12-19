@@ -1,4 +1,4 @@
-year,exercise_number,topic,statement,exam_file,modelo,img_path,subject
+year,exercise_number,topic,statement,exam_file,exam,img_path,subject
 2010,1A,campo_gravitatorio,"a) Explique qué se entiende por velocidad de escape y deduzca
 razonadamente su expresión.
 b) Razone qué energía habría que comunicar a un objeto de masa m,
@@ -3554,28 +3554,28 @@ b) La energía mínima necesaria para arrancar un electrón de una lámina de un
 la frecuencia umbral de este metal y la longitud de onda correspondiente a la misma. Si se incide con una luz de
 longitud de onda 0,85·10-7 m, ¿qué energía cinética máxima tendrán los electrones extraídos?
 h = 6,63·10-34 J s; c = 3·108 m s-1",PDF/examenes_fisica/2019_fisica/2019_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2019_fisica/2019_fisica_modelo_6_exercise_images/2019_fisica_modelo_6_ejercicio_4B.png,fisica
-2020,1.,campo_gravitatorio,"a) Considere dos partículas de igual masa separadas una distancia d. Justifique la veracidad o falsedad de las
+2020,1,campo_gravitatorio,"a) Considere dos partículas de igual masa separadas una distancia d. Justifique la veracidad o falsedad de las
 siguientes afirmaciones: i) Al aumentar la distancia entre las partículas la energía potencial gravitatoria del
 sistema disminuye. ii) El potencial gravitatorio en el punto medio del segmento que las separa es igual a cero.
 b) Dos masas de 10 kg se encuentran situadas en los puntos (0,0) m y (4,0) m. i) Represente en un esquema el
 campo gravitatorio creado por las dos masas en el punto (4,4) m y calcule su valor. ii) Si colocamos una masa de
 5 kg en ese punto, ¿cuál será la fuerza que experimentará?
-G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_1..png,fisica
-2020,2.,induccion_magnetica,"a) Razone la veracidad o falsedad de las siguientes afirmaciones: i) En una espira se inducirá una corriente
+G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_1.png,fisica
+2020,2,induccion_magnetica,"a) Razone la veracidad o falsedad de las siguientes afirmaciones: i) En una espira se inducirá una corriente
 eléctrica siempre que exista un flujo magnético que la atraviese. ii) En una espira que se encuentra dentro de un
 campo magnético variable con el tiempo es posible que no se genere una corriente inducida.
 b) Una espira circular de 0,03 m de radio, dentro de un campo magnético constante y uniforme de 2 T, gira con
 una velocidad angular de  rad s-1 respecto a un eje que pasa por uno de sus diámetros. Inicialmente el campo
 magnético es perpendicular al plano de la espira. Calcule razonadamente: i) La fuerza electromotriz inducida para
 t = 0,5 s. ii) La resistencia eléctrica de la espira, sabiendo que por ella circula, para t = 0,5 s, una intensidad de
-corriente de 3·10-3 A.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_2..png,fisica
-2020,3.,optica_geometrica,"a) Determine, mediante construcción geométrica del trazado de rayos, dónde debe estar situado un objeto
+corriente de 3·10-3 A.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_2.png,fisica
+2020,3,optica_geometrica,"a) Determine, mediante construcción geométrica del trazado de rayos, dónde debe estar situado un objeto
 respecto a una lente convergente para que el tamaño de la imagen sea: i) Menor que el objeto. ii) Igual que el
 objeto. Indique, razonadamente, la naturaleza de la imagen en ambos casos.
 b) Se sitúa un objeto de 0,5 m de altura a 0,9 m de una lente divergente de 0,3 m de distancia focal. i) Realice la
 construcción geométrica del trazado de rayos. ii) Calcule de forma razonada: la posición, el tamaño y la naturaleza
-de la imagen formada.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_3..png,fisica
-2020,4.,fisica_nuclear,"a) Escriba las expresiones de las leyes del desplazamiento radiactivo de las emisiones alfa, beta y gamma. Razone
+de la imagen formada.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_3.png,fisica
+2020,4,fisica_nuclear,"a) Escriba las expresiones de las leyes del desplazamiento radiactivo de las emisiones alfa, beta y gamma. Razone
 si pueden desviarse las trayectorias de estas emisiones mediante un campo eléctrico.
 b) El 2 41
 1
@@ -3586,15 +3586,15 @@ de 5·10-3 kg. ii) El tiempo que transcurre hasta que su actividad se reduce a l
 N a ) = 23,990963 uPRUEBA DE ACCESO Y ADMISIÓN A LA
 UNIVERSIDAD FÍSICA
 ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_4..png,fisica
-2020,5.,plano_inclinado,"a) Defina los conceptos de fuerza conservativa y fuerza no conservativa. Ponga un ejemplo de cada una de ellas.
+CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_4.png,fisica
+2020,5,plano_inclinado,"a) Defina los conceptos de fuerza conservativa y fuerza no conservativa. Ponga un ejemplo de cada una de ellas.
 b) Un bloque de 2 kg de masa asciende con una velocidad inicial de 5 m s-1 por un plano inclinado que forma un
 ángulo de 30º con la horizontal. El coeficiente de rozamiento entre el bloque y el plano es de 0,3. i) Represente un
 esquema con todas las fuerzas que actúan sobre el bloque durante la subida. ii) Determine, mediante
 consideraciones energéticas, la distancia que recorre el bloque por el plano hasta detenerse. iii) Determine el trabajo
 realizado por la fuerza de rozamiento en ese desplazamiento.
-g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_5..png,fisica
-2020,6.,campo_electrico,"a) Una carga positiva se mueve en el seno de un campo magnético uniforme. Responda razonadamente a las
+g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_5.png,fisica
+2020,6,campo_electrico,"a) Una carga positiva se mueve en el seno de un campo magnético uniforme. Responda razonadamente a las
 siguientes cuestiones: i) ¿Qué ángulo entre la velocidad de la carga y el campo magnético hace que el módulo de
 la fuerza magnética sea máximo? ii) ¿Cómo cambia la fuerza magnética si tanto el sentido de la velocidad como
 el valor de la carga son opuestos al caso anterior?
@@ -3603,8 +3603,8 @@ a un campo eléctrico uniforme de 3·105 V m-1: i) Realice un esquema de la situ
 ii) Calcule la velocidad de la partícula. iii) Calcule el radio de la trayectoria seguida por el protón si se anulase el
 campo eléctrico.
 e = 1,6·10-19 C; m  1,7·10-27 kg
-p",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_6..png,fisica
-2020,6.,campo_magnetico,"a) Una carga positiva se mueve en el seno de un campo magnético uniforme. Responda razonadamente a las
+p",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_6.png,fisica
+2020,6,campo_magnetico,"a) Una carga positiva se mueve en el seno de un campo magnético uniforme. Responda razonadamente a las
 siguientes cuestiones: i) ¿Qué ángulo entre la velocidad de la carga y el campo magnético hace que el módulo de
 la fuerza magnética sea máximo? ii) ¿Cómo cambia la fuerza magnética si tanto el sentido de la velocidad como
 el valor de la carga son opuestos al caso anterior?
@@ -3613,46 +3613,46 @@ a un campo eléctrico uniforme de 3·105 V m-1: i) Realice un esquema de la situ
 ii) Calcule la velocidad de la partícula. iii) Calcule el radio de la trayectoria seguida por el protón si se anulase el
 campo eléctrico.
 e = 1,6·10-19 C; m  1,7·10-27 kg
-p",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_6..png,fisica
-2020,7.,movimiento_ondulatorio,"a) i) ¿Qué significa que dos puntos de una onda armónica estén en fase? ii) ¿Y en oposición de fase? Explique
+p",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_6.png,fisica
+2020,7,movimiento_ondulatorio,"a) i) ¿Qué significa que dos puntos de una onda armónica estén en fase? ii) ¿Y en oposición de fase? Explique
 ambas cuestiones con la ayuda de un dibujo.
 b) Una onda armónica que se propaga por una cuerda en el sentido negativo del eje OX tiene una longitud de onda
 de 0,25 m, y en el instante inicial la elongación en el foco es nula. El foco emisor vibra con una frecuencia de 50 Hz
 y una amplitud de 0,05 m. i) Escriba la ecuación de la onda explicando el razonamiento seguido para ello. ii) Calcule
-la ecuación de la velocidad de oscilación e indique el valor máximo de dicha velocidad.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_7..png,fisica
-2020,8.,fisica_moderna,"a) Analice las siguientes proposiciones razonando si son verdaderas o falsas: i) La energía cinética máxima de los
+la ecuación de la velocidad de oscilación e indique el valor máximo de dicha velocidad.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_7.png,fisica
+2020,8,fisica_moderna,"a) Analice las siguientes proposiciones razonando si son verdaderas o falsas: i) La energía cinética máxima de los
 electrones emitidos en el efecto fotoeléctrico varía linealmente con la frecuencia de la luz incidente. ii) El trabajo
 de extracción de un metal aumenta con la frecuencia de la luz incidente.
 b) Al iluminar un metal con luz de frecuencia 2·1015 Hz se observa que los electrones emitidos pueden detenerse
 al aplicar un potencial de frenado de 5 V. Si la luz que se emplea con el mismo fin tiene una frecuencia de
 3·1015 Hz, dicho potencial alcanza un valor de 9,125 V. Determine: i) El valor de la constante de Planck que se
 obtiene en esta experiencia. ii) La frecuencia umbral del metal.
-e = 1,6 ·10-19 C",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_8..png,fisica
-2020,1.,plano_inclinado,"a) Defina el concepto de energía mecánica de una partícula y explique cómo varía si sobre ella actúa una fuerza:
+e = 1,6 ·10-19 C",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_1_exercise_images/2020_fisica_modelo_1_ejercicio_8.png,fisica
+2020,1,plano_inclinado,"a) Defina el concepto de energía mecánica de una partícula y explique cómo varía si sobre ella actúa una fuerza:
 i) Conservativa. ii) No conservativa.
 b) Un bloque de 5 kg de masa desliza, partiendo del reposo, por un plano inclinado que forma un ángulo de 30º
 con la horizontal desde una altura de 10 m. El coeficiente de rozamiento entre el bloque y el plano es de 0,2.
 i) Represente en un esquema todas las fuerzas que actúan sobre el bloque durante la bajada. ii) Determine el
 trabajo realizado por la fuerza de rozamiento en ese desplazamiento. iii) Calcule mediante consideraciones
 energéticas la velocidad con la que llega a la base del plano inclinado.
-g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_1..png,fisica
-2020,2.,induccion_magnetica,"a) Se sitúa una espira circular junto a un hilo recto muy largo por el que circula una corriente I, tal y como se
+g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_1.png,fisica
+2020,2,induccion_magnetica,"a) Se sitúa una espira circular junto a un hilo recto muy largo por el que circula una corriente I, tal y como se
 muestra en la figura. Razone, ayudándose de un esquema, si se produce corriente inducida
 y justifique el sentido de la misma en los siguientes casos: i) La espira se mueve paralela al
 hilo. ii) La espira se mueve hacia la derecha, alejándose del hilo.
 b) Una espira cuadrada de 4 cm de lado, situada inicialmente en el plano XY, está inmersa
 en un campo magnético uniforme de 3 T, dirigido en el sentido positivo del eje X. La espira
 gira con una velocidad angular 100 rad s-1 en torno al eje Y. Calcule razonadamente, apoyándose en un
-esquema: i) El flujo magnético en función del tiempo. ii) La fuerza electromotriz inducida en función del tiempo.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_2..png,fisica
-2020,3.,movimiento_ondulatorio,"a) Dos ondas armónicas se propagan por el mismo medio a igual velocidad, con la misma amplitud, la misma
+esquema: i) El flujo magnético en función del tiempo. ii) La fuerza electromotriz inducida en función del tiempo.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_2.png,fisica
+2020,3,movimiento_ondulatorio,"a) Dos ondas armónicas se propagan por el mismo medio a igual velocidad, con la misma amplitud, la misma
 dirección de propagación y la frecuencia de la primera es el doble que la de la segunda. i) Compare la longitud
 de onda y el periodo de ambas ondas. ii) Escriba la ecuación de la segunda onda en función de las magnitudes
 de la primera.
 b) La ecuación de una onda que se propaga por una cuerda tensa es:
 y(x,t) = 5 sen (50t - 20x) (S.I.)
 Calcule: i) la velocidad de propagación de la onda, ii) la velocidad del punto x = 0 de la cuerda en el instante
-t = 1 s. iii) La diferencia de fase, en un mismo instante, entre dos puntos separados 1 m.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_3..png,fisica
-2020,4.,fisica_nuclear,"a) Dibuje de forma aproximada la gráfica que representa la energía de enlace por nucleón en función del número
+t = 1 s. iii) La diferencia de fase, en un mismo instante, entre dos puntos separados 1 m.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_3.png,fisica
+2020,4,fisica_nuclear,"a) Dibuje de forma aproximada la gráfica que representa la energía de enlace por nucleón en función del número
 másico e indique, razonadamente, a partir de ella, dónde están favorecidos energéticamente los procesos de
 fusión y fisión nuclear.
 b) La masa atómica del isótopo 14C es 14,003241 u. Calcule: i) El defecto de masa. ii) La energía de enlace
@@ -3662,59 +3662,59 @@ c = 3·108 m s-1; 1 u = 1,66·10-27 kg; m = 1,007276 u; m = 1,008665 u
 p nPRUEBA DE ACCESO Y ADMISIÓN A LA
 UNIVERSIDAD FÍSICA
 ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_4..png,fisica
-2020,5.,campo_gravitatorio,"a) Dos satélites describen órbitas circulares alrededor de un mismo planeta de masa M y radio R. El primero orbita
+CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_4.png,fisica
+2020,5,campo_gravitatorio,"a) Dos satélites describen órbitas circulares alrededor de un mismo planeta de masa M y radio R. El primero orbita
 con radio 4R y el segundo 9R. i) Deduzca la expresión de la velocidad orbital. ii) Determine la relación entre las
 velocidades orbitales de ambos satélites.
 b) Un satélite de 500 kg de masa orbita en torno a la Tierra a una velocidad de 6300 m s-1. Calcule: i) El radio de la
 órbita del satélite. ii) El peso del satélite en la órbita.
 G = 6,67 ·10−11 N m2 kg−2; M = 5,98·1024 kg
-T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_5..png,fisica
-2020,6.,campo_electrico,"a) Una partícula con carga positiva se encuentra dentro de un campo eléctrico uniforme. i) ¿Aumenta o disminuye
+T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_5.png,fisica
+2020,6,campo_electrico,"a) Una partícula con carga positiva se encuentra dentro de un campo eléctrico uniforme. i) ¿Aumenta o disminuye
 su energía potencial eléctrica al moverse en la dirección y sentido del campo? ii) ¿Y si se moviera en una dirección
 perpendicular a dicho campo? Razone las respuestas.
 b) Una carga de 3·10−9 C está situada en el origen de un sistema de coordenadas. Una segunda carga puntual de
 - 4·10−9 C se coloca en el punto (0,4) m. Ayudándose de un esquema, calcule el campo y el potencial eléctrico en
 el punto (3,0) m.
-K = 9·109 N m2 C-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_6..png,fisica
-2020,7.,optica_fisica,"a) Un rayo de luz pasa de un medio a otro donde su longitud de onda es mayor. i) Indique cómo varían la frecuencia
+K = 9·109 N m2 C-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_6.png,fisica
+2020,7,optica_fisica,"a) Un rayo de luz pasa de un medio a otro donde su longitud de onda es mayor. i) Indique cómo varían la frecuencia
 y la velocidad de propagación. ii) Realice un esquema indicando si el haz refractado se aleja o se acerca de la
 normal.
 b) Un rayo de luz incide sobre la superficie que separa dos medios de índices de refracción n = 2,37 y n
 1 2
 desconocido con un ángulo de incidencia de 16º y uno de refracción de 30º. i) Haga un esquema del proceso y
 determine n . ii) Calcule a partir de qué ángulo de incidencia no se produce refracción.
-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_7..png,fisica
-2020,8.,fisica_moderna,"a) Al incidir luz roja sobre un determinado metal se produce efecto fotoeléctrico. Explique si son verdaderas o falsas
+2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_7.png,fisica
+2020,8,fisica_moderna,"a) Al incidir luz roja sobre un determinado metal se produce efecto fotoeléctrico. Explique si son verdaderas o falsas
 las siguientes afirmaciones: i) Si se duplica la intensidad de dicha luz se duplicará también la energía cinética
 máxima de los fotoelectrones emitidos. ii) Si se ilumina con luz azul no se produce efecto fotoeléctrico.
 b) Un metal tiene una frecuencia umbral de 2·1014 Hz para que se produzca el efecto fotoeléctrico. Si el metal se
 ilumina con una radiación de longitud de onda de 2·10-7 m, calcule: i) La velocidad máxima de los fotoelectrones
 emitidos. ii) El potencial de frenado.
 c = 3·108 m s-1; h = 6,63 ·10-34 J s; m = 9,1·10-31 kg; e = 1,6·10-19 C
-e",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_8..png,fisica
-2020,1.,campo_gravitatorio,"a) i) ¿Puede ser nulo el campo gravitatorio en alguna región del espacio cercano a dos partículas sabiendo que la
+e",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_2_exercise_images/2020_fisica_modelo_2_ejercicio_8.png,fisica
+2020,1,campo_gravitatorio,"a) i) ¿Puede ser nulo el campo gravitatorio en alguna región del espacio cercano a dos partículas sabiendo que la
 masa de una de ellas es el doble que la de la otra? ii) ¿Y el potencial gravitatorio? Razone las respuestas
 apoyándose en un esquema.
 b) Dos masas de 2 kg y 5 kg se encuentran situadas en los puntos (0,3) m y (4,0) m, respectivamente. Calcule:
 i) El potencial gravitatorio en el origen de coordenadas. ii) El trabajo necesario para desplazar una masa de 10 kg
 desde el origen de coordenadas al punto (4,3) m y comente el resultado obtenido.
-G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_1..png,fisica
-2020,2.,induccion_magnetica,"a) Un solenoide de N espiras se encuentra inmerso en un campo magnético variable con el tiempo. El eje del
+G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_1.png,fisica
+2020,2,induccion_magnetica,"a) Un solenoide de N espiras se encuentra inmerso en un campo magnético variable con el tiempo. El eje del
 solenoide forma un ángulo de 45º con el campo. Razone, apoyándose de un esquema, qué ocurriría con la fuerza
 electromotriz inducida si: i) El número de espiras fuera el doble. ii) El ángulo entre el eje y el campo fuera el doble
 del inicial.
 b) Una espira cuadrada penetra en un campo magnético uniforme de 2 T, perpendicular al plano de la espira.
 Mientras entra, la superficie de la espira afectada por el campo magnético aumenta según la expresión
 S(t) = 0,25 t m2. i) Realice un esquema que muestre el sentido de la corriente inducida en la espira y los campos
-magnéticos implicados (externo e inducido). ii) Calcule razonadamente la fuerza electromotriz inducida en la espira.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_2..png,fisica
-2020,3.,optica_geometrica,"a) Determine, mediante trazado de rayos, la imagen que se produce en una lente convergente para un objeto
+magnéticos implicados (externo e inducido). ii) Calcule razonadamente la fuerza electromotriz inducida en la espira.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_2.png,fisica
+2020,3,optica_geometrica,"a) Determine, mediante trazado de rayos, la imagen que se produce en una lente convergente para un objeto
 situado a una distancia de la lente: i) Entre una y dos veces la distancia focal. ii) A más de dos veces la distancia
 focal. Indique, razonadamente, la naturaleza de la imagen en ambos casos.
 b) Situamos un objeto de 0,4 m de altura a 0,2 m de una lente convergente de 0,6 m de distancia focal. i) Realice
 la construcción geométrica del trazado de rayos. ii) Calcule de forma razonada: la posición, el tamaño y la
-naturaleza de la imagen formada.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_3..png,fisica
-2020,4.,fisica_moderna,"a) Dos partículas de diferente masa tienen asociada una misma longitud de onda de De Broglie. Sabiendo que la
+naturaleza de la imagen formada.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_3.png,fisica
+2020,4,fisica_moderna,"a) Dos partículas de diferente masa tienen asociada una misma longitud de onda de De Broglie. Sabiendo que la
 energía cinética de una de ellas es el doble que la otra, determine la relación entre sus masas.
 b) Se acelera un protón desde el reposo mediante una diferencia de potencial de 1000 V. Determine: i) La velocidad
 que adquiere el protón. ii) Su longitud de onda de De Broglie.
@@ -3722,15 +3722,15 @@ m = 1,7 ·10-27 kg; h = 6,63 ·10-34 J s; e = 1,6 ·10-19 C
 pPRUEBA DE ACCESO Y ADMISIÓN A LA
 UNIVERSIDAD FÍSICA
 ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_4..png,fisica
-2020,5.,plano_inclinado,"a) ¿Se cumple siempre que el aumento de energía cinética es igual a la disminución de energía potencial? Justifique
+CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_4.png,fisica
+2020,5,plano_inclinado,"a) ¿Se cumple siempre que el aumento de energía cinética es igual a la disminución de energía potencial? Justifique
 la respuesta.
 b) Un cuerpo de 0,5 kg se lanza hacia arriba por un plano inclinado, que forma 30º con la horizontal, con una
 velocidad inicial de 5 m s–1. El coeficiente de rozamiento es 0,2. i) Dibuje en un esquema las fuerzas que actúan
 sobre el cuerpo, cuando sube y cuando baja por el plano. Determine, mediante consideraciones energéticas: ii) La
 altura máxima que alcanza el cuerpo. iii) La velocidad con la que vuelve al punto de partida.
-g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_5..png,fisica
-2020,6.,campo_magnetico,"a) Un electrón se mueve por una región del espacio donde existen campos eléctrico y magnético uniformes, de
+g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_5.png,fisica
+2020,6,campo_magnetico,"a) Un electrón se mueve por una región del espacio donde existen campos eléctrico y magnético uniformes, de
 forma que la fuerza neta que actúa sobre el electrón es nula. i) Discuta razonadamente, con la ayuda de un
 esquema, cómo deben ser las direcciones y sentidos de los campos. ii) Determine la expresión del módulo de la
 velocidad de la partícula para que esto ocurra.
@@ -3739,21 +3739,21 @@ el primero circula una intensidad de 3 A hacia arriba. i) Calcule razonadamente 
 que debe circular por el segundo conductor para que el campo magnético en un punto situado entre los dos
 conductores y a 1,5 m del primero sea nulo. ii) Realice un esquema representando las magnitudes implicadas.
 μ =  ·10-7 T m A-1
-0",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_6..png,fisica
-2020,7.,movimiento_ondulatorio,"a) ¿Qué significa que una onda armónica viajera tenga doble periodicidad? Realice las gráficas necesarias para
+0",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_6.png,fisica
+2020,7,movimiento_ondulatorio,"a) ¿Qué significa que una onda armónica viajera tenga doble periodicidad? Realice las gráficas necesarias para
 representar ambas periodicidades.
 b) Una onda viajera viene dada por la ecuación:
 y (x,t) = 20 cos (10t – 50x) (S.I.)
 Calcule: i) Su velocidad de propagación. ii) La ecuación de la velocidad de oscilación y su valor máximo. iii) La
-ecuación de la aceleración y su valor máximo.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_7..png,fisica
-2020,8.,fisica_nuclear,"a) El 2 1 4
+ecuación de la aceleración y su valor máximo.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_7.png,fisica
+2020,8,fisica_nuclear,"a) El 2 1 4
 8 2
 P b emite una partícula alfa y se transforma en mercurio (Hg) que, a su vez, emite una partícula beta y se
 transforma en talio (Tl). Escriba, razonadamente, las reacciones de desintegración descritas.
 b) Se dispone inicialmente de una muestra radiactiva que contiene 6∙1021 átomos de un isótopo de Co, cuyo periodo
 de semidesintegración es de 77,27 días. Calcule: i) La constante de desintegración radiactiva del isótopo de Co,
-ii) La actividad inicial de la muestra. iii) El número de átomos que se han desintegrado al cabo de 180 días.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_8..png,fisica
-2020,1.,plano_inclinado,"a) Se lanza hacia arriba por un plano inclinado con rozamiento un bloque con una velocidad inicial v . Razone
+ii) La actividad inicial de la muestra. iii) El número de átomos que se han desintegrado al cabo de 180 días.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_3_exercise_images/2020_fisica_modelo_3_ejercicio_8.png,fisica
+2020,1,plano_inclinado,"a) Se lanza hacia arriba por un plano inclinado con rozamiento un bloque con una velocidad inicial v . Razone
 0
 cómo varían: la energía cinética, la energía potencial y la energía mecánica del bloque i) durante el ascenso y
 ii) durante el descenso hasta la posición de partida.
@@ -3761,8 +3761,8 @@ b) Para mover con velocidad constante un bloque de 5 kg de masa por una superfic
 se aplica una fuerza constante de 20 N que forma un ángulo de 60º con la horizontal. i) Dibuje en un esquema
 todas las fuerzas que actúan sobre el bloque. ii) Calcule el coeficiente de rozamiento entre el bloque y la superficie.
 iii) Determine el trabajo realizado por cada una de las fuerzas cuando el bloque se desplaza 2 m.
-g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_1..png,fisica
-2020,2.,campo_magnetico,"a) Un conductor rectilíneo de longitud L, por el que circula una corriente eléctrica I, se encuentra inmerso en un
+g = 9,8 m s-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_1.png,fisica
+2020,2,campo_magnetico,"a) Un conductor rectilíneo de longitud L, por el que circula una corriente eléctrica I, se encuentra inmerso en un
 campo magnético uniforme B. Justifique razonadamente, apoyándose en un esquema: i) Si es posible que el
 campo no ejerza fuerza alguna sobre él. ii) La orientación del conductor respecto del campo para que el módulo
 de la fuerza magnética sea máximo.
@@ -3770,14 +3770,14 @@ b) Un electrón se mueve a 105 m s-1 en el sentido positivo del eje OX, y penetr
 campo magnético uniforme de 1 T, dirigido en el sentido negativo del eje OZ. Determine, razonadamente, con la
 ayuda de un esquema: i) La fuerza magnética que actúa sobre el electrón. ii) El campo eléctrico que hay que aplicar
 para que el electrón continúe con trayectoria rectilínea.
-e = 1,6 ·10-19 C",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_2..png,fisica
-2020,3.,optica_geometrica,"a) Determine mediante construcción geométrica del trazado de rayos las condiciones de posición del objeto y tipo
+e = 1,6 ·10-19 C",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_2.png,fisica
+2020,3,optica_geometrica,"a) Determine mediante construcción geométrica del trazado de rayos las condiciones de posición del objeto y tipo
 de lente para que se forme: i) Una imagen virtual y menor que el objeto. ii) Una imagen virtual y mayor que el
 objeto.
 b) Un objeto de 0,5 m de altura se sitúa delante de una lente divergente de distancia focal 0,4 m. Si la imagen
 aparece a mitad de distancia entre la lente y el objeto, determine de forma razonada: i) La posición del objeto. ii)
-El tamaño y naturaleza de la imagen. Realice la construcción geométrica del trazado de rayos.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_3..png,fisica
-2020,4.,fisica_nuclear,"a) Ajuste razonadamente las siguientes reacciones nucleares:
+El tamaño y naturaleza de la imagen. Realice la construcción geométrica del trazado de rayos.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_3.png,fisica
+2020,4,fisica_nuclear,"a) Ajuste razonadamente las siguientes reacciones nucleares:
 27Al 4He  30P  AX ;
 13 2 15 z
 21 31 N a  21 H  2 41
@@ -3789,8 +3789,8 @@ c = 3·108 m s– 1; 1 u = 1,66·10-27 kg; m( 42 H e ) = 4,002603 u; m(2H) = 2,0
 1PRUEBA DE ACCESO Y ADMISIÓN A LA
 UNIVERSIDAD FÍSICA
 ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_4..png,fisica
-2020,5.,campo_gravitatorio,"a) Un planeta A tiene el triple de masa y doble de radio que otro planeta B. Determine la relación entre: i) Los
+CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_4.png,fisica
+2020,5,campo_gravitatorio,"a) Un planeta A tiene el triple de masa y doble de radio que otro planeta B. Determine la relación entre: i) Los
 campos gravitatorios en la superficie de ambos planetas. ii) Las velocidades orbitales de dos satélites que se
 encuentran orbitando, respectivamente, alrededor de cada uno de los planetas a una altura sobre la superficie
 igual al radio de cada uno.
@@ -3798,14 +3798,14 @@ b) Un satélite de 500 kg describe una órbita circular alrededor de la Tierra c
 altura a la que se encuentra el satélite de la superficie terrestre. ii) Calcule la energía mecánica del satélite en la
 órbita.
 G = 6,67 ·10−11 N m2 kg−2; M = 5,98·1024 kg; R = 6370 km
-T T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_5..png,fisica
-2020,6.,campo_electrico,"a) Responda razonadamente a las siguientes cuestiones: i) ¿Puede ser negativo el trabajo realizado por una fuerza
+T T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_5.png,fisica
+2020,6,campo_electrico,"a) Responda razonadamente a las siguientes cuestiones: i) ¿Puede ser negativo el trabajo realizado por una fuerza
 eléctrica? ii) ¿Puede ser negativa la energía potencial eléctrica?
 b) Dos cargas puntuales de +10-6 C y -10-6 C se encuentran situadas en las posiciones (0,-4) m y (0,4) m,
 respectivamente. i) Calcule el potencial en las posiciones (8,0) m y (0,6) m. ii) Determine el trabajo realizado por el
 campo al trasladar una carga de +5·10-3 C desde el punto (8,0) m y (0,6) m e interprete el signo del trabajo.
-K = 9·109 N m2 C-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_6..png,fisica
-2020,7.,optica_fisica,"a) i) Un rayo de luz pasa de un medio a otro con mayor índice de refracción. Compare la longitud de onda y la
+K = 9·109 N m2 C-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_6.png,fisica
+2020,7,optica_fisica,"a) i) Un rayo de luz pasa de un medio a otro con mayor índice de refracción. Compare la longitud de onda y la
 frecuencia de los rayos incidente y refractado. ii) ¿En qué condiciones se produce la reflexión total? Justifique la
 respuesta.
 b) Un haz de luz de frecuencia f = 1015 Hz pasa desde un cristal de cuarzo al aire produciéndose reflexión y
@@ -3813,35 +3813,35 @@ refracción. Sabiendo que el índice de refracción del cuarzo es 1,46 y el áng
 i) Realice un esquema de la trayectoria de los rayos y determine los ángulos de reflexión y refracción de la luz.
 ii) Calcule la longitud de onda de la luz en el cuarzo.
 c = 3·108 m s-1; n =1
-aire",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_7..png,fisica
-2020,8.,fisica_moderna,"a) Las partículas  son núcleos de helio, de masa cuatro veces la del protón y carga dos veces la del protón.
+aire",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_7.png,fisica
+2020,8,fisica_moderna,"a) Las partículas  son núcleos de helio, de masa cuatro veces la del protón y carga dos veces la del protón.
 Consideremos una partícula  y un protón que poseen la misma energía cinética. ¿Qué relación existe entre las
 longitudes de onda de De Broglie de ambas partículas?
 b) Determine la diferencia de potencial con la que debe acelerarse una partícula  para que su longitud de onda
 asociada sea de 10-13 m, teniendo en cuenta las relaciones entre las masas y las cargas indicadas en el
 apartado a).
 m = 1,7·10-27 kg; h = 6,63 ·10-34 J s; e = 1,6 ·10-19 C
-p",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_8..png,fisica
-2020,1.,campo_gravitatorio,"a) Considere dos partículas de masas m y 2m, separadas una distancia d, que interaccionan gravitacionalmente
+p",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_4_exercise_images/2020_fisica_modelo_4_ejercicio_8.png,fisica
+2020,1,campo_gravitatorio,"a) Considere dos partículas de masas m y 2m, separadas una distancia d, que interaccionan gravitacionalmente
 entre ellas. i) Realice un esquema con las fuerzas. ii) Determine la relación entre las aceleraciones de las partículas.
 b) Dos masas puntuales de 5 kg y 10 kg están situadas en los puntos (0,0) m y (1,0) m, respectivamente.
 i) Represente y determine el punto entre las dos masas donde el campo gravitatorio es cero. ii) Calcule el trabajo
 necesario para trasladar una masa de 4 kg desde el punto (3,0) m hasta el punto (-2,0) m.
-G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_1..png,fisica
-2020,2.,induccion_magnetica,"a) Un imán se encuentra sobre una mesa, con su polo sur orientado hacia arriba. Se deja caer sobre el imán una
+G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_1.png,fisica
+2020,2,induccion_magnetica,"a) Un imán se encuentra sobre una mesa, con su polo sur orientado hacia arriba. Se deja caer sobre el imán una
 espira circular, dispuesta horizontalmente. Justifique el sentido de la corriente inducida en la espira, y realice un
 esquema (visto desde arriba) que represente la corriente inducida y los campos magnéticos implicados durante la
 caída (el del imán y el inducido en la espira).
 b) Una bobina formada por 1000 espiras circulares de 0,025 m de radio se encuentra dentro de un campo
 magnético variable con el tiempo de módulo: B(t) = 1 + 0,5 t – 0,2 t2 (T). La dirección del campo forma un ángulo
 de 30º con el plano de las espiras. Calcule: i) El flujo magnético para t = 2 s. ii) La fuerza electromotriz inducida
-para t = 2 s.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_2..png,fisica
-2020,3.,optica_geometrica,"a) Responda razonadamente con ayuda de trazado de rayos: i) ¿Es posible obtener imágenes virtuales reducidas
+para t = 2 s.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_2.png,fisica
+2020,3,optica_geometrica,"a) Responda razonadamente con ayuda de trazado de rayos: i) ¿Es posible obtener imágenes virtuales reducidas
 cuando colocamos un objeto delante una lente convergente? ii) ¿Y de una lente divergente?
 b) Situamos un objeto a 4 m de una lente y obtenemos una imagen real e invertida a 1 m de la misma. i) Realice
 la construcción geométrica del trazado de rayos. ii) Determine la distancia focal de la lente. ¿Es convergente o
-divergente? iii) Si el objeto tiene un tamaño de 0,04 m ¿qué tamaño tendrá la imagen?",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_3..png,fisica
-2020,4.,fisica_nuclear,"a) El isótopo 2 3 8
+divergente? iii) Si el objeto tiene un tamaño de 0,04 m ¿qué tamaño tendrá la imagen?",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_3.png,fisica
+2020,4,fisica_nuclear,"a) El isótopo 2 3 8
 9 2
 U , tras diversas desintegraciones  y β, da lugar al isótopo 2 18 42 P b . Calcule, razonadamente,
 cuántas partículas  y cuántas β se emiten por cada átomo de 214
@@ -3854,30 +3854,30 @@ edad de una momia que en la actualidad presenta una actividad radiactiva corresp
 0,163 Bq por cada gramo de carbono.PRUEBA DE ACCESO Y ADMISIÓN A LA
 UNIVERSIDAD FÍSICA
 ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_4..png,fisica
-2020,5.,campo_gravitatorio,"a) Dos cuerpos de masas m y 2m se encuentran sobre la superficie de un planeta. Razone la veracidad o falsedad
+CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_4.png,fisica
+2020,5,campo_gravitatorio,"a) Dos cuerpos de masas m y 2m se encuentran sobre la superficie de un planeta. Razone la veracidad o falsedad
 de las siguientes afirmaciones: i) Las velocidades de escape de ambas masas son diferentes. ii) La energía cinética
 que deben tener ambos cuerpos para escapar de la atracción gravitatoria es la misma.
 b) Un satélite artificial de 500 kg de masa describe una órbita circular en torno a la Tierra a una velocidad de
 4000 m s-1. i) Compruebe si se trata de un satélite geoestacionario. ii) Determine la energía mecánica del satélite.
 G = 6,67 ·10−11 N m2 kg−2; M = 5,98·1024 kg; Periodo de rotación terrestre = 24 horas
-T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_5..png,fisica
-2020,6.,campo_electrico,"a) Dos cargas distintas Q y q, separadas una distancia d, producen un potencial eléctrico cero en un punto P situado
+T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_5.png,fisica
+2020,6,campo_electrico,"a) Dos cargas distintas Q y q, separadas una distancia d, producen un potencial eléctrico cero en un punto P situado
 en la línea que une ambas cargas. Discuta razonadamente la veracidad de las siguientes afirmaciones: i) Las
 cargas deben de tener el mismo signo. ii) El campo eléctrico debe ser nulo en P.
 b) Considere dos cargas puntuales de 5·10-6 C y 3·10-6 C situadas en los puntos de coordenadas (0,0) m y (2,0)
 m, respectivamente. Determine, apoyándose de un esquema, el punto donde el campo eléctrico resultante sea
 nulo.
-K = 9·109 N m2 C−2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_6..png,fisica
-2020,7.,optica_fisica,"a) i) ¿Cambia la longitud de onda de la luz al pasar de un medio a otro? ii) La luz azul y amarilla del espectro visible,
+K = 9·109 N m2 C−2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_6.png,fisica
+2020,7,optica_fisica,"a) i) ¿Cambia la longitud de onda de la luz al pasar de un medio a otro? ii) La luz azul y amarilla del espectro visible,
 ¿tienen la misma velocidad de propagación en el vacío? ¿y la misma frecuencia? Justifique sus respuestas.
 b) Un rayo luminoso de longitud de onda 6·10-7 m, que se propaga en el aire, incide sobre un medio transparente
 con un ángulo de 30º con la normal. Sabiendo que la longitud de onda del rayo refractado es 5·10-7 m, calcule
 razonadamente: i) La frecuencia del rayo refractado, ii) El índice de refracción de dicho medio transparente. iii) El
 ángulo de refracción. Apóyese en un esquema.
 c = 3·108 m s-1, n =1
-aire",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_7..png,fisica
-2020,8.,fisica_moderna,"a) Iluminamos una superficie metálica con un haz de luz, provocando el efecto fotoeléctrico. Explique cómo se
+aire",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_7.png,fisica
+2020,8,fisica_moderna,"a) Iluminamos una superficie metálica con un haz de luz, provocando el efecto fotoeléctrico. Explique cómo se
 modifica la velocidad máxima y el número de fotoelectrones emitidos en las siguientes situaciones: i) Si
 disminuimos la intensidad de la luz incidente. ii) Si utilizamos luz de frecuencia inferior a la frecuencia umbral del
 metal.
@@ -3885,15 +3885,15 @@ b) Si sobre un metal incide luz de longitud de onda de 3·10-7 m, se observa que
 máxima es de 8,4·105 m s-1. Determine: i) La energía de los fotones incidentes. ii) El trabajo de extracción del metal
 iii) El potencial de frenado que habría que aplicar.
 h = 6,6 ·10-34 J s; c = 3·108 m s-1; m = 9,1·10-31 kg; e = 1,6 ·10-19 C
-e",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_8..png,fisica
-2020,1.,campo_gravitatorio,"a) Un planeta A tiene el triple de masa y doble de radio que otro planeta B. Determine las relaciones entre: i) Los
+e",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_5_exercise_images/2020_fisica_modelo_5_ejercicio_8.png,fisica
+2020,1,campo_gravitatorio,"a) Un planeta A tiene el triple de masa y doble de radio que otro planeta B. Determine las relaciones entre: i) Los
 campos gravitatorios en la superficie de los dos planetas. ii) Los potenciales gravitatorios en la superficie de ambos
 planetas.
 b) Dos masas iguales de 1000 kg se encuentran situadas en los puntos (0,0) m y (0,3) m, respectivamente.
 i) Represente y calcule el campo gravitatorio en el punto (4,0) m. ii) Determine la fuerza gravitatoria sobre una
 masa de 50 kg colocada en dicho punto.
-G = 6,67.10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_1..png,fisica
-2020,2.,campo_magnetico,"a) Un protón atraviesa una zona en la que únicamente existe un campo magnético uniforme perpendicular a su
+G = 6,67.10-11 N m2 kg-2",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_1.png,fisica
+2020,2,campo_magnetico,"a) Un protón atraviesa una zona en la que únicamente existe un campo magnético uniforme perpendicular a su
 velocidad. Responda justificadamente las siguientes cuestiones: i) ¿Realiza trabajo la fuerza magnética sobre el
 protón? ii) ¿Experimenta el protón aceleración durante el recorrido?
 b) El campo magnético creado por un conductor rectilíneo muy largo a una distancia de 0,04 m de él es de
@@ -3902,15 +3902,15 @@ alambre paralelo a 0,04 m del primero, calcule razonadamente la intensidad y sen
 circular por el segundo alambre para que entre ellos haya una fuerza magnética atractiva por unidad de longitud
 de 10-4 N m-1.
 μ =  ·10-7 T m A-1
-0",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_2..png,fisica
-2020,3.,movimiento_ondulatorio,"a) i) Explique la relación que debe existir entre los índices de refracción de dos medios para que se produzca
+0",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_2.png,fisica
+2020,3,movimiento_ondulatorio,"a) i) Explique la relación que debe existir entre los índices de refracción de dos medios para que se produzca
 reflexión total. ii) Obtenga la expresión del ángulo límite.
 b) Una onda electromagnética de frecuencia 2·1015 Hz se propaga en el vacío en el sentido negativo del eje OX.
 El campo eléctrico tiene una amplitud de 2 V m-1 y oscila en el eje OY. Calcule: i) La longitud de onda y escriba la
 ecuación de la onda para el campo eléctrico. ii) La amplitud del campo magnético y deduzca la dirección de
 oscilación del mismo.
-c = 3·108 m s-1",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_3..png,fisica
-2020,4.,fisica_nuclear,"a) i) Defina energía de enlace nuclear. Escriba la expresión correspondiente al principio de equivalencia masa-
+c = 3·108 m s-1",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_3.png,fisica
+2020,4,fisica_nuclear,"a) i) Defina energía de enlace nuclear. Escriba la expresión correspondiente al principio de equivalencia masa-
 energía y explique su significado. ii) ¿Qué magnitud nos permite comparar la estabilidad nuclear? Defínala y
 escriba su expresión de cálculo.
 b) Tras capturar un neutrón térmico un núcleo de Uranio-235 se fisiona en la forma:
@@ -3925,35 +3925,35 @@ m(92Kr ) = 91,926173 u
 36PRUEBA DE ACCESO Y ADMISIÓN A LA
 UNIVERSIDAD FÍSICA
 ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_4..png,fisica
-2020,5.,campo_gravitatorio,"a) Si un satélite artificial describe una órbita circular alrededor de un planeta i) ¿cambia su energía potencial a lo
+CURSO 2019-2020",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_4.png,fisica
+2020,5,campo_gravitatorio,"a) Si un satélite artificial describe una órbita circular alrededor de un planeta i) ¿cambia su energía potencial a lo
 largo de su órbita? ii) ¿Y su energía cinética? iii) ¿Es posible cambiar la velocidad orbital del satélite sin que éste
 modifique su altura respecto a la superficie de dicho planeta? Razone todas las respuestas.
 b) Un satélite artificial describe una órbita circular alrededor de la Tierra a una altura igual al radio de ésta. Si su
 peso en esta órbita es 1000 N, determine: i) La masa del satélite. ii) La velocidad orbital. iii) La energía necesaria
 para ponerlo en órbita desde la superficie de la Tierra.
 G = 6,67 ·10−11 N m2 kg−2; M = 5,98·1024 kg; R = 6370 km
-T T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_5..png,fisica
-2020,6.,campo_electrico,"a) Una partícula cargada se desplaza en la dirección y sentido de un campo eléctrico, de forma que su energía
+T T",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_5.png,fisica
+2020,6,campo_electrico,"a) Una partícula cargada se desplaza en la dirección y sentido de un campo eléctrico, de forma que su energía
 potencial aumenta. Deduzca de forma razonada, y apoyándose de un esquema, el signo que tiene la carga.
 b) Un electrón dentro de un campo eléctrico uniforme, inicialmente en reposo, adquiere una aceleración de
 1,25·1013 m s-2. Obtener: i) La intensidad del campo eléctrico. ii) El incremento de energía cinética cuando ha
 recorrido 0,25 m.
 e = 1,6·10−19 C; m = 9,1·10−31kg
-e",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_6..png,fisica
-2020,7.,movimiento_ondulatorio,"a) Justifique la veracidad o falsedad de las siguientes afirmaciones: i) La amplitud de una onda estacionaria en un
+e",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_6.png,fisica
+2020,7,movimiento_ondulatorio,"a) Justifique la veracidad o falsedad de las siguientes afirmaciones: i) La amplitud de una onda estacionaria en un
 vientre es el doble de la amplitud de las ondas armónicas que la producen. ii) La distancia entre un nodo y un
 vientre consecutivo, en una onda estacionaria, es igual a media longitud de onda.
 b) La ecuación de una onda estacionaria en una cuerda tensa es:
 y (x, t) = 0,05 cos( 2x )· sen( 15 t ) (S.I.)
 Calcule razonadamente: i) La amplitud máxima. ii) La velocidad de propagación de las ondas armónicas que la
-producen. iii) La velocidad de oscilación máxima de un punto de la cuerda situado en x = 0,75 m.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_7..png,fisica
-2020,8.,fisica_moderna,"a) Dos partículas poseen la misma energía cinética. Sabiendo que la masa de una es 25 veces mayor que la masa
+producen. iii) La velocidad de oscilación máxima de un punto de la cuerda situado en x = 0,75 m.",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_7.png,fisica
+2020,8,fisica_moderna,"a) Dos partículas poseen la misma energía cinética. Sabiendo que la masa de una es 25 veces mayor que la masa
 de la otra, encuentre la relación entre sus longitudes de onda de De Broglie.
 b) Determine la diferencia de potencial necesaria para acelerar un electrón desde el reposo y lograr que tenga
 asociada la misma longitud de onda de De Broglie que un neutrón de 8∙10-19 J de energía cinética.
 m = 9,1·10-31 kg; m = 1,7 ·10-27 kg; h = 6,63 ·10-34 J s
-e n",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_8..png,fisica
+e n",PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2020_fisica/2020_fisica_modelo_6_exercise_images/2020_fisica_modelo_6_ejercicio_8.png,fisica
 2021,A.1,campo_gravitatorio,"a) Represente gráficamente las líneas del campo gravitatorio y las superficies equipotenciales creadas por una
 masa puntual M. Responda razonadamente: i) ¿Se pueden cortar dos líneas de campo? ii) ¿Cómo varía el potencial
 gravitatorio al alejarnos de la masa M?
@@ -5286,15 +5286,15 @@ en reposo. Determine razonadamente: i) la longitud de onda de De Broglie de los 
 de De Broglie si la diferencia de potencial se reduce a 50 V.
 h = 6,63·10-34 J s; e = 1,6·10-19 C; m = 9,1·10-31 kg
 e",PDF/examenes_fisica/2023_fisica/2023_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2023_fisica/2023_fisica_modelo_6_exercise_images/2023_fisica_modelo_6_ejercicio_D2..png,fisica
-2024,A1.,campo_gravitatorio,"a) Considere la fuerza gravitatoria que una partícula ejerce sobre otra. Razone si son verdaderos los siguientes
+2024,A1,campo_gravitatorio,"a) Considere la fuerza gravitatoria que una partícula ejerce sobre otra. Razone si son verdaderos los siguientes
 enunciados: i) E. s una fuerza central. ii) Su módulo es directamente proporcional al cuadrado de la distancia entre
 las partículas. .
 b) Dos partículas iguales de masa 2 kg están situadas en los puntos A(-5,0) m y B(5,0) m. Calcule razonadamente:
 i) el campo gravitatorio creado en el punto C(0,4) m y represéntelo gráficamente; ii) el trabajo realizado por el
 campo gravitatorio cuando se traslada una tercera masa de 1 kg desde el punto C hasta el punto O(0,0) m.
 Justifique el signo del trabajo.
-G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_A1..png,fisica
-2024,A2.,campo_gravitatorio,"a) Dos planetas A y B describen órbitas circulares alrededor de una estrella. Razone cuál de los dos planetas
+G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_A1.png,fisica
+2024,A2,campo_gravitatorio,"a) Dos planetas A y B describen órbitas circulares alrededor de una estrella. Razone cuál de los dos planetas
 tiene mayor energía cinética en las siguientes situaciones: i) ambas masas son iguales y el radio de la órbita del
 planeta A es mayor que el de B; ii) los radios de sus órbitas son iguales pero la masa del planeta B es mayor que
 la de A.
@@ -5303,8 +5303,8 @@ i) el valor de la gravedad en la superficie de Saturno; ii) la velocidad de esca
 de Saturno.
 G = 6,67·10-11 N m2 kg-2; g = 9,8 m s-2; M = 5,69·1026 kg
 Tierra Saturno
-B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_A2..png,fisica
-2024,B1.,induccion_magnetica,"a) Un hilo rectilíneo muy largo por el que circula una intensidad de corriente I está situado en el mismo plano que
+B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_A2.png,fisica
+2024,B1,induccion_magnetica,"a) Un hilo rectilíneo muy largo por el que circula una intensidad de corriente I está situado en el mismo plano que
 una espira circular. Razone, apoyándose en un esquema, en qué sentido circula la corriente inducida en la espira
 en las siguientes situaciones: i) la espira se acerca al hilo; ii) aumenta la intensidad de corriente en el hilo,
 manteniendo fija la distancia entre el hilo y la espira.
@@ -5318,14 +5318,14 @@ b) Considere una carga puntal de 2 C localizada en un punto A(1,1) m. Determi
 eléctrico creado por la carga puntual en el punto P(2,2) m; ii) el trabajo necesario para trasladar una carga puntual
 de 3 C desde el infinito hasta el punto P, justificando el signo.
 K = 9·109 N m2 C-2
-C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_B1..png,fisica
-2024,C1.,optica_geometrica,"a) Razone, basándose en el trazado de rayos, dónde hay que colocar un objeto con respecto a una lente delgada
+C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_B1.png,fisica
+2024,C1,optica_geometrica,"a) Razone, basándose en el trazado de rayos, dónde hay que colocar un objeto con respecto a una lente delgada
 convergente para que: i) la imagen formada sea real, invertida y del mismo tamaño que el objeto; ii) la imagen
 obtenida sea virtual, derecha y de mayor tamaño que el objeto.
 b) Un objeto de 10 cm de altura se sitúa a 3 m de una lente divergente. Si la imagen se forma delante de la lente, y a
 una distancia de 1,5 m de la misma, calcule: i) la distancia focal, justificando su signo; ii) el tamaño de la imagen,
-indicando si es derecha o invertida con respecto al objeto. Indique el criterio de signos utilizado.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_C1..png,fisica
-2024,C2.,optica_fisica,"a) Un rayo de luz viaja por un medio y al llegar a la superficie de separación con otro medio se refracta, alejándose
+indicando si es derecha o invertida con respecto al objeto. Indique el criterio de signos utilizado.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_C1.png,fisica
+2024,C2,optica_fisica,"a) Un rayo de luz viaja por un medio y al llegar a la superficie de separación con otro medio se refracta, alejándose
 de la normal. Justifique razonadamente: i) en qué medio se propaga el rayo a menor velocidad; ii) en qué medio
 el rayo tiene mayor longitud de onda.
 b) Una lámina de vidrio de caras plano-paralelas tiene 10 cm de espesor. Si desde el aire incide sobre el vidrio un
@@ -5333,8 +5333,8 @@ rayo de luz con un ángulo de 50º respecto de la normal, calcule razonadamente:
 el ángulo de refracción del rayo en el vidrio; ii) el tiempo que tarda el rayo en atravesar la lámina.
 c = 3·108 m s-1; n = 1; n = 1,6
 aire vidrio
-D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_C2..png,fisica
-2024,D1.,fisica_moderna,"a) Un haz luminoso produce la emisión de fotoelectrones en un metal. Explique cómo se modifica el número de
+D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_C2.png,fisica
+2024,D1,fisica_moderna,"a) Un haz luminoso produce la emisión de fotoelectrones en un metal. Explique cómo se modifica el número de
 fotoelectrones y su energía cinética si: i) aumenta la intensidad del haz luminoso; ii) aumenta la frecuencia de la
 luz incidente.
 b) Para observar el efecto fotoeléctrico sobre un metal, que posee una función de trabajo de 3,36·10-19 J, se utiliza
@@ -5342,14 +5342,14 @@ una lámpara de Cd que emite en cuatro líneas espectrales de distinta longitud 
 a 5,382·10-7 m; azul a 4,800·10-7 m y violeta a 3,729·10-7 m. Determine razonadamente: i) ¿Qué líneas espectrales
 provocarán efecto fotoeléctrico en dicho material? ii) ¿Qué energía cinética máxima y potencial de frenado tendrán
 los fotoelectrones si se utiliza la línea espectral azul?
-h = 6,63·10-34 J s; c=3·108 m s-1; e= 1,6·10-19 C",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_D1..png,fisica
-2024,D2.,fisica_nuclear,"a) Justifique razonadamente la veracidad o falsedad de las siguientes afirmaciones: i) La emisión de radiación 
+h = 6,63·10-34 J s; c=3·108 m s-1; e= 1,6·10-19 C",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_D1.png,fisica
+2024,D2,fisica_nuclear,"a) Justifique razonadamente la veracidad o falsedad de las siguientes afirmaciones: i) La emisión de radiación 
 por un núcleo modifica su número atómico. ii) Es posible desviar las emisiones  mediante la acción de un campo
 eléctrico externo.
 b) En una muestra radiactiva se desintegran las cuatro quintas partes de sus núcleos en tres días. Determine
 razonadamente: i) su periodo de semidesintegración; ii) el tiempo necesario para que la actividad inicial de la
-muestra se reduzca al 15%.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_D2..png,fisica
-2024,A2.,campo_gravitatorio,"a) El perihelio (P) y el afelio (A) son los puntos de la órbita elíptica de la Tierra que se encuentran más cerca y
+muestra se reduzca al 15%.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1.pdf,Modelo 1,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_1_exercise_images/2024_fisica_modelo_1_ejercicio_D2.png,fisica
+2024,A2,campo_gravitatorio,"a) El perihelio (P) y el afelio (A) son los puntos de la órbita elíptica de la Tierra que se encuentran más cerca y
 más lejos del Sol, respectivamente, siendo r y r las distancias de la Tierra al Sol en P y en A. Encuentre
 P A
 razonadamente la relación que existe entre las velocidades orbitales de la Tierra en P y A, y justifique en cuál de
@@ -5359,8 +5359,8 @@ i) Calcule la altura máxima que alcanza el objeto. ii) Una vez alcanzada dicha 
 escape?
 G = 6,67·10-11 N m2 kg-2; M = 5,98·1024 kg; R = 6370 km
 T T
-B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_A2..png,fisica
-2024,B1.,campo_magnetico,"a) En una región del espacio en la que existe un campo magnético uniforme entran perpendicularmente al mismo,
+B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_A2.png,fisica
+2024,B1,campo_magnetico,"a) En una región del espacio en la que existe un campo magnético uniforme entran perpendicularmente al mismo,
 y con igual velocidad, dos partículas de masas m y m y de cargas q y 2q, respectivamente. i) Si el radio descrito
 1 2
 por la segunda partícula es el doble que el de la primera, obtenga razonadamente la relación entre m y m .
@@ -5371,8 +5371,8 @@ de 1000 V. Determine la velocidad que alcanza el protón tras ser acelerado. ii)
 campo magnético describiendo una trayectoria circular de radio 4·10-3 m en el plano XZ, ¿cuál debe ser el módulo
 del campo magnético? ¿Y su dirección?
 m = 1,7·10-27 kg; e = 1,6·10-19 C
-p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_B1..png,fisica
-2024,B2.,campo_electrico,"a) i) Deduzca la relación entre los módulos de los campos eléctricos que crea una carga Q a una distancia r y 2r
+p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_B1.png,fisica
+2024,B2,campo_electrico,"a) i) Deduzca la relación entre los módulos de los campos eléctricos que crea una carga Q a una distancia r y 2r
 de la misma. ii) Si se coloca una carga q a una distancia r de Q y posteriormente se desplaza hasta 2r, halle la
 relación entre las energías potenciales en dichas situaciones, asumiendo que el potencial es nulo en el infinito.PRUEBA DE EVALUACIÓN DE BACHILLERATO PARA EL
 ACCESO A LA UNIVERSIDAD Y PRUEBAS DE ADMISIÓN FÍSICA
@@ -5383,8 +5383,8 @@ abajo. i) Determine el signo y el valor de la carga de una partícula de 5 g de 
 en equilibrio. Realice una representación gráfica de las fuerzas que actúan sobre la partícula. ii) Si se duplica el
 valor de la carga, ¿qué velocidad tendría tras ascender 10 cm partiendo del reposo?
 g = 9,8 m s-2
-C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_B2..png,fisica
-2024,C1.,optica_fisica,"a) Un rayo viaja por un medio de índice de refracción n e incide sobre la superficie de un segundo medio de
+C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_B2.png,fisica
+2024,C1,optica_fisica,"a) Un rayo viaja por un medio de índice de refracción n e incide sobre la superficie de un segundo medio de
 1
 índice de refracción n . Si se cumple que n = 3 n , determine razonadamente: i) la relación entre las velocidades
 2 1 2
@@ -5394,15 +5394,15 @@ separación con otro medio, formando un ángulo de 30º respecto a la normal. Si
 longitud de onda pasa a ser 4,8·10-7 m, calcule razonadamente: i) la frecuencia del haz en el segundo medio; ii) el
 índice de refracción del segundo medio; iii) el ángulo de refracción.
 c = 3·108 m s-1; n = 1
-aire",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_C1..png,fisica
-2024,C2.,movimiento_ondulatorio,"a) i) Escriba la ecuación general de una onda estacionaria y explique el significado físico de cada una de las
+aire",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_C1.png,fisica
+2024,C2,movimiento_ondulatorio,"a) i) Escriba la ecuación general de una onda estacionaria y explique el significado físico de cada una de las
 magnitudes involucradas, junto con sus unidades en el Sistema Internacional. ii) ¿Qué son los vientres y nodos de
 una onda estacionaria?
 b) Una onda armónica se propaga con una velocidad de 20 m s-1 en la dirección negativa del eje OX. La frecuencia
 es de 100 Hz y la amplitud de oscilación es de 2∙10-3 m. En el instante inicial, la elongación de la onda en el origen
 es de 1∙10-3 m. Determine: i) el periodo; ii) la longitud de onda; iii) la expresión matemática de la onda.
-D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_C2..png,fisica
-2024,D1.,fisica_nuclear,"a) i) Represente gráficamente la energía de enlace por nucleón en función del número másico y relaciónela con
+D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_C2.png,fisica
+2024,D1,fisica_nuclear,"a) i) Represente gráficamente la energía de enlace por nucleón en función del número másico y relaciónela con
 la estabilidad nuclear. ii) Justifique, basándose en la gráfica, los procesos de fusión y de fisión nuclear.
 b) i) En la cadena de desintegración del núcleo 222𝑅𝑛 se emiten partículas alfa y beta, obteniéndose un nuevo núcleo
 86
@@ -5412,24 +5412,24 @@ beta emitidas. ii) Calcule razonadamente la energía necesaria para descomponer 
 222𝑅𝑛.
 86
 m(222𝑅𝑛) = 222,017578 u; m = 1,007276 u; m = 1,008665 u; 1 u = 1,66·10- 27 kg; c = 3·108 m s-1
-86 p n",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_D1..png,fisica
-2024,D2.,fisica_nuclear,"a) i) Enuncie la ley de desintegración radiactiva, definiendo las variables involucradas. A partir de dicha ley,
+86 p n",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_D1.png,fisica
+2024,D2,fisica_nuclear,"a) i) Enuncie la ley de desintegración radiactiva, definiendo las variables involucradas. A partir de dicha ley,
 deduzca el periodo de semidesintegración de una muestra radiactiva. ii) ¿Qué porcentaje de la actividad de una
 muestra dada queda por desintegrar después de un intervalo de tiempo igual a 5 veces su periodo de
 semidesintegración?
 b) El periodo de semidesintegración del cobalto-60 es de 5,27 años. i) Determine la constante de desintegración
 radiactiva. ii) ¿Cuántos gramos de cobalto se habrán desintegrado, transcurridos 27 años, en una muestra que
 tiene actualmente 6 g de dicho isótopo? iii) Determine la actividad de la muestra transcurrido ese tiempo.
-m(60Co) = 59,933822 u; 1 u = 1,66·10-27 kg",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_D2..png,fisica
-2024,A1.,campo_gravitatorio,"a) Dos satélite s, A y B, describen órbitas circulares concéntricas alrededor de la Tierra. Razone cuál de los dos
+m(60Co) = 59,933822 u; 1 u = 1,66·10-27 kg",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2.pdf,Modelo 2,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_2_exercise_images/2024_fisica_modelo_2_ejercicio_D2.png,fisica
+2024,A1,campo_gravitatorio,"a) Dos satélite s, A y B, describen órbitas circulares concéntricas alrededor de la Tierra. Razone cuál de los dos
 tiene mayor ene. rgía cinética en las siguientes situaciones: i) sus masas son iguales y el radio orbital de A es mayor
 que el de B; ii) .l os dos satélites están en la misma órbita y la masa de A es menor que la de B.
 b) Dos masas puntuales de 10 y 5 kg están situadas en los puntos A(0,3) m y B(4,0) m, respectivamente. i) Realice
 un esquema del campo gravitatorio producido por cada una de las masas en el punto C(4,3) m y calcule su valor
 en dicho punto. ii) Determine el trabajo necesario para desplazar una tercera masa de 4 kg desde el punto C hasta
 el punto O(0,0) m. Discuta el signo del trabajo.
-G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_A1..png,fisica
-2024,A2.,plano_inclinado,"a) Sobre una partícula que describe una trayectoria cerrada actúan distintas fuerzas. Razone si son verdaderos
+G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_A1.png,fisica
+2024,A2,plano_inclinado,"a) Sobre una partícula que describe una trayectoria cerrada actúan distintas fuerzas. Razone si son verdaderos
 los siguientes enunciados: i) El trabajo de las fuerzas conservativas es mayor que cero. ii) El trabajo de la fuerza
 de rozamiento, que actúa en sentido opuesto al desplazamiento, es mayor que cero.
 b) Un bloque de masa 5 kg se lanza hacia arriba con una velocidad inicial de 7 m s-1 por un plano inclinado 20º
@@ -5438,8 +5438,8 @@ por un plano horizontal con rozamiento. i) Realice un esquema de las fuerzas eje
 superficie. ii) Calcule la velocidad del bloque cuando llega al final del plano inclinado. iii) Calcule el trabajo realizado
 por la fuerza de rozamiento desde el instante inicial hasta que el cuerpo se detiene.
 g = 9,8 m s-2
-B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_A2..png,fisica
-2024,B1.,induccion_magnetica,"a) Una espira se encuentra en un campo magnético 𝐵⃗ uniforme perpendicular al plano de
+B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_A2.png,fisica
+2024,B1,induccion_magnetica,"a) Una espira se encuentra en un campo magnético 𝐵⃗ uniforme perpendicular al plano de
 la misma y tiene un lado móvil que se mueve con velocidad 𝑣 , tal como se indica en la
 figura. Responda razonadamente a las siguientes preguntas: i) ¿Se induce fuerza
 electromotriz en la espira mientras el lado móvil está en movimiento? En caso afirmativo,
@@ -5456,21 +5456,21 @@ donde existe un campo magnético de 0,15 T perpendicular a su velocidad. i) Calc
 ser acelerado. ii) Realice un esquema indicando la trayectoria y calcule el valor de su radio.
 m = 1,7·10-27 kg; e = 1,6·10-19 C
 p
-C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_B1..png,fisica
-2024,C1.,optica_geometrica,"a) ¿Puede una lente delgada convergente crear una imagen virtual? Razone su respuesta realizando el trazado
+C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_B1.png,fisica
+2024,C1,optica_geometrica,"a) ¿Puede una lente delgada convergente crear una imagen virtual? Razone su respuesta realizando el trazado
 de rayos correspondiente y explicando cómo se construye la imagen a partir de dicho trazado. Indique claramente
 la posición del objeto respecto a dicha lente y respecto al foco.
 b) Un objeto de 3 cm de altura se sitúa a 10 cm de un espejo cóncavo cuyo radio de curvatura mide 30 cm. i) Calcule
 la posición y el tamaño de la imagen, indicando el criterio de signos aplicado. ii) Realice el trazado de rayos e
-indique las características de la imagen.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_C1..png,fisica
-2024,C2.,movimiento_ondulatorio,"a) Dos partículas, una de masa m y otra de masa 2m, unidas a resortes horizontales de igual constante elástica
+indique las características de la imagen.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_C1.png,fisica
+2024,C2,movimiento_ondulatorio,"a) Dos partículas, una de masa m y otra de masa 2m, unidas a resortes horizontales de igual constante elástica
 k, describen movimientos armónicos simples de igual amplitud. Determine razonadamente la relación que existe
 entre: i) la energía mecánica de ambas partículas; ii) la velocidad máxima de oscilación de ambas partículas.
 b) Una masa de 3 kg está unida a un muelle de constante elástica de 12 N m-1 sobre una superficie horizontal sin
 rozamiento. El muelle se alarga 4 cm y se suelta en el instante inicial t = 0 s. Determine: i) el periodo de oscilación;
 ii) la expresión de la posición de la masa en función del tiempo; iii) la velocidad y la aceleración para t = 3,5 s.
-D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_C2..png,fisica
-2024,D1.,fisica_moderna,"a) El estudio del efecto fotoeléctrico sobre un metal se realiza con dos fuentes luminosas diferentes: una fuente A
+D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_C2.png,fisica
+2024,D1,fisica_moderna,"a) El estudio del efecto fotoeléctrico sobre un metal se realiza con dos fuentes luminosas diferentes: una fuente A
 de intensidad I y frecuencia 2f, y otra B de intensidad 2I y frecuencia f. Sabiendo que f es superior a la frecuencia
 umbral del metal, responda razonadamente: i) ¿Con qué fuente luminosa se emiten los electrones a mayor
 velocidad? ii) ¿Con qué fuente luminosa se emite mayor número de electrones?
@@ -5478,15 +5478,15 @@ b) Al iluminar un metal con luz de longitud de onda en el vacío de 7·10-7 m, s
 cinética máxima de 7,21·10-20 J. Se cambia la longitud de onda de la luz incidente y se mide de nuevo la energía
 cinética máxima, obteniéndose un valor de 2,39·10-19 J. Calcule razonadamente: i) la frecuencia de la luz utilizada
 en la segunda medida; ii) la frecuencia a partir de la cual no se producirá el efecto fotoeléctrico en el metal.
-c =3·108 m s-1; h = 6,63·10-34 J s",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_D1..png,fisica
-2024,D2.,fisica_moderna,"a) Dos partículas de masas m y 4m tienen asociadas longitudes de onda de De Broglie 2λ y λ, respectivamente.
+c =3·108 m s-1; h = 6,63·10-34 J s",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_D1.png,fisica
+2024,D2,fisica_moderna,"a) Dos partículas de masas m y 4m tienen asociadas longitudes de onda de De Broglie 2λ y λ, respectivamente.
 Deduzca razonadamente la relación entre sus energías cinéticas.
 b) Un electrón se mueve a una velocidad de 1,5·107 m s-1. Determine razonadamente: i) la longitud de onda de De
 Broglie asociada al electrón y su energía cinética; ii) la velocidad y energía cinética que tendría un protón con la
 misma longitud de onda que el electrón.
 m = 9,1·10-31 kg; m = 1,67·10-27 kg; h = 6,63·10-34 J s
-e p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_D2..png,fisica
-2024,A1.,plano_inclinado,"a) Una partícu la se desplaza entre dos puntos siguiendo una determinada trayectoria. Sobre la partícula actúan
+e p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3.pdf,Modelo 3,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_3_exercise_images/2024_fisica_modelo_3_ejercicio_D2.png,fisica
+2024,A1,plano_inclinado,"a) Una partícu la se desplaza entre dos puntos siguiendo una determinada trayectoria. Sobre la partícula actúan
 fuerzas conserv. ativas y no conservativas, que en total realizan un trabajo W. Razone si son verdaderos los
 siguientes enun. ciados: i) W es igual a la variación de energía cinética de la partícula. ii) W = - ΔE
 p
@@ -5498,16 +5498,16 @@ b) Un cuerpo de masa 2 kg desciende por un plano con rozamiento inclinado 30º r
 velocidad inicial de 2 m s-1. i) Realice un esquema de las fuerzas que actúan sobre el bloque cuando desliza por
 el plano. ii) Calcule, usando consideraciones energéticas, el trabajo realizado por la fuerza de rozamiento cuando
 el cuerpo ha recorrido 1,5 m sobre el plano, sabiendo que su velocidad en ese momento es de 4 m s-1.
-g = 9,8 m·s-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_A1..png,fisica
-2024,A2.,campo_gravitatorio,"a) i) Enuncie la tercera ley de Kepler identificando las magnitudes involucradas y sus unidades en el S.I. ii) Dos
+g = 9,8 m·s-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_A1.png,fisica
+2024,A2,campo_gravitatorio,"a) i) Enuncie la tercera ley de Kepler identificando las magnitudes involucradas y sus unidades en el S.I. ii) Dos
 satélites describen órbitas circulares alrededor de un planeta de masa M. Si el radio de la primera órbita es el doble
 que el de la segunda, razone la relación que existe entre los periodos orbitales de los satélites.
 b) Un satélite de masa 200 kg describe una órbita circular a una altura de 2·104 km sobre la superficie de un planeta
 de 6000 km de radio. El periodo orbital del mismo es de 1 día terrestre. Determine: i) la masa del planeta; ii) la
 diferencia entre las energías cinéticas en dicha órbita y en otra a la mitad de altura.
 G = 6,67·10-11 N m2 kg-2
-B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_A2..png,fisica
-2024,B1.,campo_magnetico,"a) i) Enuncie la ley de Lorentz indicando las magnitudes que intervienen y sus unidades en el S.I. ii) A partir de
+B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_A2.png,fisica
+2024,B1,campo_magnetico,"a) i) Enuncie la ley de Lorentz indicando las magnitudes que intervienen y sus unidades en el S.I. ii) A partir de
 dicha ley, y con la ayuda de un esquema, indique la dirección y el sentido de la fuerza magnética que actúa sobre
 una partícula cargada que se mueve perpendicularmente a un campo magnético. Discuta el resultado en función
 del signo de la carga.
@@ -5515,8 +5515,8 @@ b) Dos conductores rectilíneos, muy largos y paralelos, por los que circulan co
 atraen con una fuerza por unidad de longitud de 3·10-7 N m-1. i) Razone, con la ayuda de un esquema, el sentido
 de la corriente que circula por cada conductor. ii) Calcule la distancia que los separa.
 μ = 4π·10-7 T m A-1
-0",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_B1..png,fisica
-2024,B2.,campo_electrico,"a) En una región del espacio hay dos cargas puntuales negativas, iguales y separadas una distancia d. i) Realice
+0",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_B1.png,fisica
+2024,B2,campo_electrico,"a) En una región del espacio hay dos cargas puntuales negativas, iguales y separadas una distancia d. i) Realice
 un esquema y razone en qué puntos próximos a las cargas se anula el campo eléctrico; ii) ¿Se anula el potencial
 electrostático en algún punto del espacio próximo a las cargas?PRUEBA DE EVALUACIÓN DE BACHILLERATO PARA EL
 ACCESO A LA UNIVERSIDAD Y PRUEBAS DE ADMISIÓN FÍSICA
@@ -5527,15 +5527,15 @@ i) Represente gráficamente y calcule la intensidad del campo eléctrico en el p
 en el origen de coordenadas y en el punto P. iii) Determine el trabajo que realizan las fuerzas electrostáticas
 cuando un electrón se desplaza desde el origen de coordenadas hasta el punto P.
 e= 1,6·10-19 C; K = 9·109 N m2 C-2
-C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_B2..png,fisica
-2024,C1.,optica_geometrica,"a) Se desea obtener una imagen virtual, derecha y de menor tamaño utilizando una lente delgada. Justifique el
+C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_B2.png,fisica
+2024,C1,optica_geometrica,"a) Se desea obtener una imagen virtual, derecha y de menor tamaño utilizando una lente delgada. Justifique el
 tipo de lente que se debe usar y, si es necesario, indicar dónde se debe colocar el objeto. Realice razonadamente
 el trazado de rayos correspondiente.
 b) Usando una lente delgada convergente de 4 dioptrías de potencia obtenemos una imagen que es real e invertida.
 El tamaño de la imagen obtenida es el doble que el del objeto. i) Determine a qué distancia de la lente debe
 colocarse el objeto. ii) Determine la posición de la imagen. iii) Construya gráficamente la imagen formada. Indique
-el criterio de signos utilizado.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_C1..png,fisica
-2024,C2.,optica_fisica,"a) Explique, con ayuda de un esquema, en qué consiste el fenómeno de reflexión total, indicando las condiciones
+el criterio de signos utilizado.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_C1.png,fisica
+2024,C2,optica_fisica,"a) Explique, con ayuda de un esquema, en qué consiste el fenómeno de reflexión total, indicando las condiciones
 que deben darse para que dicho fenómeno se produzca.
 b) Un haz de luz blanca incide, desde el aire, sobre la superficie de un vidrio con un ángulo de 30º con respecto a la
 normal. Sabiendo que las longitudes de onda en el aire de las componentes azul y roja son, respectivamente,
@@ -5543,8 +5543,8 @@ normal. Sabiendo que las longitudes de onda en el aire de las componentes azul y
 ii) determine la frecuencia y la longitud de onda en el vidrio de la componente roja.
 n = 1; c = 3∙108 m s-1; n = 1,7; n = 1,6
 aire azul roja
-D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_C2..png,fisica
-2024,D1.,fisica_nuclear,"a) i) Describa las características de las emisiones radiactivas . ii) El 232𝑇ℎ se desintegra mediante emisiones
+D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_C2.png,fisica
+2024,D1,fisica_nuclear,"a) i) Describa las características de las emisiones radiactivas . ii) El 232𝑇ℎ se desintegra mediante emisiones
 90
  y  en 208𝑃𝑏. Escriba la ecuación nuclear correspondiente y deduzca el número de partículas  y  emitidas.
 82
@@ -5553,8 +5553,8 @@ de enfermedades de la glándula tiroides. Se dispone de una muestra de yodo-131 
 7,6·1016 Bq. Determine razonadamente: i) la masa de la muestra inicial; ii) el número de núcleos que se han
 desintegrado después de 25 días; iii) la actividad de la muestra transcurrido ese periodo de tiempo.
 m(131I) = 130,906125 u; 1 u = 1,66·10-27 kg
-53",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_D1..png,fisica
-2024,D2.,fisica_moderna,"a) Sabiendo que la masa del protón es mayor que la masa del electrón, responda razonadamente si las siguientes
+53",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_D1.png,fisica
+2024,D2,fisica_moderna,"a) Sabiendo que la masa del protón es mayor que la masa del electrón, responda razonadamente si las siguientes
 afirmaciones son verdaderas o falsas: i) Cuando ambas partículas tienen la misma velocidad, la longitud de onda
 de De Broglie asociada al electrón es mayor que la asociada al protón. ii) Cuando la energía cinética del electrón
 es menor que la del protón, la longitud de onda del electrón es mayor que la del protón.
@@ -5562,8 +5562,8 @@ b) Un protón tiene una longitud de onda de De Broglie de 4,2·10-10 m. Calcule 
 protón; ii) la masa que tendría una partícula con una longitud de onda de De Broglie asociada de 3,2·10-12 m que
 se moviera con la misma velocidad que el protón; iii) la energía cinética de dicha partícula.
 h = 6,63·10-34 J s; m = 1,67·10-27 kg
-p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_D2..png,fisica
-2024,A1.,plano_inclinado,"a) Razone si son verdaderos los siguientes enunciados: i) El trabajo total realizado por las fuerzas no
+p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4.pdf,Modelo 4,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_4_exercise_images/2024_fisica_modelo_4_ejercicio_D2.png,fisica
+2024,A1,plano_inclinado,"a) Razone si son verdaderos los siguientes enunciados: i) El trabajo total realizado por las fuerzas no
 conservativas es igual a la variación de la energía mecánica. ii) Siempre que actúen fuerzas no conservativas la
 .
 energía mecánica varía.
@@ -5573,8 +5573,8 @@ derecha con velocidad inicial 3 m s-1. Sobre el bloque actúa una fuerza de mód
 y que forma un ángulo de 30º sobre la horizontal, recorriendo 25 m hasta detenerse. i) Realice un esquema de las
 fuerzas ejercidas sobre el bloque. ii) Calcule las variaciones de energía cinética, potencial y mecánica del bloque
 en el trayecto descrito. iii) Calcule el trabajo realizado por cada una de las fuerzas aplicadas sobre el bloque.
-g = 9,8 m s-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_A1..png,fisica
-2024,A1.,campo_gravitatorio,"a) Razone si son verdaderos los siguientes enunciados: i) El trabajo total realizado por las fuerzas no
+g = 9,8 m s-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_A1.png,fisica
+2024,A1,campo_gravitatorio,"a) Razone si son verdaderos los siguientes enunciados: i) El trabajo total realizado por las fuerzas no
 conservativas es igual a la variación de la energía mecánica. ii) Siempre que actúen fuerzas no conservativas la
 .
 energía mecánica varía.
@@ -5584,8 +5584,8 @@ derecha con velocidad inicial 3 m s-1. Sobre el bloque actúa una fuerza de mód
 y que forma un ángulo de 30º sobre la horizontal, recorriendo 25 m hasta detenerse. i) Realice un esquema de las
 fuerzas ejercidas sobre el bloque. ii) Calcule las variaciones de energía cinética, potencial y mecánica del bloque
 en el trayecto descrito. iii) Calcule el trabajo realizado por cada una de las fuerzas aplicadas sobre el bloque.
-g = 9,8 m s-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_A1..png,fisica
-2024,A2.,campo_gravitatorio,"a) i) Deduzca razonadamente la expresión de la velocidad de escape de un cuerpo desde la superficie de un
+g = 9,8 m s-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_A1.png,fisica
+2024,A2,campo_gravitatorio,"a) i) Deduzca razonadamente la expresión de la velocidad de escape de un cuerpo desde la superficie de un
 planeta. ii) La masa y el radio de la Tierra son 81 y 3,67 veces la masa y el radio de la Luna, respectivamente.
 ¿Qué relación existe entre las velocidades de escape desde las superficies de la Tierra y la Luna? Razone su
 respuesta.
@@ -5595,16 +5595,16 @@ radio orbital alrededor de Júpiter; ii) la relación que existe entre los radio
 estacionariamente alrededor de la Tierra y de Júpiter.
 G = 6,67·10-11 N m2 kg-2; M = 1,9·1027 kg; T = 24 h
 Júpiter Tierra
-B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_A2..png,fisica
-2024,B1.,induccion_magnetica,"a) Responda razonadamente a las siguientes cuestiones: i) ¿Puede ser nulo el flujo magnético a través de una
+B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_A2.png,fisica
+2024,B1,induccion_magnetica,"a) Responda razonadamente a las siguientes cuestiones: i) ¿Puede ser nulo el flujo magnético a través de una
 espira colocada en una región en la que existe un campo magnético? ii) El hecho de que la f.e.m. inducida en
 una espira sea nula en un instante determinado, ¿implica que no hay flujo magnético en la espira en ese
 instante?
 b) Una bobina formada por 100 espiras circulares de radio 5 cm está situada en el interior de un campo magnético
 uniforme dirigido en la dirección del eje de la bobina y de módulo 𝐵(t) = 0,1−0,1 𝑡2 (S.I.). Determine: i) el flujo
 magnético en la bobina para t = 2 s; ii) la fuerza electromotriz inducida en la bobina para t = 2 s; iii) el instante de
-tiempo en el que la fuerza electromotriz inducida es nula.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_B1..png,fisica
-2024,B2.,campo_electrico,"a) i) Explique qué es una superficie equipotencial. ¿Qué forma tienen las superficies equipotenciales del campo
+tiempo en el que la fuerza electromotriz inducida es nula.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_B1.png,fisica
+2024,B2,campo_electrico,"a) i) Explique qué es una superficie equipotencial. ¿Qué forma tienen las superficies equipotenciales del campo
 eléctrico creado por una carga puntual? ii) Razone el trabajo realizado por la fuerza eléctrica sobre una carga que
 se desplaza por una superficie equipotencial.PRUEBA DE EVALUACIÓN DE BACHILLERATO PARA EL
 ACCESO A LA UNIVERSIDAD Y PRUEBAS DE ADMISIÓN FÍSICA
@@ -5615,14 +5615,14 @@ carga de valor -1,5·10-6 C se sitúa en el punto P(3,4) m. Calcule: i) la fuerz
 situada en P, apoyándose de un esquema; ii) el trabajo realizado por el campo eléctrico para trasladar la tercera
 carga desde el infinito hasta el punto P.
 K = 9·109 N m2 C-2
-C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_B2..png,fisica
-2024,C1.,movimiento_ondulatorio,"a) Demuestre razonadamente, a partir de la ecuación de onda, cómo varían la velocidad y la aceleración máxima
+C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_B2.png,fisica
+2024,C1,movimiento_ondulatorio,"a) Demuestre razonadamente, a partir de la ecuación de onda, cómo varían la velocidad y la aceleración máxima
 de oscilación de una onda armónica en las siguientes situaciones: i) se duplica la amplitud sin modificar el periodo;
 ii) se duplica la frecuencia sin modificar la amplitud.
 b) En una cuerda se propaga una onda armónica cuya ecuación viene dada por: y(x,t) = 0,2·cos(0,2 x + 0,25 t + )
 (S.I.). Calcule razonadamente: i) la frecuencia y la longitud de onda; ii) la velocidad de propagación de la onda,
-especificando su dirección y sentido de propagación; iii) la velocidad máxima de oscilación de la onda.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_C1..png,fisica
-2024,C2.,optica_fisica,"a) Un rayo de luz monocromática duplica su longitud de onda al pasar del medio 1 al medio 2. i) Determine
+especificando su dirección y sentido de propagación; iii) la velocidad máxima de oscilación de la onda.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_C1.png,fisica
+2024,C2,optica_fisica,"a) Un rayo de luz monocromática duplica su longitud de onda al pasar del medio 1 al medio 2. i) Determine
 razonadamente la relación entre los índices de refracción de los medios. ii) Deduzca si el rayo se acerca o aleja de
 la normal a la superficie y explique si puede darse la reflexión total.
 b) Sobre una lámina de caras planas y paralelas, rodeada de aire, incide un rayo de luz monocromática formando un
@@ -5634,8 +5634,8 @@ en la lámina y represente en un esquema la trayectoria del rayo. iii) Obtenga e
 el rayo tarda 5,28·10-10 s en atravesarla. Justifique sus respuestas.
 c = 3·108 m s-1; n = 1
 aire
-D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_C2..png,fisica
-2024,D1.,fisica_nuclear,"a) Justifique, indicando los principios que aplica, cuál de las reacciones nucleares propuestas no produce los
+D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_C2.png,fisica
+2024,D1,fisica_nuclear,"a) Justifique, indicando los principios que aplica, cuál de las reacciones nucleares propuestas no produce los
 productos mencionados:
 i) 14𝑁+𝑛 ⟶ 14𝐶 +𝑝
 7 6
@@ -5647,15 +5647,15 @@ b) i) Determine, indicando los principios aplicados, los valores de c y Z en la 
 ii) Calcule la energía liberada cuando se fisionan un millón de núcleos de uranio siguiendo la reacción anterior.
 m(235𝑈) = 235,043930 u; m(145𝐿𝑎) = 144,921651 u; m(88𝐵𝑟) = 87,924074 u; m = 1,008665 u;
 92 𝑍 35 n
-1 u = 1,66·10- 27 kg; c = 3·108 m s-1",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_D1..png,fisica
-2024,D2.,fisica_moderna,"a) Dos partículas tienen la misma energía cinética. Deduzca de manera razonada la relación entre sus longitudes
+1 u = 1,66·10- 27 kg; c = 3·108 m s-1",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_D1.png,fisica
+2024,D2,fisica_moderna,"a) Dos partículas tienen la misma energía cinética. Deduzca de manera razonada la relación entre sus longitudes
 de onda de De Broglie si la masa de la primera es un tercio de la masa de la segunda.
 b) Un protón se mueve con una velocidad de 3,8·103 m s-1. Determine razonadamente: i) la longitud de onda de De
 Broglie asociada de dicho protón; ii) la energía cinética de un electrón que tuviera igual momento lineal que el
 protón; iii) la velocidad del electrón.
 h = 6,63·10-34 J s; m = 9,1·10-31 kg; m = 1,67·10-27 kg
-e p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_D2..png,fisica
-2024,A1.,campo_gravitatorio,"a) Nuestra gala xia vecina, Andrómeda, tiene una masa de 1,5 veces la masa de la Vía Láctea. A escala galáctica,
+e p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5.pdf,Modelo 5,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_5_exercise_images/2024_fisica_modelo_5_ejercicio_D2.png,fisica
+2024,A1,campo_gravitatorio,"a) Nuestra gala xia vecina, Andrómeda, tiene una masa de 1,5 veces la masa de la Vía Láctea. A escala galáctica,
 ambas se pued.e n considerar como dos masas puntuales. i) Justifique razonadamente si existe algún punto entre
 las galaxias don. de se anule el campo gravitatorio originado por ambas. En caso afirmativo, determine la relación
 entre las distancias de ese punto a cada galaxia. ii) ¿Se anula el potencial gravitatorio en algún punto entre ambas
@@ -5663,8 +5663,8 @@ galaxias? Justifique su respuesta.
 b) Se sitúa una masa puntual de 3 kg en el punto A(0,-2) m y otra de 2 kg en el punto B(3,0) m. Calcule: i) el campo
 gravitatorio en el origen de coordenadas, ayudándose de un esquema; ii) el potencial gravitatorio en el origen de
 coordenadas.
-G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_A1..png,fisica
-2024,A2.,plano_inclinado,"a) Razone si son verdaderos los siguientes enunciados: i) Si sobre una partícula sólo actúan fuerzas
+G = 6,67·10-11 N m2 kg-2",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_A1.png,fisica
+2024,A2,plano_inclinado,"a) Razone si son verdaderos los siguientes enunciados: i) Si sobre una partícula sólo actúan fuerzas
 conservativas, su energía mecánica aumenta. ii) Si sólo actúan fuerzas de rozamiento en sentido contrario al
 desplazamiento, la energía mecánica de una partícula aumenta.
 b) Una masa de 5 kg se lanza hacia abajo por un plano inclinado sin rozamiento 15º respecto de la horizontal con
@@ -5674,8 +5674,8 @@ diagrama de las fuerzas sobre la masa en cada superficie. ii) Utilizando conside
 trabajo realizado por la fuerza de rozamiento en el recorrido descrito. iii) Calcule el coeficiente de rozamiento en
 el tramo horizontal.
 g = 9,8 m s-2
-B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_A2..png,fisica
-2024,B1.,induccion_magnetica,"a) Razone la veracidad o falsedad de las siguientes afirmaciones: i) En una espira circular de radio R, situada con
+B) CAMPO ELECTROMAGNÉTICO",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_A2.png,fisica
+2024,B1,induccion_magnetica,"a) Razone la veracidad o falsedad de las siguientes afirmaciones: i) En una espira circular de radio R, situada con
 su plano perpendicular a un campo magnético de módulo B (t) = a t + b, siendo a y b constantes y t el tiempo, se
 induce una fuerza electromotriz constante. ii) Cuando se sitúa una espira en reposo en el seno de un campo
 magnético variable con el tiempo, siempre se induce una fuerza electromotriz.
@@ -5691,36 +5691,36 @@ magnético en los siguientes casos: i) las dos corrientes van en el mismo sentid
 opuestos.
 μ = 4π·10-7 T m A-1
 0
-C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_B1..png,fisica
-2024,C1.,optica_geometrica,"a) i) Construya la imagen formada en un espejo cóncavo para un objeto situado a una distancia del espejo mayor
+C) VIBRACIONES Y ONDAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_B1.png,fisica
+2024,C1,optica_geometrica,"a) i) Construya la imagen formada en un espejo cóncavo para un objeto situado a una distancia del espejo mayor
 que su radio de curvatura, explicando el trazado de rayos correspondiente. ii) Indique y justifique las características
 de la imagen.
 b) Un objeto de 4 cm se sitúa a 36 cm de una lente delgada convergente de distancia focal 12 cm. i) Calcule la posición
 y el tamaño de la imagen, indicando el criterio de signos aplicado. ii) Realice el trazado de rayos e indique las
-características de la imagen.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_C1..png,fisica
-2024,C2.,movimiento_ondulatorio,"a) Explique las diferencias entre ondas longitudinales y ondas transversales, proporcionando un ejemplo
+características de la imagen.",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_C1.png,fisica
+2024,C2,movimiento_ondulatorio,"a) Explique las diferencias entre ondas longitudinales y ondas transversales, proporcionando un ejemplo
 representativo de cada tipo.
 b) Considere un oleaje que se propaga en el sentido positivo del eje OX. Una boya, situada en x = 10 m, describe una
 oscilación armónica vertical con una amplitud de 0,4 m y un periodo de 2 segundos. La velocidad de propagación
 de las olas en la superficie del mar es de 0,5 m s-1. Determine razonadamente: i) la longitud de onda de las olas;
 ii) la ecuación de onda, asumiendo que, en el instante inicial 𝑡 = 0 s, la altura de la boya es máxima; iii) la velocidad
 máxima de oscilación de la boya.
-D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_C2..png,fisica
-2024,D1.,fisica_moderna,"a) Razone si las siguientes afirmaciones son correctas: i) La energía de los fotoelectrones emitidos por un metal
+D) FÍSICA RELATIVISTA, CUÁNTICA, NUCLEAR Y DE PARTÍCULAS",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_C2.png,fisica
+2024,D1,fisica_moderna,"a) Razone si las siguientes afirmaciones son correctas: i) La energía de los fotoelectrones emitidos por un metal
 irradiado es la misma que la de los fotones absorbidos por dicho metal. ii) Si se irradia un metal con luz blanca,
 produciéndose el efecto fotoeléctrico en todo el rango de frecuencias de dicha luz, la mayor energía cinética
 corresponderá a los fotoelectrones emitidos por las componentes espectrales de la región del rojo.
 b) Al iluminar un metal con luz de frecuencia 2,5·1015 Hz se emiten electrones cuyo potencial de frenado es de 7,20 V.
 A continuación, se ilumina con otra luz de longitud de onda 1,8·10-7 m y el potencial disminuye a 3,75 V. Determine
 razonadamente: i) el valor de la constante de Planck; ii) el trabajo de extracción del metal.
-c = 3·108 m s-1; e= 1,6·10-19 C",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_D1..png,fisica
-2024,D2.,fisica_nuclear,"a) Explique razonadamente el concepto de defecto de masa, su expresión matemática y su relación con la
+c = 3·108 m s-1; e= 1,6·10-19 C",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_D1.png,fisica
+2024,D2,fisica_nuclear,"a) Explique razonadamente el concepto de defecto de masa, su expresión matemática y su relación con la
 estabilidad de un núcleo atómico.
 b) i) Calcule la energía de enlace por nucleón para los nucleidos 3𝐻 y 3𝐻𝑒. ii) Indique razonadamente cuál de ellos
 1 2
 es más estable.
 m(3𝐻) = 3,016049 u; m(3𝐻𝑒) = 3,016029 u; m = 1,008665 u; m = 1,007276 u; c = 3·108 m s-1; 1 u = 1,66·10- 27 kg
-1 2 n p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_D2..png,fisica
+1 2 n p",PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6.pdf,Modelo 6,PDF/examenes_fisica/2024_fisica/2024_fisica_modelo_6_exercise_images/2024_fisica_modelo_6_ejercicio_D2.png,fisica
 2025,A),campo_gravitatorio,"CAMPO GRAVITATORIO
 a) Se deja caer un objeto de masa m desde una altura h sobre la superficie de la Tierra y llega al suelo sin que actúe
 ninguna fuerza de rozamiento. Considerando que la altura es mucho menor que el radio terrestre, y mediante
