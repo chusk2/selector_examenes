@@ -1,11 +1,45 @@
 import re
 from pathlib import Path
-from math import ceil
-import pdfplumber
+
 import pandas as pd
+import pdfplumber
 
 ROOT = Path("~/code/selector_examenes").expanduser()
 
+# normalizar enunciados
+import unicodedata
+
+CID_MAP = {
+    **dict.fromkeys(["243", "23", "24", "43"], "o"),
+    **dict.fromkeys(["237", "37", "27"], "i"),
+    **dict.fromkeys(["28", "2", "8"], "fi"),
+    "29": "fl",
+    **dict.fromkeys(["190", "90"], "¿"),
+}
+
+# acentos agudo, grave, circunflejo y diéresis (NO la virgulilla U+0303 de la ñ)
+ACCENTS = {"\u0301", "\u0300", "\u0302", "\u0308"}
+
+
+def strip_accents_keep_enie(text: str) -> str:
+    decomposed = unicodedata.normalize("NFD", text)
+    kept = "".join(c for c in decomposed if c not in ACCENTS)
+    return unicodedata.normalize("NFC", kept)
+
+
+def normalize_text(text: str) -> str:
+    # glifos mal extraídos de algunos PDFs: (cid:N) y caracteres sustituidos (æ es una ñ)
+    text = re.sub(r"\(cid:(\d+)\)", lambda m: CID_MAP.get(m.group(1), " "), text)
+    text = text.translate(str.maketrans("ÆØœæ", "aeuñ"))
+
+    # acentos extraídos como carácter suelto antes o después de la vocal (´a, o´n, ¨u)
+    text = re.sub(r"[´¨](?=[aeiouAEIOU])|(?<=[aeiouAEIOU])[´¨]", "", text)
+
+    # colapsar espacios y tabs repetidos, conservando los saltos de línea
+    text = re.sub(r"[ \t]+", " ", text)
+
+    # quitar tildes y diéresis, conservando la ñ
+    return strip_accents_keep_enie(text)
 
 def extract_exercises_from_pdf(file: Path) -> str:
     match_year = re.search(r"\d{4}", file.stem)
@@ -22,7 +56,6 @@ def extract_exercises_from_pdf(file: Path) -> str:
         start_string = r"(BLOQUE\s*[A-D])"
     else:
         start_string = r"(EJERCICIO\s*[1-7])"
-    
 
     with pdfplumber.open(file) as pdf:
         for page in pdf.pages:
@@ -49,97 +82,65 @@ def extract_pdf_text(file):
     with pdfplumber.open(file) as pdf:
         exam_text = ""
         for idx, page in enumerate(pdf.pages, start=1):
-            # page_text = extract_text_from_page(page)
-            page_text = page.extract_text()
+            # mates II exercises need a wider tolerance
+            page_text = page.extract_text(x_tolerance=1)
 
             exam_text += f"pagina {idx}\n\n{page_text}\n\n"
-    
+
     return exam_text
 
 
-def split_exercises(exam_text: str, exam_year: int) -> list:
-    """Divide el texto del examen en ejercicios.
-    """
-    pattern = r"EJERCICIO\s*\d{1}"  # EJERCICIO 1.
+def split_exercises_up_to_2019(exam_text: str) -> list:
+    """Divide el texto del examen en ejercicios."""
 
-    # extract exercise numbers
-    exercise_numbers = re.findall(pattern, exam_text, flags=re.MULTILINE)
+    exam_text = normalize_text(exam_text)
 
-    # añadir opción si es examen 2010-2019
-    if exam_year <= 2019:
-        exercise_numbers_integer = [int(re.sub(r"EJERCICIO\s*", "", i, flags=re.IGNORECASE)) 
-                                    for i in exercise_numbers]
-        exercise_numbers = [
-            f"{n}A" if idx <= 3 else f"{n}B"
-            for idx, n in enumerate(exercise_numbers_integer)
-        ]
+    # separar por página u opción al principio de línea
+    option_pattern = r"^Opcion\s[AB]|pagina [12]"
+    option_statements = re.split(option_pattern, exam_text, flags=re.M)
+    # limpiar fragmentos extraidos
+    option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDADES" in i]
 
-    else:
-        # limpiar cadena Ejercicio
-        exercise_numbers = [re.sub(r"ejercicio\s*|BLOQUE[A-D]", "", i, flags=re.IGNORECASE)
-                            for i in exercise_numbers]
-
-    # split exam_text using exercise number pattern
-    exercises = re.split(pattern, exam_text, flags=re.MULTILINE)
-
-    # concatenate exercise number and exercise statement
-    # exercises start from index 1
-    exercises_list = [
-        f"{ex_number}. {exercise.strip()}"
-        for ex_number, exercise in zip(exercise_numbers, exercises[1:])
-    ]    
-
-    return exercises_list
-
-
-def split_exercises_2025(exam_text):
-    blocks = re.split(r"(BLOQUE\s*[A-D])", exam_text)
+    # extraer ejercicios de cada trozo de opción
     exercises_list = []
-
-    # cadena "BLOQUE A" comienza en 2do elemento de blocks
-    # son 2 ejercicios por bloque, así que la siguiente
-    # cadena "BLOQUE B" es tras 2 elementos
-    # los enunciados aparecen en pares unidos empiezan en la posición 2 (0,1,2)
-    for block_header, block_text in zip(blocks[1::2], blocks[2::2]):
-        block_letter = block_header.replace("BLOQUE", "").strip()
-
-        # separar los dos enunciados bajo cada BLOQUE y limpiar \n
-        parts = [p for p in re.split(r"(EJERCICIO\s+\d)", block_text) if p !="\n"]
-
-        for ex_header, ex_text in zip(parts[::2], parts[1::2]):
-            exercise_number = ex_header.replace("EJERCICIO ", "")
-            exercises_list.append(f"{exercise_number}{block_letter}. {ex_text.strip()}")
+    # patrón para reconocer el ejercicio
+    exercise_pattern = r"Ejercicio\s*(\d{1})\.-"
+    # en cada página, extraer sus ejercicios
+    # página 1: opción A, página 2: opción B
+    for exam_option, option_text in zip(["A", "B"], option_statements):
+        exercise_splits = re.split(exercise_pattern, option_text, flags=re.M)[1:]
+        exercise_numbers = exercise_splits[::2]
+        exercise_statements = exercise_splits[1::2]
+        for num, st in zip(exercise_numbers, exercise_statements):
+            exercises_list.append(f"{exam_option}{num}. {st.strip()}")
 
     return exercises_list
 
+def split_exercises_2020_2024(exam_text: str) -> list:
+    """Divide el texto del examen en ejercicios."""
 
-def split_exercises_2026(exam_text: str) -> list:
-    """Divide el texto del examen en ejercicios.
-    """
-    exercise_header_pattern = r"(EJERCICIO\s*\d)(?: Elija solo uno de los apartados A\) o B\):)?"
-    # extract exercise numbers
-    exercise_numbers = [i[-1] for i in re.findall(exercise_header_pattern, exam_text, flags=re.MULTILINE)]
+    exam_text = normalize_text(exam_text)
 
-    # enunciados de cada ejercicio ( A) + B) )
-    exercise_statements = re.split(exercise_header_pattern, exam_text)[2::2]
-    
-    # eliminar puntuación de los ejercicios
-    exercise_statements = [re.sub(r"\(\d\.*\d* puntos?\)\s*", "", i) for i in exercise_statements]
+    # separar por página u opción al principio de línea
+    option_pattern = r"^BLOQUE\s[A-D]|pagina [12]"
+    option_statements = re.split(option_pattern, exam_text, flags=re.M)
+    # limpiar fragmentos extraidos
+    option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDADES" in i]
 
-    number_statement_pairs = [(ex_number, statement) for ex_number, statement in 
-                              zip(exercise_numbers, exercise_statements)]
-    
-    parsed_exercises = []
-    for n, st in number_statement_pairs:
-        st_has_options_a_b = re.search(r"^A\)", st, flags=re.MULTILINE)
-        if st_has_options_a_b:
-            option_statements = re.split(r"[AB]\)", st)
-            parsed_exercises.append(f"{n}A. {option_statements[1].strip()}")
-            parsed_exercises.append(f"{n}B. {option_statements[2].strip()}")
-        else:
-            parsed_exercises.append(f"{n}A. {st.strip()}")
+    # extraer ejercicios de cada trozo de opción
+    exercises_list = []
+    # patrón para reconocer el ejercicio
+    exercise_pattern = r"EJERCICIO\s*(\d{1})\."
+    # en cada página, extraer sus ejercicios
+    # página 1: opción A, página 2: opción B
+    for exam_option, option_text in zip(["A", "B", "C", "D"], option_statements):
+        exercise_splits = re.split(exercise_pattern, option_text, flags=re.M)[1:]
+        exercise_numbers = exercise_splits[::2]
+        exercise_statements = exercise_splits[1::2]
+        for num, st in zip(exercise_numbers, exercise_statements):
+            exercises_list.append(f"{exam_option}{num}. {st.strip()}")
 
-    return parsed_exercises
+    return exercises_list
 
 
 def get_exam_information(file: Path) -> tuple:
@@ -147,7 +148,7 @@ def get_exam_information(file: Path) -> tuple:
     year_match = re.search(r"\d{4}", file.name)
     if year_match:
         year = int(year_match[0])
-    
+
     subject_match = re.search(r"mates_ccss|quimica|fisica|mates_II", file.name)
     if subject_match:
         subject = subject_match[0]
@@ -183,13 +184,15 @@ def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
     for ex in split_list:
         exercise_number = get_exercise_number(ex, year)
         statement = ex.replace(exercise_number, "").replace(".", "").strip()
-        exercises_list.append({
-            "year": year,
-            "subject" : subject,
-            "exam": exam,
-            "exercise_number": exercise_number,
-            "statement": statement,
-            "exam_file_path" : Path.relative_to(file, ROOT)
-        })
-            
+        exercises_list.append(
+            {
+                "year": year,
+                "subject": subject,
+                "exam": exam,
+                "exercise_number": exercise_number,
+                "statement": statement,
+                "exam_file_path": Path.relative_to(file, ROOT),
+            }
+        )
+
     return pd.DataFrame(exercises_list).sort_values(["year", "exam", "exercise_number"])
