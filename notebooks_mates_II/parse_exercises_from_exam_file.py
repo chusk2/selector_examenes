@@ -90,7 +90,7 @@ def extract_pdf_text(file):
     return exam_text
 
 
-def split_exercises_up_to_2019(exam_text: str) -> list:
+def split_exercises_2019(exam_text: str) -> list:
     """Divide el texto del examen en ejercicios."""
 
     exam_text = normalize_text(exam_text)
@@ -116,7 +116,7 @@ def split_exercises_up_to_2019(exam_text: str) -> list:
 
     return exercises_list
 
-def split_exercises_2020_2024(exam_text: str) -> list:
+def split_exercises_2024(exam_text: str) -> list:
     """Divide el texto del examen en ejercicios."""
 
     exam_text = normalize_text(exam_text)
@@ -125,12 +125,12 @@ def split_exercises_2020_2024(exam_text: str) -> list:
     option_pattern = r"^BLOQUE\s[A-D]|pagina [12]"
     option_statements = re.split(option_pattern, exam_text, flags=re.M)
     # limpiar fragmentos extraidos
-    option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDADES" in i]
+    option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDAD" in i]
 
     # extraer ejercicios de cada trozo de opción
     exercises_list = []
     # patrón para reconocer el ejercicio
-    exercise_pattern = r"EJERCICIO\s*(\d{1})\."
+    exercise_pattern = r"EJERCICIO\s*(\d{1})"
     # en cada página, extraer sus ejercicios
     # página 1: opción A, página 2: opción B
     for exam_option, option_text in zip(["A", "B", "C", "D"], option_statements):
