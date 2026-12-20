@@ -74,7 +74,7 @@
         "\\ba\\s+b\\s+c\\b",
         "\\b[AX]\\s*X\\s*[+=]|halla (?:la matriz )?X\\b"
     ],
-    "geometria": [
+    "geometría": [
         "\\bplanos?\\b",
         "\\brectas? (?:r|s)\\b",
         "rectas? (?:que pasa|paralela|perpendicular|secante|determinada)",
