@@ -67,42 +67,6 @@ def normalize_text(text: str) -> str:
     # quitar tildes y diéresis, conservando la ñ
     return strip_accents_keep_enie(text)
 
-# def extract_exercises_from_pdf(file: Path) -> str:
-#     match_year = re.search(r"\d{4}", file.stem)
-#     if match_year:
-#         year = int(match_year.group(0))
-
-#     # inserto cabecera con nombre del archivo
-#     exam_text = f"{file.stem}\n" + "-" * len(file.stem) + "\n"
-
-#     # string donde comienzan los ejercicios en cada página
-#     if year <= 2019:
-#         start_string = "OPCIÓN"
-#     elif 2020 <= year <= 2025:
-#         start_string = r"(BLOQUE\s*[A-D])"
-#     else:
-#         start_string = r"(EJERCICIO\s*[1-7])"
-
-#     with pdfplumber.open(file) as pdf:
-#         for page in pdf.pages:
-#             # page_text = extract_text_from_page(page)
-#             page_text = page.extract_text()
-
-#             match = re.search(start_string, page_text)
-#             # páginas que continúan ejercicios sin cabecera propia (p. ej. 2014
-#             # modelos 1 y 2: "OPCIÓN B" queda al final de la 1ª página y la 2ª
-#             # empieza directamente por "EJERCICIO 1"): cortar desde el ejercicio
-#             if not match:
-#                 match = re.search(r"EJERCICIO\s*\d", page_text)
-
-#             # recortar líneas iniciales hasta start_string
-#             if match:
-#                 page_text = page_text[match.start() :]
-
-#                 exam_text += f"{page_text}\n"
-
-#     return exam_text
-
 
 def extract_pdf_text(file):
     with pdfplumber.open(file) as pdf:
@@ -121,11 +85,9 @@ def split_exercises_2019(exam_text: str) -> list:
 
     exam_text = normalize_text(exam_text)
 
-    # separar por página u opción al principio de línea
-    option_pattern = r"^Opci\s?on\s[AB]|pagina [12]"
-    option_statements = re.split(option_pattern, exam_text, flags=re.M)
-    # limpiar fragmentos extraidos
-    option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDADES" in i]
+    # separar por página: página 1 = opción A, página 2 = opción B; las
+    # siguientes (criterios de corrección) se descartan
+    page_statements = re.split(r"^pagina \d+$", exam_text, flags=re.M)[1:3]
 
     # extraer ejercicios de cada trozo de opción
     exercises_list = []
@@ -133,14 +95,43 @@ def split_exercises_2019(exam_text: str) -> list:
     exercise_pattern = r"Ejercicio\s*(\d{1})\.-"
     # en cada página, extraer sus ejercicios
     # página 1: opción A, página 2: opción B
-    for exam_option, option_text in zip(["A", "B"], option_statements):
-        exercise_splits = re.split(exercise_pattern, option_text, flags=re.M)[1:]
+    for exam_option, page_text in zip(["A", "B"], page_statements):
+        # lo anterior al primer ejercicio (cabecera e instrucciones) queda en [0]
+        exercise_splits = re.split(exercise_pattern, page_text, flags=re.M)[1:]
         exercise_numbers = exercise_splits[::2]
         exercise_statements = exercise_splits[1::2]
         for num, st in zip(exercise_numbers, exercise_statements):
             # limpiar puntuación del ejercicio
             clean_st = re.sub(r"\s*\(\d+(?:,\d{1,2})? puntos?\)", "", st)
             exercises_list.append(f"{exam_option}{num}. {clean_st.strip()}")
+
+    return exercises_list
+
+
+def split_exercises_2009_txt(exam_text: str) -> list:
+    """Divide en ejercicios el .txt de 2009 (OCR rehecho, sin marcas de página)."""
+
+    # quedarse con los enunciados: después vienen los criterios de corrección
+    exam_text = normalize_text(exam_text.split("CRITERIOS GENERALES")[0])
+
+    # "Ejercicio N.-" al principio de línea; tolera la "E" partida en la línea
+    # anterior por el OCR ("Ej . . q 5]\njercicio 4.-")
+    exercise_pattern = r"^(?:Ej[^\n]*\n)?E?jercicio\s*(\d{1})\.-"
+    exercise_splits = re.split(exercise_pattern, exam_text, flags=re.M)[1:]
+    exercise_numbers = exercise_splits[::2]
+    exercise_statements = exercise_splits[1::2]
+
+    exercises_list = []
+    exam_option, previous_num = "A", 0
+    for num, st in zip(exercise_numbers, exercise_statements):
+        # cuando la numeración vuelve a empezar, empieza la opción B
+        if int(num) <= previous_num:
+            exam_option = "B"
+        previous_num = int(num)
+        # quitar la cabecera de la página siguiente que arrastra el último ejercicio
+        st = st.split("UNIVERSIDADES DE ANDALUCIA")[0]
+        clean_st = re.sub(r"\s*\(\d+(?:,\d{1,2})? puntos?\)", "", st)
+        exercises_list.append(f"{exam_option}{num}. {clean_st.strip()}")
 
     return exercises_list
 
@@ -161,14 +152,14 @@ def split_exercises_2020(exam_text: str) -> list:
     exercise_pattern = r"EJERCICIO\s*(\d{1})\.?"
     # en cada página, extraer sus ejercicios
     # página 1: opción A, página 2: opción B
-    for exam_option, option_text in zip(["A", "B"], option_statements[1:]):
+    for option_text in option_statements[1:]:
         exercise_splits = re.split(exercise_pattern, option_text, flags=re.MULTILINE)[1:]  # 1er elemento es ""
         exercise_numbers = exercise_splits[::2]
         exercise_statements = exercise_splits[1::2]
         for num, st in zip(exercise_numbers, exercise_statements):
             # limpiar puntuación del ejercicio
             clean_st = re.sub(r"\s*[\[\(]\d+(?:[,\.]\d{1,2})? puntos?[\)\]]", "", st)
-            exercises_list.append(f"{exam_option}{num}. {clean_st.strip()}")
+            exercises_list.append(f"{num}. {clean_st.strip()}")
 
     return exercises_list
 
@@ -259,7 +250,9 @@ def get_exam_information(file: Path) -> tuple:
 
 
 def get_exercise_number(st, year):
-    if year <= 2025:
+    if year == 2020:
+        return st[0]
+    elif year <= 2025:
         return st[:2]
     else:
         # 2026: A1, A2, B3.1, B3.2
@@ -268,16 +261,22 @@ def get_exercise_number(st, year):
 
 def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
     year, subject, exam = get_exam_information(file)
-    exam_text = extract_pdf_text(file)
     exercises_list = []
-    if year <= 2019:
-        split_list = split_exercises_2019(exam_text)
-    elif year == 2020:
-        split_list = split_exercises_2020(exam_text)
-    elif year <= 2024:
-        split_list = split_exercises_2024(exam_text)
+    # 2009: los PDF son escaneos con un OCR que rompe algunos títulos de ejercicio;
+    # se usa el .txt con el OCR rehecho que está junto a cada PDF
+    txt_file = file.with_suffix(".txt")
+    if year == 2009 and txt_file.exists():
+        split_list = split_exercises_2009_txt(txt_file.read_text(encoding="utf-8"))
     else:
-        split_list = split_exercises_2025(exam_text)
+        exam_text = extract_pdf_text(file)
+        if year <= 2019:
+            split_list = split_exercises_2019(exam_text)
+        elif year == 2020:
+            split_list = split_exercises_2020(exam_text)
+        elif year <= 2024:
+            split_list = split_exercises_2024(exam_text)
+        else:
+            split_list = split_exercises_2025(exam_text)
 
     for ex in split_list:
         exercise_number = get_exercise_number(ex, year)

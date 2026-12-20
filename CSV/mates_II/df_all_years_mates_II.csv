@@ -1,25 +1,54 @@
 year,subject,exam,exercise_number,statement,exam_file_path
-2008,mates_II,modelo_1,B1,"Sean f : R −→ R y g : R −→ R las funciones definidas por
+2008,mates_II,modelo_1,A1,"Sean f : R −→ R y g : R −→ R las funciones definidas por
 f (x) = x2 + ax + b y g(x) = c e−(x+1)
 Se sabe que las graficas de f y g se cortan en el punto (−1, 2) y tienen en ese punto la misma recta
 tangente
 (a) [2 puntos] Calcula los valores de a, b y c
 (b) [0,5 puntos] Halla la ecuacion de dicha recta tangente",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
-2008,mates_II,modelo_1,B2,"[2,5 puntos] Dadas las funciones f : [0, +∞) −→ R y g : [0, +∞) −→ R definidas por
+2008,mates_II,modelo_1,A2,"[2,5 puntos] Dadas las funciones f : [0, +∞) −→ R y g : [0, +∞) −→ R definidas por
 √ √
 f (x) = x y g(x) = 3 x
 calcula el area del recinto limitado por las graficas de f y g",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
-2008,mates_II,modelo_1,B3,"Dado el sistema de ecuaciones lineales
+2008,mates_II,modelo_1,A3,"Dado el sistema de ecuaciones lineales
 x + λy − z = 0
 2x + y + λz = 0
 x + 5y − λz = λ + 1 
 (a) [1,5 puntos] Clasificalo segun los valores del parametro λ
 (b) [1 punto] Resuelvelo para λ = −1",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
-2008,mates_II,modelo_1,B4,"Los puntos A(−2, 3, 1), B(2, −1, 3) y C(0, 1, −2) son vertices consecutivos del
+2008,mates_II,modelo_1,A4,"Los puntos A(−2, 3, 1), B(2, −1, 3) y C(0, 1, −2) son vertices consecutivos del
 paralelogramo ABCD
 (a) [1 punto] Halla las coordenadas del vertice D
 (b) [1 punto] Encuentra la ecuacion de la recta que pasa por B y es paralela a la diagonal AC
 (c) [0,5 puntos] Halla la ecuacion del plano que contiene a dicho paralelogramo",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
+2008,mates_II,modelo_1,B1,"[2,5 puntos] Sea f : R −→ R la funcion definida por
+f (x) = ax3 + bx2 + cx + d
+Se sabe que f tiene un maximo local en x = 1, que el punto (0, 1) es un punto de inflexion de su grafica
+¿ 1 9
+y que f (x) dx =  Calcula a, b, c y d
+4
+0",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
+2008,mates_II,modelo_1,B2,"Sea g : (0, +∞) −→ R la funcion dada por g(x) = ln x (ln denota logaritmo neperiano)
+1
+(a) [0,75 puntos] Justifica que la recta de ecuacion y = x es la recta tangente a la grafica de g en el
+e
+punto de abscisa x = e
+(b) [1,75 puntos] Calcula el area del recinto limitado por la grafica de g, el eje de abscisas y la recta
+tangente del apartado anterior",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
+2008,mates_II,modelo_1,B3,"[2,5 puntos] Dadas las matrices
+1 1 1 1 0 
+−2 0 −1
+A = 0 1 0 , B = 0 −1 y C =
+1 −1 1
+1 2 2 2 1
+Calcula la matriz P que verifica AP − B = CT (CT es la matriz traspuesta de C)
+ 
+2x + y − mz = 2",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
+2008,mates_II,modelo_1,B4,"Sea la recta r dada por
+x − y − z = −m
+y el plano π definido por x + my − z = 1
+(a) [1 punto] ¿Existe algun valor de m para el que π y r son paralelos ?
+(b) [1 punto] ¿Para que valor de m esta la recta contenida en el plano ?
+(c) [0,5 puntos] ¿Cual es la posicion relativa de la recta y el plano cuando m = 0 ?",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_1.pdf
 2008,mates_II,modelo_2,A1,"Considera la funcion f : R —> R definida por
 ( ar? +3x si <2
 fr) = a2—br-4 si r>2
@@ -43,6 +72,24 @@ Y =2 =-1",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_2.pdf
 r, dada por r=-1=->-y+2==2-3
 (b) [125 puntos] Estudia la posicion relativa de la recta s y el plano >, de ecuacion 1 +y= 3,
 y deduce la distancia entre ambos",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_2.pdf
+2008,mates_II,modelo_2,B1,"[25 puntos] De entre todas las rectas del plano que pasan por el punto (1,2), encuentra
+aquella que forma con las partes positivas de los ejes coordenados un triangulo de area minima Halla el
+area de dicho triangulo",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_2.pdf
+2008,mates_II,modelo_2,B2,"Sean f: R —R y g: R —R las funciones definidas por
+fa)=142-1 y g(1)=2r+2
+(a) [05 puntos] Esboza las graficas de f y g
+(b) [2 puntos] Calcula el area del recinto limitado por dichas graficas",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_2.pdf
+2008,mates_II,modelo_2,B3,"Sabemos que el sistema de ecuaciones:
+2r-=y+32z =1
+r+2y-2 =2
+tiene las mismas soluciones que el que resulta al añadirle la ecuacion ar + y +72 =7
+(a) [125 puntos] Determina el valor de a
+(b) [1725 puntos] Calcula la solucion del sistema inicial de dos ecuaciones, de manera que la suma de
+los valores de las incognitas sea igual a la unidad",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_2.pdf
+2008,mates_II,modelo_2,B4,"Dados los puntos A(1,1,0), B(1,1,2) y C(1,—1,1)
+(a) [15 puntos] Comprueba que no estan alineados y calcula el area del triangulo que determinan
+(b) [1 punto] Halla la ecuacion del plano que contiene al punto A y es perpendicular a la recta
+determinada por B y C",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_2.pdf
 2008,mates_II,modelo_3,A1,"[2,5 puntos] Sea f la funcion definida, para r % 0, por f(1) = re” Determina las
 asintotas de la grafica de f",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_3.pdf
 2008,mates_II,modelo_3,A2,"[25 puntos] Calcula
@@ -58,14 +105,32 @@ r=1_ y4+1_ 2-2
 23 1
 (a) [125 puntos] Halla la ecuacion del plano que pasa por el origen y contiene a r
 (b) [125 puntos] Halla la ecuacion del plano que pasa por el origen y es perpendicular a r",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_3.pdf
-2008,mates_II,modelo_4,B1,"[2,5 puntos] Dada la funcion f : R −→ R definida por f (x) = , determina la
+2008,mates_II,modelo_3,B1,"[2”5 puntos] De entre todos los rectangulos de perimetro 8 cm, determina las dimensiones
+del que tiene diagonal de menor longitud",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_3.pdf
+2008,mates_II,modelo_3,B2,"Sea f : R —R la funcion dada por f(1) =e
+(a) [1 punto] Justifica que la recta de ecuacion y = —2ex es la recta tangente a la grafica de f en el
+punto de abscisa 1 = — 5:
+pd)
+(b) [1”5 puntos] Calcula el area del recinto limitado por la grafica de f, el eje de ordenadas y la recta
+tangente del apartado anterior
+1 1 1",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_3.pdf
+2008,mates_II,modelo_3,B3,"Considera la matriz A= | m m? m?
+m m mf 2
+(a) [1 punto] Halla los valores del parametro m para los que el rango de A es menor que 3
+z 1
+(b) [1”5 puntos] Estudia si el sistema A-| y | = 1 tiene solucion para cada uno de los valores
+z 1
+de m obtenidos en el apartado anterior",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_3.pdf
+2008,mates_II,modelo_3,B4,"[2?5 puntos] Dados los puntos A(2,1,1) y B(0,0,1), halla los puntos C en el eje OX tales
+que el area del triangulo de vertices A, B y C es 2",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_3.pdf
+2008,mates_II,modelo_4,A1,"[2,5 puntos] Dada la funcion f : R −→ R definida por f (x) = , determina la
 ex
 ecuacion de la recta tangente a la grafica de f en su punto de inflexion",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
-2008,mates_II,modelo_4,B2,"Sean f : R −→ R y g : R −→ R las funciones definidas mediante
+2008,mates_II,modelo_4,A2,"Sean f : R −→ R y g : R −→ R las funciones definidas mediante
 f (x) = x3 − 4x y g(x) = 3x − 6
 (a) [0,75 puntos] Determina los puntos de corte de las graficas de f y g
 (b) [1,75 puntos] Calcula el area del recinto limitado por dichas graficas",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
-2008,mates_II,modelo_4,B3,"Dado el siguiente sistema de ecuaciones
+2008,mates_II,modelo_4,A3,"Dado el siguiente sistema de ecuaciones
 x + y = 1
 ky + z = 0
 x + (k + 1)y + kz = k + 1 
@@ -73,7 +138,7 @@ x + (k + 1)y + kz = k + 1
 (b) [1,25 puntos] Halla el valor del parametro k para que la solucion del sistema tenga z = 2
  
 x = 0",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
-2008,mates_II,modelo_4,B4,"Considera la recta r definida por
+2008,mates_II,modelo_4,A4,"Considera la recta r definida por
 3y + z = 3
  
 2x − z = 3
@@ -81,26 +146,76 @@ y la recta s definida por
 y = 0
 (a) [1 punto] Estudia la posicion relativa de r y s
 (b) [1,5 puntos] Halla la ecuacion general de un plano que contiene a s y es paralelo a r",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
-2008,mates_II,modelo_5,B1,"Sea f : [0, 2π] −→ R la funcion definida por f (x) = ex(sen x + cos x) 
+2008,mates_II,modelo_4,B1,"Sea la funcion f : [0, 4] −→ R definida por
+ x2 + ax + b si 0 ≤ x < 2
+f (x) =
+c x + 1 si 2 ≤ x ≤ 4
+(a) [2 puntos] Determina a, b y c sabiendo que f es continua en el intervalo cerrado [0, 4], derivable en
+el intervalo abierto (0, 4) y que f (0) = f (4)
+(b) [0,5 puntos] ¿En que punto del intervalo se anula la derivada de la funcion?",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
+2008,mates_II,modelo_4,B2,"[2,5 puntos] Calcula
+¿ 1
+x ln(x + 1) dx
+0
+(ln denota la funcion logaritmo neperiano)",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
+2008,mates_II,modelo_4,B3,"[2,5 puntos] Halla los valores del parametro m que hacen compatible el sistema de
+ecuaciones:
+−x + 2y − 2z = 2
+2x + y + z = m
+x + 3y − z = m2 
+ 
+x = 1",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
+2008,mates_II,modelo_4,B4,"[2,5 puntos] Sea la recta r definida por
+x − y = 0
+y sean los planos π , de ecuacion x + y + z = 0, y π , de ecuacion y + z = 0 Halla la recta contenida en
+1 2
+el plano π , que es paralela al plano π y que corta a la recta r
+1 2",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_4.pdf
+2008,mates_II,modelo_5,A1,"Sea f : [0, 2π] −→ R la funcion definida por f (x) = ex(sen x + cos x) 
 (a) [1,25 puntos] Determina los intervalos de crecimiento y de decrecimiento de f 
 (b) [1,25 puntos] Calcula los puntos de inflexion de la grafica de f",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
-2008,mates_II,modelo_5,B2,"[2,5 puntos] Sean f : R −→ R y g : R −→ R las funciones dadas por
+2008,mates_II,modelo_5,A2,"[2,5 puntos] Sean f : R −→ R y g : R −→ R las funciones dadas por
 f (x) = x2 y g(x) = a (con a > 0)
 Se sabe que el area del recinto limitado por las graficas de las funciones f y g es 4/3 Calcula el valor de
 la constante a
 0 −1 −2",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
-2008,mates_II,modelo_5,B3,"[2,5 puntos] Sea I la matriz identidad de orden 3 y A = −1 0 −2  Calcula, si
+2008,mates_II,modelo_5,A3,"[2,5 puntos] Sea I la matriz identidad de orden 3 y A = −1 0 −2  Calcula, si
 1 1 3
 existe, el valor de k para el cual (A − kI)2 es la matriz nula",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
-2008,mates_II,modelo_5,B4,"Se sabe que los planos de ecuaciones x + 2y + bz = 1, 2x + y + bz = 0,
+2008,mates_II,modelo_5,A4,"Se sabe que los planos de ecuaciones x + 2y + bz = 1, 2x + y + bz = 0,
 3x + 3y − 2z = 1 se cortan en una recta r
 (a) [1,25 puntos] Calcula el valor de b
 (b) [1,25 puntos] Halla unas ecuaciones parametricas de r",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
-2008,mates_II,modelo_6,B1,"Sea f : R −→ R la funcion definida por f (x) = (3x − 2x2) ex 
+2008,mates_II,modelo_5,B1,"Sea f : R −→ R la funcion definida por
+ 
+x |x| si x ≤ 2
+f (x) =
+6 − x si x > 2
+(a) [0,75 puntos] Esboza la grafica de f 
+(b) [1 punto] Estudia la derivabilidad de f 
+(c) [0,75 puntos] Calcula el area comprendida entre la grafica de f y el eje de abscisas",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
+2008,mates_II,modelo_5,B2,"[2,5 puntos] Calcula
+¿ e
+x2 ln(x) dx
+1
+(ln denota la funcion logaritmo neperiano)
+1 1 2 1 0 2",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
+2008,mates_II,modelo_5,B3,"Dadas las matrices A = 1 2 1 y B = 2 0 4 
+1 1 1 −1 1 1
+(a) [1 punto] Calcula, si existen, la matriz inversa de A y la de B
+(b) [1,5 puntos] Resuelve la ecuacion matricial AX + B = A + I, donde I denota la matriz identidad
+de orden 3",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
+2008,mates_II,modelo_5,B4,"[2,5 puntos] Dados los puntos A(2, 1, −1) y B(−2, 3, 1) y la recta r definida por las
+ecuaciones
+ 
+x − y − z = −1
+3x − 2z = −5
+halla las coordenadas de un punto de la recta r que equidiste de los puntos A y B",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_5.pdf
+2008,mates_II,modelo_6,A1,"Sea f : R −→ R la funcion definida por f (x) = (3x − 2x2) ex 
 (a) [1,5 puntos] Determina los intervalos de crecimiento y de decrecimiento de f 
 (b) [1 punto] Calcula los extremos relativos de f (abscisas donde se obtienen y valores que se alcanzan)
  π",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
-2008,mates_II,modelo_6,B2,"Considera las funciones f : 0, −→ R y g : (0, +∞) −→ R definidas por
+2008,mates_II,modelo_6,A2,"Considera las funciones f : 0, −→ R y g : (0, +∞) −→ R definidas por
 2
 sen x
 f (x) = y g(x) = x3 ln x ( ln denota la funcion logaritmo neperiano)
@@ -111,184 +226,457 @@ cos3 x
 (se puede hacer el cambio de variable t = cos x )
 ¿
 (b) [1,25 puntos] Calcula g(x) dx",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
-2008,mates_II,modelo_6,B3,"(a) [1 punto] Determina razonadamente los valores del parametro m para los que el siguiente sistema
+2008,mates_II,modelo_6,A3,"(a) [1 punto] Determina razonadamente los valores del parametro m para los que el siguiente sistema
 de ecuaciones tiene mas de una solucion:
 2x + y + z = mx
 x + 2y + z = my
 x + 2y + 4z = mz 
 (b) [1,5 puntos] Resuelve el sistema anterior para el caso m = 0 y para el caso m = 1",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
-2008,mates_II,modelo_6,B4,"Se considera la recta r definida por mx = y = z + 2, (m = 0),
+2008,mates_II,modelo_6,A4,"Se considera la recta r definida por mx = y = z + 2, (m = 0),
 x − 4 z
 y la recta s definida por = y − 1 =
 4 2
 (a) [1,5 puntos] Halla el valor de m para el que r y s son perpendiculares
 (b) [1 punto] Deduce razonadamente si existe algun valor de m para el que r y s son paralelas",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
+2008,mates_II,modelo_6,B1,"[2,5 puntos] Dada la funcion f definida, para x = 0, por f (x) = determina las
+ex − 1
+asintotas de su grafica
+1",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
+2008,mates_II,modelo_6,B2,"Sea g : R −→ R la funcion definida por g(x) = x3 − x2 + x 
+4
+(a) [0,5 puntos] Esboza la grafica de g
+(b) [0,75 puntos] Determina la ecuacion de la recta tangente a la grafica de g en el punto de abscisa
+x = 2
+(c) [1,25 puntos] Calcula el area del recinto limitado por la grafica de g y el eje de abscisas
+1 3 k",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
+2008,mates_II,modelo_6,B3,"Dada la matriz A = k 1 3 
+1 7 k
+(a) [1,25 puntos] Estudia el rango de A en funcion de los valores del parametro k
+(b) [1,25 puntos] Para k = 0, halla la matriz inversa de A",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
+2008,mates_II,modelo_6,B4,"Considera los puntos A(2, 0, 1), B(−1, 1, 2), C(2, 2, 1) y D(3, 1, 0)
+(a) [1 punto] Calcula la ecuacion del plano π que contiene a los puntos B, C y D
+(b) [1,5 puntos] Halla el punto simetrico de A respecto del plano π",PDF/examenes_mates_II/2008_mates_II/2008_mates_II_modelo_6.pdf
 2009,mates_II,modelo_1,A1,"[2”5 puntos] Sea f : R —R la funcion definida por f(x) = ax? + ba? + cx + d Calcula
 los valores de a, b, c y d sabiendo que f verifica:
+
 = El punto (0,1) es un punto de inflexion de la grafica de f
 = f tiene un minimo local en el punto de abscisa x = 1
+
 "" La recta tangente a la grafica de f en el punto de abscisa y = 2 tiene pendiente 1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
 2009,mates_II,modelo_1,A2,"Considera las funciones f, g : R —R definidas por f(x)= |x|, g(1)=6-x*?
 (a) [1 punto] Esboza el recinto limitado por sus graficas
+
 (b) [15 puntos] Calcula el area de dicho recinto",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
 2009,mates_II,modelo_1,A3,"Tratamos de adivinar, mediante ciertas pistas, los precios de tres productos A, B y C
 = Pista 1: Si compramos una unidad de A, dos de B y una de C gastamos 118 euros
+
 = Pista 2: Si compramos n unidades de A, n +3 de B y tres de C gastamos 390 euros
+
 (a) [1,5 puntos] ¿Hay algun valor de n para el que estas dos pistas sean incompatibles?
+
 (b) [1 punto] Sabiendo que n = 4 y que el producto C' cuesta el triple que el producto A, calcula el
 precio de cada producto
-lI w
-T+Y
-Ejjeercricciio c4i-o onsiConsdid era el1 punttoo A(A1(,1-,——22,, 1 1) y la rectar definii da por las ecuaciio nes (| Ir +y+z
-| <=
+
+Il
+w
+
+T+Y",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
+2009,mates_II,modelo_1,A4,"Consid 1 to A(1,-—2,1 i i
+jercicio onsidera el punto A(1,—2, 1) y la recta r definida por las ecuaciones (| Ir +y+z
+
+|
+=<
+
 (a) [1 punto] Halla la ecuacion del plano perpendicular a r que pasa por A
+
 (b) [1?5 puntos] Calcula la distancia del punto A a la recta r",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
+2009,mates_II,modelo_1,B1,"[25 puntos] Se divide un segmento de longitud L = 20 cm en dos trozos Con uno de los
+trozos se forma un cuadrado y con el otro un rectangulo en el que la base es el doble de la altura Calcula
+la longitud de cada uno de los trozos para que la suma de las areas del cuadrado y del rectangulo sea
+minima",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
+2009,mates_II,modelo_1,B2,"La recta tangente a la grafica de la funcion f : R—>R, definida por f(x) =ma?+nzx-—3,
+en el punto (1, —6), es paralela a la recta de ecuacion y = —z
+
+(a) [125 puntos] Determina las constantes m y n Halla la ecuacion de dicha recta tangente
+
+(b) [125 puntos] Calcula el area del recinto limitado por la grafica de la funcion, la recta tangente
+anterior y el eje de ordenadas",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
+2009,mates_II,modelo_1,B3,"Sean A, B, C y X matrices cualesquiera que verifican AXB =C
+
+(a) [1 punto] Si las matrices son cuadradas de orden 3, y se sabe que el determinante de A es 3, el de
+B es -1 y el de C es 6, calcula el determinante de las matrices X y 2X
+
+(b) [15 puntos] siA=(; E )a=(; 3)ro=(; 2) calcula la matriz X",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
+2009,mates_II,modelo_1,B4,"[2,5 puntos] Considera la recta r definida por
+
+7) = -—1
+oe = 2
+y la recta s definida por
+TT = 4+3A
+y= 3-A
+z = 544
+
+Halla la ecuacion del plano que contiene a 7 y es paralelo a s",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_1.pdf
 2009,mates_II,modelo_2,A1,"[2,5 puntos] Se considera la funcion f : [1, +00) —>R definida por
+
 Hu) =Vv22*—zx+xw
+
 Determina la asintota de la grafica de f
+
 1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
 2009,mates_II,modelo_2,A2,"La curva y = ¿e divide al rectangulo de vertices A = (0,0), B = (2,0), C = (2,1) y
 D = (0, 1) en dos recintos
+
 (a) [075 puntos] Dibuja dichos recintos
 (b) [1”75 puntos] Halla el area de cada uno de ellos",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
 2009,mates_II,modelo_2,A3,"(a) [175 puntos] Discute segun los valores del parametro A el siguiente sistema
+
 3 + Ay = 0
 z + Az = A
 TH Yy+3z= 1
+
 (b) [075 puntos] Resuelvelo para A= 0",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
 2009,mates_II,modelo_2,A4,"Considera el punto P(1,0, 0), la recta r definida por z—3= 7 = me y la recta s
-definida por (x, y, z) = (1,1, 0) + A(-1,2,0) 
+
+definida por (x, y, z) = (1,1, 0) + A(-1,2, 0)
+
 (a) [125 puntos] Estudia la posicion relativa de r y s
+
 (b) [125 puntos] Halla la ecuacion del plano que pasando por P es paralelo a r y s",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
+2009,mates_II,modelo_2,B1,"[2,5 puntos] De entre todos los rectangulos cuya area mide 16 cm?, determina las dimen-
+siones del que tiene diagonal de menor longitud",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
+2009,mates_II,modelo_2,B2,"[2,5 puntos] Sea f la funcion definida por
+
+T
+==
+
+Halla la primitiva F' de f que cumple F(0) = 3 (Sugerencia: utiliza el cambio de variable t = za),",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
+2009,mates_II,modelo_2,B3,"[25 puntos] Sean las matrices
+
+1-2 1 2 1
+A=| -2 -1 1 m3) y C=l 1-2
+1 0-1 0 3
+
+Determina la matriz X que verifica AX — B?=2C (B* es la matriz traspuesta de B)",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
+2009,mates_II,modelo_2,B4,"Considera la recta r definida por
+
+r—y+3 = 0
+r+y-z-1 = 0
+y la recta s definida por
+2y +1 = 0
+2243 = 0
+
+(a) [1*5 puntos] Determina la ecuacion del plano que contiene a r y es paralelo a s
+
+(b) [1 punto] ¿Existe algun plano que contenga a r y sea perpendicular a 5? Razona la respuesta",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_2.pdf
 2009,mates_II,modelo_3,A1,"[25 puntos] Calcula el siguiente limite (In denota logaritmo neperiano),
 1% 1 2
 im l === =—
 2>1AUn(2) 221",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
 2009,mates_II,modelo_3,A2,"Sea f : R —R la funcion definida por f(x) = x|x — 1|
+
 (a) [0*5 puntos] Esboza la grafica de f
+
 (b) [075 puntos] Comprueba que la recta de ecuacion y = z es la recta tangente a la grafica de f en
 el punto de abscisa x = 0
+
 (c) [1725 puntos] Calcula el area del recinto limitado por la grafica de f y la de dicha tangente",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
 2009,mates_II,modelo_3,A3,"Sean F,, Fa, F3 las filas primera, segunda y tercera, respectivamente, de una matriz B de
 orden 3, cuyo determinante vale -2 Calcula, indicando las propiedades que utilices:
+
 (a) [0,5 puntos] El determinante de B”!
 (b) [05 puntos] El determinante de (B*)* (B* es la matriz traspuesta de B)
 (c) [05 puntos] El determinante de 2B
+
 (d) [1 punto] El determinante de una matriz cuadrada cuyas filas primera, segunda y tercera son,
 respectivamente, 5F, — F3, 3F3, Fa
+
 xr = 1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
 2009,mates_II,modelo_3,A4,"[25 puntos] Se considera la recta r definida por 4 y = 1 y la recta s definida
 z = A-2
 T= p
 porx+ y = p-1 Halla la ecuacion de la recta perpendicular comun a r y s
+
+!l
+
 Z —1
-l!",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
+
+y
+|",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
+2009,mates_II,modelo_3,B1,"Sea f : R — R la funcion definida por
+1
+-1
+Ha)=3 *
+
+a? —3x—1 si z>0
+
+(a) [075 puntos] Estudia su continuidad y derivabilidad
+(b) [125 puntos] Determina sus asintotas y sus extremos relativos
+
+(c) [05 puntos] Esboza la grafica de f",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
+2009,mates_II,modelo_3,B2,"Considera la curva de ecuacion y = 1? — 3x
+(a) [05 puntos] Halla la ecuacion de la recta tangente a la curva en el punto de abscisa a =—1
+
+(b) [2 puntos] Calcula el area del recinto limitado por la curva dada y la recta y = 2",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
+2009,mates_II,modelo_3,B3,"[25 puntos] Una empresa envasadora ha comprado un total de 1500 cajas de pescado en
+tres mercados diferentes, a un precio por caja de 30, 20 y 40 euros respectivamente El coste total de la
+operacion ha sido de 40500 euros Calcula cuanto ha pagado la empresa en cada mercado, sabiendo que
+en el primero de ellos se ha comprado el 30% de las cajas
+
+T+y =
+
+2
+y+z =0 y la recta s que pasa por los puntos",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
+2009,mates_II,modelo_3,B4,"Considera la recta r definida por [
+A(2,1,0) y B(1,0,—1)
+(a) [1 punto] Estudia la posicion relativa de ambas rectas
+
+(b) [175 puntos] Determina un punto C de la recta r tal que los segmentos CA y CB sean perpendi-
+culares",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_3.pdf
 2009,mates_II,modelo_4,A1,"Sea f : R—>R la funcion definida por f(x) = 2?lx — 3]
+
 (a) [1 punto] Estudia la continuidad y derivabilidad de f
+
 (b) [15 puntos] Estudia el crecimiento y decrecimiento de f Calcula sus extremos relativos (abscisas
 donde se obtienen y valores que se alcanzan)",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
 2009,mates_II,modelo_4,A2,"Sea f : (0, +00) —>R la funcion definida por f(x) = 14+1n(x), siendo In la funcion logaritmo
 neperiano
+
 1
 (a) [1 punto] Comprueba que la recta de ecuacion y=1+ ¿a es la recta tangente a la grafica de f
 en el punto de abscisa x = e
+
 (b) [15 puntos] Calcula el area del recinto limitado por la grafica de f, el eje de abscisas y la recta
 tangente del apartado (a)",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
 2009,mates_II,modelo_4,A3,"Dadas las matrices A = ( : A ) y B= ( a > )
+
 (a) [1 punto] Calcula, si existe, la matriz inversa de 4
+
 (b) [1*5 puntos] Calcula las matrices X e Y que satisfacen las ecuaciones matriciales XA = A+2B
 y AY =A+2B
-z—2y-1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
-2009,mates_II,modelo_4,A4,"Considera el punto P(1, 0, —2), la recta r definida por ( 0 y el plano r
-y+2-2 0
+
+z—2y-1
+
+0 y el plano r
+y+2-2 0",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
+2009,mates_II,modelo_4,A4,"Considera el punto P(1, 0, —2), la recta r definida por (
 de ecuacion 22 + y + 32 —1=0
+
 (a) [125 puntos] Halla la ecuacion del plano que pasa por P, es paralelo a r y es perpendicular a rr
+
 (b) [125 puntos] Halla la ecuacion de la recta que pasa por P, corta a r y es paralela a Tr",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
+2009,mates_II,modelo_4,B1,"Sea f : (0, +00) >R la funcion dada por f(x) = (
+
+a six=1
+(a) [1”25 puntos] Sabiendo que f es continua, calcula a (ln denota el logaritmo neperiano)
+
+(b) [1725 puntos] Estudia la existencia de asintota horizontal para la grafica de esta funcion En caso
+de que exista, determina su ecuacion",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
+2009,mates_II,modelo_4,B2,"Se consideran las funciones f : [0, +00) —> R y 9: R —=R definidas por
+
+10) =V35, 90) =30
+
+(a) [05 puntos] Haz un esbozo de sus graficas
+
+(b) [2 puntos] Calcula el area del recinto limitado por las graficas de ambas funciones",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
+2009,mates_II,modelo_4,B3,"Dado el sistema de ecuaciones lineales
+
+c+ My+z=-
+O
+AC + y+_2
+
+SS
+
+(a) [175 puntos] Discutelo segun los valores del parametro A
+
+(b) [075 puntos] Resuelvelo en el caso A = 1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
+2009,mates_II,modelo_4,B4,"Considera el plano 7 de ecuacion 32 -—2y-—22=""7 y la recta r definida por
+
+-2 y+1_ 2-2
+2 1 2
+
+(a) [1?”25 puntos] Determina la ecuacion del plano paralelo a r que contiene a r
+
+(b) [1*25 puntos] Halla la ecuacion del plano ortogonal a r que contiene a r",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_4.pdf
 2009,mates_II,modelo_5,A1,"[2”5 puntos] Se sabe que la funcion f : R —R definida como
+
 Ha) = a? + ba + 1 si <l
 A ax? —5x+2%a si >l1
+
 es derivable Determina los valores de a y b",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
 2009,mates_II,modelo_5,A2,"(a) [125 puntos] Calcula / xsenadz
+
 (b) [125 puntos] Sean las funciones f, yg : R —R, definidas por
 f0)=-2+1, g(0)=0-1
+
 Calcula el area del recinto limitado por sus graficas",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
 2009,mates_II,modelo_5,A3,"(a) [125 puntos] Resuelve el sistema de ecuaciones
-ol 83
-8
+
+lo
+8 38
 ++
-)05
-e«
-a<
-++ N
-O
-MN
-N
-om ON
+50)
+<a «e
+++
+O N
+N NM
+mo
+NO
+
 (b) [125 puntos] Calcula A sabiendo que el siguiente sistema tiene alguna solucion comun con el del
 apartado (a)
+
 LIFy+ zz 1
 FE y+3=- 1
 +2 +4Ad=-—3",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
 2009,mates_II,modelo_5,A4,"[2,5 puntos] Halla la ecuacion de la recta que pasa por el punto A(1,1,—1), es paralela
 al plano de ecuacion z—y+z2=l y corta al eje Z",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
+2009,mates_II,modelo_5,B1,"[2,5 puntos] Se sabe que la funcion f : R —R definida por
+
+f(c) =a0* +b2* + cx+d
+
+tiene extremos relativos en (0,0) y en (2,2) Calcula a, b, c y d",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
+2009,mates_II,modelo_5,B2,"Las dos graficas del dibujo corresponden a la funcion
+f : (0, +00) —R definida por ]
+
+fa) =2+2In(2)
+
+y a la de su derivada f' : (0,+00) > R (In denota logaritmo 7 (b)
+neperiano) / $ ——
+
+(a) [05 puntos] Indica, razonando la respuesta, cual es la grafica
+de f y cual la de f”
+
+(b) [2 puntos] Calcula el area de la region sombreada
+
+2-2 1 zx",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
+2009,mates_II,modelo_5,B3,"Considera las matrices A = 2 1 -2 y X=| y
+1-2 2 2
+
+(a) [1 punto] Calcula, si existe, A7!
+
+(b) [15 puntos] Resuelve el sistema AX = 3X e interpreta geometricamente el conjunto de sus solu-
+ciones
+
+34+2y = 0",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
+2009,mates_II,modelo_5,B4,"Sea la recta r definida por [ Bu+z = 0
+
+(a) [1 punto] Determina la ecuacion del plano perpendicular a r que pasa por el punto P(1, 1, 1)
+
+(b) [1?5 puntos] Halla los puntos de r cuya distancia al origen es de 4 unidades
+
+Universidades Publicas
+
+de Andalucia CURSO 2008-2009",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_5.pdf
 2009,mates_II,modelo_6,A1,"Sea f : R—R la funcion definida por f(2) =x+e”*
+
 (a) [075 puntos] Determina los intervalos de crecimiento y de decrecimiento de f, asi como los extremos
 relativos o locales de f
+
 (b) [05 puntos] Determina los intervalos de concavidad y de convexidad de f
 (c) [075 puntos] Determina las asintotas de la grafica de f
 (d) [0*5 puntos] Esboza la grafica de f",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
 2009,mates_II,modelo_6,A2,"Sean f: R —R y g: R—R las funciones definidas por
 fu)=x""+ lol, g(a)=2
 (a) [1 punto] Determina los puntos de corte de las graficas de f y g Esboza dichas graficas
+
 (b) [15 puntos] Calcula el area del recinto limitado por dichas graficas
+
 3 1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
-2009,mates_II,modelo_6,A3,"Se consideran las matrices A = ( 9-1 ) y B=A-—kI, donde k es una constante
+2009,mates_II,modelo_6,A3,"Se consideran las matrices A = ( 9-1
+
+) y B=A-—kI, donde k es una constante
+
 e I es la matriz identidad de orden 2
 (a) [075 puntos] Determina los valores de k para los que B no tiene inversa
 (b) [05 puntos] Calcula B7! para k =-—1
+
 (c) [125 puntos] Determina las constantes a: y (8 para las que se cumple 42 + 04 = BI",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
 2009,mates_II,modelo_6,A4,"Sean la recta r definida por ( ' Ñ '
--
-3
-2
-Y la recta s defini
 
-da por ( 2
-i
--2 Il E
-N
+Il
+NE
+
+-2  i
+3 Y la recta s definida por ( 2-2
+
 (a) [1 punto] Estudia la posicion relativa de r y s
+
 (b) [15 puntos] Halla la ecuacion del plano que contiene a s y es paralelo a r",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
-2010,mates_II,modelo_1,B1,"[2,5 puntos] Entre todos los triangulos rectangulos de 5 metros de hipotenusa, determina
+2009,mates_II,modelo_6,B1,"[25 puntos] De todos los triangulos cuya base y altura suman 20 cm ¿que base tiene el
+de area maxima?",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
+2009,mates_II,modelo_6,B2,"[2?5 puntos] Calcula un numero positivo a, menor que 4, para que el recinto limitado por
+ , 28
+2 y las dos rectas de ecuaciones y =4 e y=a, tenga un area de 3
+
+la parabola de ecuacion y = x
+unidades cuadradas",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
+2009,mates_II,modelo_6,B3,"Sea el sistema de ecuaciones
+
+TF y = m+l
+ztT+Amy+z=1
+ma + y == 2 = mM
+
+(a) [1?5 puntos] Determina los valores de m para los que el sistema es compatible
+
+(b) [1 punto] Resuelve el sistema en el caso m =—1
+
+c+y+2z = 1",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
+2009,mates_II,modelo_6,B4,"Sea el punto P(2,3—1) y 1 1
+jercicio ea el punto P(2, ) y la recta r definida por | 2—2%y-de = 1
+
+(a) [125 puntos] Halla la ecuacion del plano que pasa por P y contiene a r
+
+(b) [1725 puntos] Halla el punto de r que esta mas cerca de P",PDF/examenes_mates_II/2009_mates_II/2009_mates_II_modelo_6.pdf
+2010,mates_II,modelo_1,A1,"[2,5 puntos] Entre todos los triangulos rectangulos de 5 metros de hipotenusa, determina
 los catetos del de area maxima",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
-2010,mates_II,modelo_1,B2,"[2,5 puntos] Sea f : (−2, +∞) → R la funcion definida por f (x) = ln(x + 2) Halla una
+2010,mates_II,modelo_1,A2,"[2,5 puntos] Sea f : (−2, +∞) → R la funcion definida por f (x) = ln(x + 2) Halla una
 primitiva F de f que verifique F (0) = 0 (ln denota el logaritmo neperiano)",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
-2010,mates_II,modelo_1,B3,"Considera el sistema
+2010,mates_II,modelo_1,A3,"Considera el sistema
 i
 3x − 2y + z = 5
 2x − 3y + z = −4
 (a) [1,5 puntos] Calcula razonadamente un valor de λ para que el sistema resultante al añadirle la
 ecuacion x + y + λz = 9 sea compatible indeterminado
 (b) [1 punto] ¿Existe algun valor de λ para el cual el sistema resultante no tiene solucion?",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
-2010,mates_II,modelo_1,B4,"Considera los puntos A(1, 0, 2), B(−1, 2, 4) y la recta r definida por
+2010,mates_II,modelo_1,A4,"Considera los puntos A(1, 0, 2), B(−1, 2, 4) y la recta r definida por
 x + 2 z − 1
 = y − 1 =
 2 3
 (a) [1,5 puntos] Determina la ecuacion del plano formado por los puntos que equidistan de A y de B
 (b) [1 punto] Halla la ecuacion del plano paralelo a r y que contiene los puntos A y B",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
-2010,mates_II,modelo_2,B1,"Sea f la funcion definida como f (x) = para x ≠ a
+2010,mates_II,modelo_1,B1,"Sea f : (0, +∞) → R la funcion definida por f (x) = ln(x2 + 3x), donde ln denota el
+logaritmo neperiano
+(a) [1,5 puntos] Determina, si existen, los puntos de la grafica de f en los que la recta tangente a la
+grafica es paralela a la recta de ecuacion x − 2y + 1 = 0
+(b) [1 punto] Halla la ecuacion de la recta tangente y de la recta normal a la grafica de f en el punto
+de abscisa x = 3",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
+2010,mates_II,modelo_1,B2,"[2,5 puntos] Calcula el valor de a > 0 sabiendo que el area del recinto comprendido entre
+la parabola y = x2 + ax y la recta y + x = 0 vale 36 unidades cuadradas",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
+2010,mates_II,modelo_1,B3,"Sean las matrices
+1 2 3 −2
+A = α 1 3 y B = 3 
+0 2 α 4
+(a) [0,5 puntos] Determina los valores de α para los que A tiene inversa
+(b) [1,25 puntos] Calcula la inversa de A para α = 1
+(c) [0,75 puntos] Resuelve, para α = 1, el sistema de ecuaciones AX = B",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
+2010,mates_II,modelo_1,B4,"Considera los puntos A(1, 1, 1), B(0, −2, 2), C(−1, 0, 2) y D(2, −1, 2)
+(a) [1 punto] Calcula el volumen del tetraedro de vertices A, B, C y D
+(b) [1,5 puntos] Determina la ecuacion de la recta que pasa por D y es perpendicular al plano que
+contiene a los puntos A, B y C",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_1.pdf
+2010,mates_II,modelo_2,A1,"Sea f la funcion definida como f (x) = para x ≠ a
 a − x
 (a) [1,5 puntos] Calcula a y b para que la grafica de f pase por el punto (2, 3) y tenga una asintota
 oblicua con pendiente −4
 (b) [1 punto] Para el caso a = 2, b = 3, obten la ecuacion de la recta tangente a la grafica de f en el
 punto de abscisa x = 1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
-2010,mates_II,modelo_2,B2,"[2,5 puntos] Calcula
+2010,mates_II,modelo_2,A2,"[2,5 puntos] Calcula
 Z π2 √
 sen( x)dx
 0
 √
 Sugerencia: Efectua el cambio x = t",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
-2010,mates_II,modelo_2,B3,"Sean las matrices
+2010,mates_II,modelo_2,A3,"Sean las matrices
 1 0 −1 1 0 
 5 −3 4
 A = 0 m 3 , B = 3 2 y C =
@@ -297,7 +685,7 @@ A = 0 m 3 , B = 3 2 y C =
 (a) [0,5 puntos] Indica los valores de m para los que A es invertible
 (b) [2 puntos] Resuelve la ecuacion matricial XA − Bt = C para m = 0 (Bt es la matriz traspuesta
 de B)",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
-2010,mates_II,modelo_2,B4,"Considera las rectas r y s de ecuaciones
+2010,mates_II,modelo_2,A4,"Considera las rectas r y s de ecuaciones
  
 x − 2y = −1
 x − 1 = y = 1 − z y
@@ -305,7 +693,31 @@ y + z = 1
 (a) [0,75 puntos] Determina su punto de corte
 (b) [1 punto] Halla el angulo que forman r y s
 (c) [0,75 puntos] Determina la ecuacion del plano que contiene a r y s",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
-2010,mates_II,modelo_3,B1,"[2,5 puntos] Sea la funcion f : R → R dada por
+2010,mates_II,modelo_2,B1,"[2,5 puntos] Calcula
+ex − esen x
+lim
+x→0 x2
+4",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
+2010,mates_II,modelo_2,B2,"Considera la funcion f dada por f (x) = 5−x y la funcion g definida como g(x) =
+x
+para x ≠ 0
+(a) [1 punto] Esboza el recinto limitado por las graficas de f y g indicando sus puntos de corte
+(b) [1,5 puntos] Calcula el area de dicho recinto",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
+2010,mates_II,modelo_2,B3,"Sea el siguiente sistema de ecuaciones
+λx + y + z = λ + 2
+2x − λy + z = 2
+x − y + λz = λ 
+(a) [1,75 puntos] Discutelo segun los valores de λ ¿Tiene siempre solucion?
+(b) [0,75 puntos] Resuelve el sistema para λ = −1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
+2010,mates_II,modelo_2,B4,"Los puntos P (2, 0, 0) y Q(−1, 12, 4) son dos vertices de un triangulo El tercer vertice S
+pertenece a la recta r de ecuacion
+ 
+4x + 3z = 33
+y = 0
+(a) [1,5 puntos] Calcula las coordenadas del punto S sabiendo que r es perpendicular a la recta que
+pasa por P y S
+(b) [1 punto] Comprueba si el triangulo es rectangulo",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_2.pdf
+2010,mates_II,modelo_3,A1,"[2,5 puntos] Sea la funcion f : R → R dada por
 ex(x2 + ax) si x ≤ 0
 f (x) =
 b x2 + c
@@ -314,10 +726,10 @@ x + 1
 Calcula las constantes a, b y c sabiendo que f es derivable y que la recta tangente a la grafica de f en el
 punto de abscisa x = 1 tiene pendiente 3
 3",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
-2010,mates_II,modelo_3,B2,"[2,5 puntos] Dada la funcion f definida por f (x) = para x ≠ 1 y x ≠ 4
+2010,mates_II,modelo_3,A2,"[2,5 puntos] Dada la funcion f definida por f (x) = para x ≠ 1 y x ≠ 4
 x2 − 5x + 4
 Calcula el area del recinto limitado por la grafica de f , el eje de abscisas, y las rectas x = 2, x = 3",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
-2010,mates_II,modelo_3,B3,"Considera las siguientes matrices
+2010,mates_II,modelo_3,A3,"Considera las siguientes matrices
  
 −1 2 −3 0
 A = y B =
@@ -325,113 +737,252 @@ A = y B =
 (a) [0,75 puntos] Calcula A−1
 (b) [1,75 puntos] Resuelve la ecuacion matricial AXAt − B = 2I, donde I es la matriz identidad de
 orden 2 y At es la matriz traspuesta de A",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
-2010,mates_II,modelo_3,B4,"Considera los puntos A(1, 2, 1) y B(−1, 0, 3)
+2010,mates_II,modelo_3,A4,"Considera los puntos A(1, 2, 1) y B(−1, 0, 3)
 (a) [1,25 puntos] Calcula las coordenadas de los puntos que dividen el segmento AB en tres partes
 iguales
 (b) [1,25 puntos] Halla la ecuacion del plano perpendicular al segmento AB y que pasa por A",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
-2010,mates_II,modelo_4,B1,"[2,5 puntos] La hipotenusa de un triangulo rectangulo mide 90 cm Si se hace girar
+2010,mates_II,modelo_3,B1,"[2,5 puntos] Sea f : R → R la funcion definida como f (x) = (x + 1) 3 3 − x Halla las
+ecuaciones de la recta tangente y de la recta normal a la grafica de f en el punto de abscisa x = −5 y
+en el punto de abscisa x = 2",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
+2010,mates_II,modelo_3,B2,"Considera la funcion f : R → R definida por f (x) = x|2 − x|
+(a) [1 punto] Esboza su grafica
+(b) [1,5 puntos] Calcula el area del recinto limitado por la grafica de f , el eje de abscisas y la recta
+de ecuacion x = 3",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
+2010,mates_II,modelo_3,B3,"[2,5 puntos] Obten un vector no nulo v = (a, b, c), de manera que las matrices siguientes
+tengan simultaneamente rango 2
+1 1 a 2 0 a
+A = 1 0 b B = 0 −1 b 
+1 1 c 3 1 c",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
+2010,mates_II,modelo_3,B4,"Considera el plano π definido por 2x − y + nz = 0 y la recta r dada por
+x − 1 y z − 1
+= =
+m 4 2
+con m ≠ 0
+(a) [1,25 puntos] Calcula m y n para que la recta r sea perpendicular al plano π
+(b) [1,25 puntos] Calcula m y n para que la recta r este contenida en el plano π",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_3.pdf
+2010,mates_II,modelo_4,A1,"[2,5 puntos] La hipotenusa de un triangulo rectangulo mide 90 cm Si se hace girar
 alrededor de uno de sus catetos, el triangulo engendra un cono ¿Que medidas han de tener los catetos
 del triangulo para que el volumen del cono engendrado sea maximo? (Recuerda que el volumen del cono
 1
 es: V = πr2h)
 3",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
-2010,mates_II,modelo_4,B2,"Considera las funciones f, g : R → R definidas por f (x) = 2 − x2 y g(x) = |x|
+2010,mates_II,modelo_4,A2,"Considera las funciones f, g : R → R definidas por f (x) = 2 − x2 y g(x) = |x|
 (a) [1 punto] Esboza sus graficas en unos mismos ejes coordenados
 (b) [1,5 puntos] Calcula el area del recinto limitado por las graficas de f y g",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
-2010,mates_II,modelo_4,B3,"Sea la matriz
+2010,mates_II,modelo_4,A3,"Sea la matriz
 5 −4 2
 A = 2 −1 1 
 −4 4 −1
 (a) [1,25 puntos] Comprueba que se verifica 2A − A2 = I
 (b) [1,25 puntos] Calcula A−1 (Sugerencia: Puedes usar la igualdad del apartado (a))",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
-2010,mates_II,modelo_4,B4,"[2,5 puntos] Calcula el area del triangulo cuyos vertices son los puntos de interseccion
+2010,mates_II,modelo_4,A4,"[2,5 puntos] Calcula el area del triangulo cuyos vertices son los puntos de interseccion
 del plano 6x + 3y + 2z = 6 con los ejes de coordenadas",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
-2010,mates_II,modelo_5,B1,"[2,5 puntos] Una hoja de papel tiene que contener 18 cm2 de texto Los margenes superior
+2010,mates_II,modelo_4,B1,"Sea f la funcion definida como f (x) = para x ≠ ±1
+x2 − 1
+(a) [1 punto] Estudia y halla las asintotas de la grafica de f 
+(b) [0,75 puntos] Determina los intervalos de crecimiento y de decrecimiento de f 
+(c) [0,75 puntos] Esboza la grafica de f",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
+2010,mates_II,modelo_4,B2,"Dada la funcion f : (0, +∞) → R definida por f (x) = ln x, donde ln es la funcion logaritmo
+neperiano, se pide:
+(a) [0,75 puntos] Comprueba que la recta de ecuacion y = −ex + 1 + e2 es la recta normal a la
+grafica de f en el punto de abscisa x = e
+(b) [1,75 puntos] Calcula el area de la region limitada por la grafica de f , el eje de abscisas y la recta
+normal del apartado (a)",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
+2010,mates_II,modelo_4,B3,"Considera el siguiente sistema de ecuaciones
+(m + 2)x − y − z = 1
+−x − y + z = −1
+x + my − z = m 
+(a) [1,75 puntos] Discutelo segun los valores de m
+(b) [0,75 puntos] Resuelvelo para el caso m = 1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
+2010,mates_II,modelo_4,B4,"Sean los puntos A(1, 1, 1), B(−1, 2, 0), C(2, 1, 2) y D(t, −2, 2)
+(a) [1,25 puntos] Determina el valor de t para que A, B, C y D esten en el mismo plano
+(b) [1,25 puntos] Halla la ecuacion de un plano perpendicular al segmento determinado por A y B,
+que contenga al punto C",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_4.pdf
+2010,mates_II,modelo_5,A1,"[2,5 puntos] Una hoja de papel tiene que contener 18 cm2 de texto Los margenes superior
 e inferior han de tener 2 cm cada uno y los laterales 1 cm Calcula las dimensiones de la hoja para que
 el gasto de papel sea minimo
 Z
 5",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
-2010,mates_II,modelo_5,B2,"Sea I = √ dx
+2010,mates_II,modelo_5,A2,"Sea I = √ dx
 1 + e−x
 (a) [1 punto] Expresa I haciendo el cambio de variable t2 = e−x
 (b) [1,5 puntos] Determina I",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
-2010,mates_II,modelo_5,B3,"(a) [1,75 puntos] Discute, segun los valores del parametro λ, el siguiente sistema de ecuaciones
+2010,mates_II,modelo_5,A3,"(a) [1,75 puntos] Discute, segun los valores del parametro λ, el siguiente sistema de ecuaciones
 −x + λy + z = λ
 λx + 2y + (λ + 2)z = 4
 x + 3y + 2z = 6 − λ 
 (b) [0,75 puntos] Resuelve el sistema anterior para λ = 0",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
-2010,mates_II,modelo_5,B4,"[2,5 puntos] Halla la ecuacion del plano que es paralelo a la recta r de ecuaciones
+2010,mates_II,modelo_5,A4,"[2,5 puntos] Halla la ecuacion del plano que es paralelo a la recta r de ecuaciones
  x − 2y + 11 = 0 x = 1 − 5λ
 y contiene a la recta s definida por y = −2 + 3λ
 2y + z − 19 = 0
  z = 2 + 2λ",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
-2010,mates_II,modelo_6,B1,"[2,5 puntos] Dada la funcion f : R → R definida como f (x) = a sen(x) + bx2 + cx + d,
+2010,mates_II,modelo_5,B1,"Considera la funcion f : [0, 4] → R definida por:
+ x2 + ax + b si 0 ≤ x ≤ 2
+f (x) =
+cx si 2 < x ≤ 4
+(a) [1,75 puntos] Sabiendo que f es derivable en todo el dominio y que verifica f (0) = f (4), determina
+los valores de a, b y c
+(b) [0,75 puntos] Para a = −3, b = 4 y c = 1 halla los extremos absolutos de f (abscisas donde se
+obtienen y valores que se alcanzan)",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
+2010,mates_II,modelo_5,B2,"Considera la funcion f : R → R dada por f (x) = x2 + 4
+(a) [0,75 puntos] Halla la ecuacion de la recta tangente a la grafica de f en el punto de abscisa x = 1
+(b) [1,75 puntos] Esboza el recinto limitado por la grafica de f , el eje de ordenadas y la recta de
+ecuacion y = 2x + 3 Calcula su area",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
+2010,mates_II,modelo_5,B3,"[2,5 puntos] Sean las matrices
+ 1 0 0 
+1 0 3 1 2
+A = , B = 0 −1 −1 y C =
+−1 1 0 1 −2
+0 1 2
+Calcula la matriz X que cumpla la ecuacion AXB = C",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
+2010,mates_II,modelo_5,B4,"Considera los planos π , π y π dados respectivamente por las ecuaciones
+1 2 3
+x + y = 1, ay + z = 0 y x + (1 + a)y + az = a + 1
+(a) [1,5 puntos] ¿Cuanto ha de valer a para que no tengan ningun punto en comun?
+(b) [1 punto] Para a = 0, determina la posicion relativa de los planos",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_5.pdf
+2010,mates_II,modelo_6,A1,"[2,5 puntos] Dada la funcion f : R → R definida como f (x) = a sen(x) + bx2 + cx + d,
 determina los valores de las constantes a, b, c y d sabiendo que la grafica de f tiene tangente horizontal
 en el punto (0, 4) y que la segunda derivada de f es f 00(x) = 3 sen(x) − 10
 1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
-2010,mates_II,modelo_6,B2,"[2,5 puntos] Sea la funcion f dada por f (x) = para x ≠ −1 y x ≠ 0
+2010,mates_II,modelo_6,A2,"[2,5 puntos] Sea la funcion f dada por f (x) = para x ≠ −1 y x ≠ 0
 x2 + x
 Determina la primitiva F de f tal que F (1) = 1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
-2010,mates_II,modelo_6,B3,"Considera el sistema de ecuaciones
+2010,mates_II,modelo_6,A3,"Considera el sistema de ecuaciones
 λx + 2y + 6z = 0
 2x + λy + 4z = 2
 2x + λy + 6z = λ − 2 
 (a) [1,75 puntos] Discutelo segun los valores del parametro λ
 (b) [0,75 puntos] Resuelvelo para λ = 2",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
-2010,mates_II,modelo_6,B4,"[2,5 puntos] Halla el punto simetrico de P (1, 1, 1) respecto de la recta r de ecuacion
+2010,mates_II,modelo_6,A4,"[2,5 puntos] Halla el punto simetrico de P (1, 1, 1) respecto de la recta r de ecuacion
 x − 1 y z + 1
 = =
 2 3 −1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
-2011,mates_II,modelo_1,B1,"[2,5 puntos] Se desea construir un deposito cilindrico cerrado de area total igual a 54 m2
+2010,mates_II,modelo_6,B1,"[2,5 puntos] Considera la funcion f : R → R definida por
+e−x si x ≤ 0
+f (x) = 1 − x2 si 0 < x < 1
+ 2
+ si 1 ≤ x
+x + 1
+Estudia su continuidad y derivabilidad Determina la funcion derivada de f 
+1",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
+2010,mates_II,modelo_6,B2,"Sean f, g : R → R las funciones definidas por f (x) = x2 − 2x + 3 y g(x) = x2 + 1
+2
+(a) [1 punto] Esboza las graficas de f y g, y halla su punto de corte
+(b) [1,5 puntos] Calcula el area del recinto limitado por las graficas de ambas funciones y el eje de
+ordenadas
+ 
+a b",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
+2010,mates_II,modelo_6,B3,"De la matriz A = se sabe que det(A) = 4 Se pide:
+c d
+ 
+2b 2a
+(a) [1,25 puntos] Halla det(−3At) y det  Indica las propiedades que utilizas
+−3d −3c
+(At es la matriz traspuesta de A)
+(b) [0,75 puntos] Calcula det(A−1At)
+(c) [0,5 puntos] Si B es una matriz cuadrada tal que  = I, siendo I la matriz identidad, halla det(B)",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
+2010,mates_II,modelo_6,B4,"Sean los puntos A(2, λ, λ), B(−λ, 2, 0) y C(0, λ, λ − 1)
+(a) [1 punto] ¿Existe algun valor de λ ∈ R para el que los puntos A, B y C esten alineados? Justifica
+la respuesta
+(b) [1,5 puntos] Para λ = 1 halla la ecuacion del plano que contiene al triangulo de vertices A, B y C
+Calcula la distancia del origen de coordenadas a dicho plano",PDF/examenes_mates_II/2010_mates_II/2010_mates_II_modelo_6.pdf
+2011,mates_II,modelo_1,A1,"[2,5 puntos] Se desea construir un deposito cilindrico cerrado de area total igual a 54 m2
 Determina el radio de la base y la altura del cilindro para que este tenga volumen maximo",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
-2011,mates_II,modelo_1,B2,"Sea f : (−1, +∞) → R la funcion definida por f (x) = ln(x + 1), donde ln denota la
+2011,mates_II,modelo_1,A2,"Sea f : (−1, +∞) → R la funcion definida por f (x) = ln(x + 1), donde ln denota la
 funcion logaritmo neperiano
 (a) [0,75 puntos] Esboza el recinto limitado por la grafica de f , el eje OY y la recta y = 1 Calcula
 los puntos de corte de las graficas
 (b) [1,75 puntos] Halla el area del recinto anterior",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
-2011,mates_II,modelo_1,B3,"Dado el sistema de ecuaciones lineales
+2011,mates_II,modelo_1,A3,"Dado el sistema de ecuaciones lineales
 −λx + y + z = 1 
 x + λy + z = 2
 λx + y + z = 1
 (a) [1,75 puntos] Clasifica el sistema segun los valores del parametro λ
 (b) [0,75 puntos] Resuelve el sistema para λ = 0",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
-2011,mates_II,modelo_1,B4,"[2,5 puntos] Determina el punto simetrico del punto A(−3, 1, 6) respecto de la recta r de
+2011,mates_II,modelo_1,A4,"[2,5 puntos] Determina el punto simetrico del punto A(−3, 1, 6) respecto de la recta r de
 y + 3 z + 1
 ecuaciones x − 1 = =
 2 2",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
-2011,mates_II,modelo_2,B1,"[2,5 puntos] Un alambre de 100 m de longitud se divide en dos trozos Con uno de los
+2011,mates_II,modelo_1,B1,"[2,5 puntos] Sea f : [1, +∞) → R la funcion definida por f (x) = x − 1 Determina el
+punto P de la grafica de f que se encuentra a menor distancia del punto A(2, 0) ¿Cual es esa distancia?",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
+2011,mates_II,modelo_1,B2,"[2,5 puntos] Halla:
+¿
+ex
+dx
+(e2x − 1)(ex + 1)
+Sugerencia: efectua el cambio de variable t = ex
+ 
+λ + 1 0",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
+2011,mates_II,modelo_1,B3,"Dada la matriz A =
+1 −1
+(a) [1,25 puntos] Determina los valores de λ para los que la matriz A2 + 3A no tiene inversa
+(b) [1,25 puntos] Para λ = 0, halla la matriz X que verifica la ecuacion AX + A = 2I, siendo I la
+matriz identidad de orden 2
+ 
+x + y = 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
+2011,mates_II,modelo_1,B4,"Considera los puntos A(1, 0, −1) y B(2, 1, 0), y la recta r dada por
+x + z = 2
+(a) [1,75 puntos] Determina la ecuacion del plano que es paralelo a r y pasa por A y B
+(b) [0,75 puntos] Determina si la recta que pasa por los puntos P (1, 2, 1) y Q(3, 4, 1) esta contenida
+en dicho plano",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_1.pdf
+2011,mates_II,modelo_2,A1,"[2,5 puntos] Un alambre de 100 m de longitud se divide en dos trozos Con uno de los
 trozos se construye un cuadrado y con el otro un rectangulo cuya base es doble que su altura Calcula
 las longitudes de cada uno de los trozos con la condicion de que la suma de las areas de estas dos figuras
 sea minima
 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
-2011,mates_II,modelo_2,B2,"[2,5 puntos] Determina la funcion f : (0, +∞) → R tal que f (x) = y su grafica
+2011,mates_II,modelo_2,A2,"[2,5 puntos] Determina la funcion f : (0, +∞) → R tal que f (x) = y su grafica
 x
 tiene tangente horizontal en el punto P (1, 1)
 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
-2011,mates_II,modelo_2,B3,"Sean A y B dos matrices cuadradas de orden 3 cuyos determinantes son |A| = y |B| = −2
+2011,mates_II,modelo_2,A3,"Sean A y B dos matrices cuadradas de orden 3 cuyos determinantes son |A| = y |B| = −2
 2
 Halla:
-(a) [0,5 puntos] |A3|
+(a) [0,5 puntos] ||
 (b) [0,5 puntos] |A−1|
 (c) [0,5 puntos] | − 2A|
 (d) [0,5 puntos] |ABt|, siendo Bt la matriz traspuesta de B
 (e) [0,5 puntos] El rango de B",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
-2011,mates_II,modelo_2,B4,"Considera los puntos A(1, 0, 2) y B(1, 2, −1)
+2011,mates_II,modelo_2,A4,"Considera los puntos A(1, 0, 2) y B(1, 2, −1)
 x − 1 y
 (a) [1,25 puntos] Halla un punto C de la recta de ecuacion = = z que verifica que el
 3 2
 triangulo de vertices A, B y C tiene un angulo recto en B
 (b) [1,25 puntos] Calcula el area del triangulo de vertices A, B y D, donde D es el punto de corte del
 plano de ecuacion 2x − y + 3z = 6 con el eje OX",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
-2011,mates_II,modelo_3,B1,"[2,5 puntos] Una ventana normanda consiste en un rectangulo
+2011,mates_II,modelo_2,B1,"Sea f : R → R la funcion definida por f (x) = 4 − x2
+(a) [1 punto] Halla la ecuacion de la recta normal a la grafica de f en el punto de abscisa x = 2
+(b) [1,5 puntos] Determina el punto de la grafica en el que la recta tangente es perpendicular a la recta
+x + 2y − 2 = 0",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
+2011,mates_II,modelo_2,B2,"[2,5 puntos] Calcula:
+¿
+x3 + x2
+dx
+x2 + x − 2",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
+2011,mates_II,modelo_2,B3,"Dada la matriz
+0 3 4
+A = 1 −4 −5 
+−1 3 4
+(a) [0,5 puntos] Demuestra que se verifica la igualdad A3 = −I, siendo I la matriz identidad de
+orden 3
+(b) [1,25 puntos] Justifica que A es invertible y halla su inversa
+(c) [0,75 puntos] Calcula razonadamente A100",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
+2011,mates_II,modelo_2,B4,"[2,5 puntos] Considera los planos π , π y π dados respectivamente por las ecuaciones
+1 2 3
+3x − y + z − 4 = 0, x − 2y + z − 1 = 0 y x + z − 4 = 0
+Halla la ecuacion de la recta que pasa por el punto P (3, 1, −1), es paralela al plano π y corta a la recta
+1
+interseccion de los planos π y π 
+2 3",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_2.pdf
+2011,mates_II,modelo_3,A1,"[2,5 puntos] Una ventana normanda consiste en un rectangulo
 coronado con un semicirculo
 De entre todas las ventanas normandas de perimetro 10 m, halla las dimensiones
 del marco de la de area maxima",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
-2011,mates_II,modelo_3,B2,"[2,5 puntos] Calcula el valor de b > 0, sabiendo que el area de la region comprendida
+2011,mates_II,modelo_3,A2,"[2,5 puntos] Calcula el valor de b > 0, sabiendo que el area de la region comprendida
 √
 entre la curva y = x y la recta y = bx es de 4 unidades cuadradas
 3",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
-2011,mates_II,modelo_3,B3,"Considera las matrices
+2011,mates_II,modelo_3,A3,"Considera las matrices
 1 0 0 0 0 1
 A = 0 λ 1 y B = 1 0 0 
 0 −1 λ 0 1 0
@@ -439,34 +990,90 @@ A = 0 λ 1 y B = 1 0 0
 (b) [1,5 puntos] Para λ = 1, resuelve la ecuacion matricial A−1XA = B
  
 x − y − 2 = 0",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
-2011,mates_II,modelo_3,B4,"Dados los puntos A(1, 0, 0), B(0, 0, 1) y P (1, −1, 1), y la recta r definida por
+2011,mates_II,modelo_3,A4,"Dados los puntos A(1, 0, 0), B(0, 0, 1) y P (1, −1, 1), y la recta r definida por
 z = 0
 (a) [2 puntos] Halla los puntos de la recta r cuya distancia al punto P es de 3 unidades
 (b) [0,5 puntos] Calcula el area del triangulo ABP",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
-2011,mates_II,modelo_4,B1,"[2,5 puntos] Calcula la base y la altura del triangulo isosceles de perimetro 8 y de area
+2011,mates_II,modelo_3,B1,"Sea f : 1 , 4 → R la funcion definida por
+e
+ x − ln(x) + a si e 1 ≤ x ≤ 2
+f (x) =
+bx + 1 − ln(2) si 2 < x ≤ 4
+donde ln denota la funcion logaritmo neperiano
+ 
+(a) [1,25 puntos] Calcula los valores de a y b para que f sea derivable en el intervalo 1 , 4 
+e
+1
+(b) [1,25 puntos] Para a = 0 y b = halla los extremos absolutos de f (abscisas donde se obtienen y
+2
+valores que se alcanzan)",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
+2011,mates_II,modelo_3,B2,"[2,5 puntos] Sea f : (0, +∞) → R la funcion definida por f (x) = x(1 − ln(x)), donde
+ln denota la funcion logaritmo neperiano Determina la primitiva de f cuya grafica pasa por el punto
+P (1, 1)",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
+2011,mates_II,modelo_3,B3,"Dadas las matrices
+1 1 0 x
+A = 2 t + 1 t − 1 y X = y 
+−2t − 1 0 t + 3 z
+(a) [1,75 puntos] Calcula el rango de A segun los diferentes valores de t
+(b) [0,75 puntos] Razona para que valores de t el sistema homogeneo AX = 0 tiene mas de una
+solucion
+ 
+x + z = 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
+2011,mates_II,modelo_3,B4,"Dados el punto P (1, 1, −1) y la recta r de ecuaciones
+y + z = 0
+(a) [1 punto] Halla la ecuacion del plano que contiene a r y pasa por P 
+(b) [1,5 puntos] Halla la ecuacion de la recta contenida en el plano de ecuacion y + z = 0, que es
+perpendicular a r y pasa por P",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_3.pdf
+2011,mates_II,modelo_4,A1,"[2,5 puntos] Calcula la base y la altura del triangulo isosceles de perimetro 8 y de area
 maxima",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
-2011,mates_II,modelo_4,B2,"Considera las funciones f, g : R → R definidas por f (x) = 6x − x2 y g(x) = x2 − 2x
+2011,mates_II,modelo_4,A2,"Considera las funciones f, g : R → R definidas por f (x) = 6x − x2 y g(x) = x2 − 2x
 (a) [0,75 puntos] Esboza sus graficas en unos mismos ejes coordenados y calcula sus puntos de corte
 (b) [1,75 puntos] Calcula el area del recinto limitado por las graficas de f y g",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
-2011,mates_II,modelo_4,B3,"Dadas las matrices
+2011,mates_II,modelo_4,A3,"Dadas las matrices
 α 1 −1 0
 A = 1 α −1 y B = 1 
 −1 −1 α 1
 (a) [1,75 puntos] Calcula el rango de A dependiendo de los valores de α
 (b) [0,75 puntos] Para α = 2, resuelve la ecuacion matricial AX = B",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
-2011,mates_II,modelo_4,B4,"Considera los puntos A(−1, k, 3), B(k + 1, 0, 2), C(1, 2, 0) y D(2, 0, 1)
+2011,mates_II,modelo_4,A4,"Considera los puntos A(−1, k, 3), B(k + 1, 0, 2), C(1, 2, 0) y D(2, 0, 1)
 (a) [1,25 puntos] ¿Existe algun valor de k para el que los vectores A B, B C y C D sean linealmente
 dependientes?
 (b) [1,25 puntos] Calcula los valores de k para los que los puntos A, B, C y D forman un tetraedro de
 volumen 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
-2011,mates_II,modelo_5,B1,"[2,5 puntos] Dada la funcion f : R → R definida por f (x) = ax3 + bx2 + cx, determina
+2011,mates_II,modelo_4,B1,"Sea f la funcion definida por f (x) = para x = 0
+x3
+(a) [1,25 puntos] Estudia las asintotas de la grafica de la funcion
+(b) [1,25 puntos] Halla los intervalos de crecimiento y de decrecimiento, y los extremos relativos (absci-
+sas donde se obtienen y valores que se alcanzan)
+1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
+2011,mates_II,modelo_4,B2,"Sean f, g : R → R las funciones definidas por f (x) = − x2 + 4 y g(x) = x2 − 1
+4
+(a) [0,75 puntos] Halla la ecuacion de la recta tangente a la grafica de f en el punto de abscisa x = −2
+(b) [1,75 puntos] Esboza el recinto limitado por las graficas de ambas funciones y la recta y = x + 5
+Calcula el area de este recinto
+ 
+α 1 1 3 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
+2011,mates_II,modelo_4,B3,"Sean las matrices A = y B =
+−α 3 −1 4 2
+1
+(a) [1,25 puntos] Calcula los valores de α para los que la matriz inversa de A es A
+12
+(b) [1,25 puntos] Para α = −3, determina la matriz X que verifica la ecuacion AtX = B, siendo
+At la matriz traspuesta de A
+ 
+3x − y = 5",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
+2011,mates_II,modelo_4,B4,"Dados el plano π de ecuacion x+2y−z = 0 y la recta r de ecuaciones
+x + y − 4z = −13
+(a) [0,75 puntos] Halla el punto de interseccion del plano π y la recta r
+(b) [1,75 puntos] Halla el punto simetrico del punto Q(1, −2, 3) respecto del plano π",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_4.pdf
+2011,mates_II,modelo_5,A1,"[2,5 puntos] Dada la funcion f : R → R definida por f (x) = ax3 + bx2 + cx, determina
 a, b y c sabiendo que su grafica tiene un punto de inflexion en (1,0), y que la recta tangente en ese punto
 tiene por ecuacion y = −3x + 3",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
-2011,mates_II,modelo_5,B2,"Sean f : R → R y g : R → R las funciones definidas por:
+2011,mates_II,modelo_5,A2,"Sean f : R → R y g : R → R las funciones definidas por:
 f (x) = 4 − 3|x| y g(x) = x2
 (a) [1 punto] Esboza las graficas de f y g Determina sus puntos de corte
 (b) [1,5 puntos] Calcula el area del recinto limitado por las graficas de f y g",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
-2011,mates_II,modelo_5,B3,"Sean A y B dos matrices que verifican:
+2011,mates_II,modelo_5,A3,"Sean A y B dos matrices que verifican:
  
 4 2 2 4
 A + B = y A − B =
@@ -475,35 +1082,82 @@ A + B = y A − B =
 (b) [1,5 puntos] Resuelve la ecuacion matricial XA − XB − (A + B)t = 2I, siendo I la matriz
 identidad de orden 2 y (A + B)t la matriz traspuesta de A + B
  x = 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
-2011,mates_II,modelo_5,B4,"Sea el punto P (2, 3, −1) y la recta r dada por las ecuaciones y = −2λ
+2011,mates_II,modelo_5,A4,"Sea el punto P (2, 3, −1) y la recta r dada por las ecuaciones y = −2λ
 z = λ
 (a) [1 punto] Halla la ecuacion del plano perpendicular a r que pasa por P 
 (b) [1,5 puntos] Calcula la distancia del punto P a la recta r y determina el punto simetrico de P
 respecto de r",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
-2011,mates_II,modelo_6,B1,"[2,5 puntos] Queremos hacer junto a la carretera un cercado rectangular para unos
+2011,mates_II,modelo_5,B1,"[2,5 puntos] En el primer cuadrante representamos un rectangulo de tal manera que tiene
+un vertice en el origen de coordenadas y el vertice opuesto en la parabola y = −x2 + 3 Determina
+las dimensiones del rectangulo para que su area sea maxima",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
+2011,mates_II,modelo_5,B2,"[2,5 puntos] Calcula:
+¿
+π
+2
+x cos(x)dx
+0",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
+2011,mates_II,modelo_5,B3,"Sea la matriz
+3 0 λ
+A = −5 λ −5 
+λ 0 3
+(a) [1 punto] Determina los valores de λ para los que la matriz A − 2I tiene inversa, siendo I la
+matriz identidad de orden 3
+(b) [1,5 puntos] Para λ = −2, resuelve la ecuacion matricial AX = 2X + I",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
+2011,mates_II,modelo_5,B4,"[2,5 puntos] Considera los planos π y π dados respectivamente por las ecuaciones
+1 2
+(x, y, z) = (−2, 0, 7) + λ(1, −2, 0) + μ(0, 1, −1) y 2x + y − z + 5 = 0
+z − 1
+Determina los puntos de la recta r definida por x = y + 1 = que equidistan de π y π 
+1 2
+−3",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_5.pdf
+2011,mates_II,modelo_6,A1,"[2,5 puntos] Queremos hacer junto a la carretera un cercado rectangular para unos
 caballos en una zona llana Cada metro del lado del cercado que esta junto a la carretera nos cuesta 100
 euros, mientras que para el resto del cercado nos cuesta 10 euros el metro ¿Cuales son las dimensiones
 del prado de area maxima que podemos cercar con 3000 euros?",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
-2011,mates_II,modelo_6,B2,"[2,5 puntos] Calcula un numero positivo a, menor que 2, para que el recinto limitado por
+2011,mates_II,modelo_6,A2,"[2,5 puntos] Calcula un numero positivo a, menor que 2, para que el recinto limitado por
 1
 la parabola de ecuacion y = x2 y las dos rectas horizontales de ecuaciones y = a e y = 2,
 2
 14
 tenga un area de unidades cuadradas
 3",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
-2011,mates_II,modelo_6,B3,"Considera el sistema de ecuaciones
+2011,mates_II,modelo_6,A3,"Considera el sistema de ecuaciones
 2x − 2y + 4z = 4 
 2x + z = a
 −3x − 3y + 3z = −3
 (a) [1,75 puntos] Discutelo segun los valores del parametro a
 (b) [0,75 puntos] Resuelvelo cuando sea posible
 x − 1 y + 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
-2011,mates_II,modelo_6,B4,"Dada la recta r definida por = = −z + 3 y la recta s definida por
+2011,mates_II,modelo_6,A4,"Dada la recta r definida por = = −z + 3 y la recta s definida por
  3 2
 x = 1
 2y − z = −2
 (a) [1,25 puntos] Halla la ecuacion del plano que pasa por el origen y contiene a r
 (b) [1,25 puntos] Halla la ecuacion del plano que contiene a s y es paralelo a r",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
+2011,mates_II,modelo_6,B1,"[2,5 puntos] En una empresa los ingresos (en euros) dependen de la edad Si la edad, x,
+es de 18 a 50 años, los ingresos vienen dados por la formula −x2 + 70x, mientras que para edades
+iguales o superiores a 50 años los ingresos estan determinados por la expresion,
+400x
+x − 30
+Calcula cual es el maximo de los ingresos y a que edad se alcanza",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
+2011,mates_II,modelo_6,B2,"Dada la funcion f : R → R definida por f (x) = −2x2 + 3x − 1
+(a) [0,5 puntos] Prueba que las rectas y = −x + 1 e y = 3x − 1 son tangentes a su grafica
+(b) [2 puntos] Halla el area del recinto limitado por la grafica de f y las rectas mencionadas en el
+apartado anterior
+ 
+−1 1",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
+2011,mates_II,modelo_6,B3,"Dada la matriz A =
+2 −1
+(a) [1 punto] Demuestra que A2 + 2A = I y que A−1 = A + 2I, siendo I la matriz identidad
+de orden 2
+(b) [1,5 puntos] Calcula la matriz X que verifica la ecuacion A2 + XA + 5A = 4I
+ x = 2
+x + 7 y − 7",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
+2011,mates_II,modelo_6,B4,"Dada la recta r definida por = = z y la recta s definida por y = −5
+2 −1 
+z = λ
+(a) [1,75 puntos] Halla la ecuacion de la recta que corta perpendicularmente a ambas
+(b) [0,75 puntos] Calcula la distancia entre r y s",PDF/examenes_mates_II/2011_mates_II/2011_mates_II_modelo_6.pdf
 2012,mates_II,modelo_1,A1,"Sea la funci on f : (0; +∞) → R de nida por f (x) = + ln(x) donde ln denota la funci on
 x
 logaritmo neperiano
@@ -2257,26 +2911,50 @@ x − 2y = −5",PDF/examenes_mates_II/2017_mates_II/2017_mates_II_modelo_6.pdf
 z = 2
 a) [1,25 puntos] Determina la ecuacion del plano que pasa por P y contiene a r
 b) [1,25 puntos] Halla las coordenadas del punto simetrico de P respecto de r",PDF/examenes_mates_II/2017_mates_II/2017_mates_II_modelo_6.pdf
-2018,mates_II,modelo_1,B1,"[2,5 puntos] Halla los coeficientes a, b y c sabiendo que la funcion f : R −→ R definida por
+2018,mates_II,modelo_1,A1,"[2,5 puntos] Halla los coeficientes a, b y c sabiendo que la funcion f : R −→ R definida por
 f (x) = x3 + ax2 + bx + c tiene en x = 1 un punto de derivada nula que no es extremo relativo y que la grafica de
 f pasa por el punto (1, 1)",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
-2018,mates_II,modelo_1,B2,"Considera las funciones f y g : R → R dadas por f (x) = 6x − x2 y g(x) = |x2 − 2x|
+2018,mates_II,modelo_1,A2,"Considera las funciones f y g : R → R dadas por f (x) = 6x − x2 y g(x) = |x2 − 2x|
 a) [1,25 puntos] Esboza el recinto limitado por las graficas de f y g y calcula los puntos de corte de dichas
 graficas
 b) [1,25 puntos] Calcula el area del recinto limitado por las graficas de f y g",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
-2018,mates_II,modelo_1,B3,"Considera el siguiente sistema de ecuaciones
+2018,mates_II,modelo_1,A3,"Considera el siguiente sistema de ecuaciones
 x + 2y + (m + 3)z = 3
 x + y + z = 3m
  2x + 4y + 3(m + 1)z = 8
 a) [1,75 puntos] Discutelo segun los valores del parametro m
 b) [0,75 puntos] Resuelve el sistema para m = −2",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
-2018,mates_II,modelo_1,B4,"Considera los puntos P (1, 0, −1), Q(2, 1, 1) y la recta r dada por
+2018,mates_II,modelo_1,A4,"Considera los puntos P (1, 0, −1), Q(2, 1, 1) y la recta r dada por
 z + 2
 x − 5 = y =
 −2
 a) [1,25 puntos] Determina el punto simetrico de P respecto de r
 b) [1,25 puntos] Calcula el punto de r que equidista de P y Q",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
-2018,mates_II,modelo_2,B1,"y = 4 − x y = x
+2018,mates_II,modelo_1,B1,"[2,5 puntos] Determina k = 0 sabiendo que la funcion f : R → R definida por
+ 3 − kx2 si x ≤ 1
+f (x) = 2
+ si x > 1
+kx
+es derivable
+x2",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
+2018,mates_II,modelo_1,B2,"Considera las funciones f y g : R → R definidas por g(x) = − y f (x) = 3 − x2
+4
+a) [1 punto] Calcula la ecuacion de la recta tangente a la grafica de f en el punto de abscisa x = 1 y comprueba
+que tambien es tangente a la grafica de g Determina el punto de tangencia con la grafica de g
+b) [0,75 puntos] Esboza el recinto limitado por la recta y = 4 − 2x y las graficas de f y g Calcula todos los puntos
+de corte entre las graficas (y la recta)
+c) [0,75 puntos] Calcula el area del recinto descrito en el apartado anterior",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
+2018,mates_II,modelo_1,B3,"a) [1,5 puntos] Justifica que es posible hacer un pago de 34, 50 euros cumpliendo las siguientes restricciones:
+utilizando unicamente monedas de 50 centimos de euro, de 1 euro y de 2 euros;
+se tienen que utilizar exactamente un total de 30 monedas;
+tiene que haber igual numero de monedas de 1 euro como de 50 centimos y 2 euros juntas
+¿De cuantas maneras y con cuantas monedas de cada tipo se puede hacer el pago?
+b) [1 punto] Si se redondea la cantidad a pagar a 35 euros, justifica si es posible o no seguir haciendo el pago
+bajo las mismas condiciones que en el apartado anterior",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
+2018,mates_II,modelo_1,B4,"Considera el punto P (2, −1, 3) y el plano π de ecuacion 3x + 2y + z = 5
+a) [1,75 puntos] Calcula el punto simetrico de P respecto de π
+b) [0,75 puntos] Calcula la distancia de P a π",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_1.pdf
+2018,mates_II,modelo_2,A1,"y = 4 − x y = x
  
 Se desea construir un rectangulo, como el de la figura, de area maxima La base 
  
@@ -2293,22 +2971,46 @@ b) [1 punto] Halla la base del rectangulo en funcion de a
 c) [1,25 puntos] Encuentra el valor de a que hace maximo el area del rectan- i 
  a 
 gulo",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
-2018,mates_II,modelo_2,B2,"Sea f : R −→ R la funcion definida por f (x) = e2−x
+2018,mates_II,modelo_2,A2,"Sea f : R −→ R la funcion definida por f (x) = e2−x
 a) [0,75 puntos] Calcula la ecuacion de la recta tangente a la grafica de f en el punto de abscisa x = 2
 b) [0,5 puntos] Esboza el recinto limitado por la grafica de f , el eje de ordenadas y la recta x + y = 3
 c) [1,25 puntos] Calcula el area del recinto indicado",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
-2018,mates_II,modelo_2,B3,"Considera las matrices
+2018,mates_II,modelo_2,A3,"Considera las matrices
 2 −1 λ −1 x
 A = 2 −λ 1 , B = 1 y X = y 
 2λ −1 1 0 z
 a) [1,25 puntos] Discute el rango de A segun los valores del parametro λ
 b) [1,25 puntos] Para λ = −2, estudia y resuelve el sistema dado por AX = B",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
-2018,mates_II,modelo_2,B4,"Considera el plano π de ecuacion x + 2y + z = 6
+2018,mates_II,modelo_2,A4,"Considera el plano π de ecuacion x + 2y + z = 6
 a) [1 punto] Determina la recta perpendicular a π que pasa por el origen de coordenadas
 b) [0,5 puntos] Halla el punto simetrico del origen de coordenadas con respecto a π
 c) [1 punto] Calcula el volumen del tetraedro determinado por el origen de coordenadas y los puntos de corte de
 π con los ejes de coordenadas",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
-2018,mates_II,modelo_3,B1,"Se desea construir una canaleta, para la recogida de agua, cuya seccion es como la de la figura La
+2018,mates_II,modelo_2,B1,"Considera la funcion f : R → R dada por
+ −x ex−1 si x ≤ 0
+f (x) = x ex−1 si 0 < x ≤ 1
+ x e1−x si 1 < x
+a) [1 punto] Estudia la derivabilidad de f en x = 0 y en x = 1
+b) [1,5 puntos] Estudia la existencia de asintotas horizontales de la grafica de f 
+ e",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
+2018,mates_II,modelo_2,B2,"Considera la funcion f : − , +∞ → R definida por f (x) = ln (2x+e), donde ln denota logaritmo
+2
+neperiano
+a) [0,75 puntos] Haz un esbozo de la grafica de f calculando sus puntos de corte con los ejes coordenados
+b) [1,75 puntos] Calcula el area del recinto limitado por la grafica de f y los ejes de coordenadas",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
+2018,mates_II,modelo_2,B3,"[2,5 puntos] Considera las matrices
+−1 0 0 −2 2 −1 1
+A = 0 0 −1 , B = 1 0 1 , C = −2 y D = (4 − 5 6) 
+0 −1 0 −1 2 −2 3
+Determina, si existe, la matriz X que verifica que A2X − BA + X = CD",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
+2018,mates_II,modelo_2,B4,"Considera las rectas r y s dadas por
+x = 4 + t
+r ≡ x − 2 = y − 2 = z y s ≡ y = 4 + t
+ z = mt
+a) [1 punto] Determina m para que r y s sean paralelas
+b) [0,5 puntos] Halla, si existe, un valor de m para el que ambas rectas sean la misma
+c) [1 punto] Para m = 1, calcula la ecuacion del plano que contiene a r y a s",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_2.pdf
+2018,mates_II,modelo_3,A1,"Se desea construir una canaleta, para la recogida de agua, cuya seccion es como la de la figura La
 base y los costados deben medir 10 cm y se trata de darle la inclinacion adecuada a los costados para obtener
 una seccion de area maxima Se pide:
 a) [0,25 puntos] Halla la altura de la canaleta en funcion de x (ver la figura) 
@@ -2320,24 +3022,48 @@ c) [1,5 puntos] Encuentra el valor de x que hace maximo dicho area
  
 x 10 x
 1",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
-2018,mates_II,modelo_3,B2,"[2,5 puntos] Determina la funcion f : (1, +∞) → R sabiendo que f (x) = y que la
+2018,mates_II,modelo_3,A2,"[2,5 puntos] Determina la funcion f : (1, +∞) → R sabiendo que f (x) = y que la
 (x − 1)2
 ecuacion de la recta tangente a la grafica de f en el punto de abscisa x = 2 es y = x + 2",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
-2018,mates_II,modelo_3,B3,"Considera las matrices
+2018,mates_II,modelo_3,A3,"Considera las matrices
 1 1 1 0
  
 A = 0 1 0 , B = 1 y C = 1 1 2
 0 0 1 −1
 a) [1 punto] Calcula A2018
 b) [1,5 puntos] Determina, si existe, la matriz X que verifica A(X + 2I) = BC donde I es la matriz identidad",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
-2018,mates_II,modelo_3,B4,"Considera las rectas r y s dadas por
+2018,mates_II,modelo_3,A4,"Considera las rectas r y s dadas por
  
 x + y = z + 4 x − 2 = 0
 r ≡ y s ≡
 x + 2y = 7 y + 3 = 0
 a) [1 punto] Estudia y determina la posicion relativa de r y s
 b) [1,5 puntos] Determina la recta perpendicular comun a r y a s",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
-2018,mates_II,modelo_4,B1,"[2,5 puntos] Considera la funcion f : R → R definida por
+2018,mates_II,modelo_3,B1,"Sea f la funcion definida por f (x) = para x = 1
+x − 1
+a) [0,75 puntos] Estudia y determina las asintotas de la grafica de f 
+b) [1 punto] Determina los intervalos de crecimiento y de decrecimiento de f y halla sus maximos y minimos
+relativos (puntos en los que se obtienen y valores que alcanza la funcion)
+c) [0,75 puntos] Esboza la grafica de f indicando sus puntos de corte con los ejes coordenados
+ x",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
+2018,mates_II,modelo_3,B2,"Sea f : R → R la funcion definida por f (x) = x cos 
+2
+¿
+a) [1,75 puntos] Calcula f (x) dx
+b) [0,75 puntos] Encuentra la primitiva de f cuya grafica pasa por el punto (0, 1)",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
+2018,mates_II,modelo_3,B3,"Considera el siguiente sistema de ecuaciones
+x + y + mz = 1
+x + my + z = 1
+ x + 2y + 4z = m
+a) [1,75 puntos] Discute el sistema en funcion del parametro m
+b) [0,75 puntos] Si es posible, resuelve el sistema para m = 1",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
+2018,mates_II,modelo_3,B4,"Considera los puntos A(2, −1, −2) y B(−1, −1, 2), y la recta r dada por
+y − 1 z − 1
+x − 1 = =
+−1 2
+a) [1 punto] Determina los puntos del segmento AB que lo dividen en 3 segmentos de la misma longitud
+b) [1,5 puntos] Determina un punto C de r de forma que el triangulo ABC sea rectangulo en C",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_3.pdf
+2018,mates_II,modelo_4,A1,"[2,5 puntos] Considera la funcion f : R → R definida por
  ax2 + bx + c si x ≤ 0
 f (x) =
  ex − e−x − 2x
@@ -2345,58 +3071,99 @@ f (x) =
  x − sen (x)
 Determina a, b y c sabiendo que f es continua, alcanza un maximo relativo en x = −1 y la recta tangente a la
 grafica de f en el punto de abscisa x = −2 tiene pendiente 2",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
-2018,mates_II,modelo_4,B2,"[2,5 puntos] Considera la funcion f definida por f (x) = a x ln (x) − b x para x > 0 ( ln denota la
+2018,mates_II,modelo_4,A2,"[2,5 puntos] Considera la funcion f definida por f (x) = a x ln (x) − b x para x > 0 ( ln denota la
 funcion logaritmo neperiano) Determina a y b sabiendo que f tiene un extremo relativo en x = 1 y que
 ¿ 2
 f (x) dx = 8 ln (2) − 9
 1",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
-2018,mates_II,modelo_4,B3,"Considera las siguientes matrices
+2018,mates_II,modelo_4,A3,"Considera las siguientes matrices
 0 0 1 a b c
 A = 0 −1 0 y B = 0 1 0 
 1 0 0 −1 0 0
 a) [0,75 puntos] Determina, si existen, los valores de a, b y c para los que las matrices A y B conmutan
-b) [1 punto] Calcula A2, A3, A2017 y A2018
+b) [1 punto] Calcula A2, , A2017 y A2018
 c) [0,75 puntos] Calcula, si existe, la matriz inversa de A",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
-2018,mates_II,modelo_4,B4,"Considera las rectas
+2018,mates_II,modelo_4,A4,"Considera las rectas
  
 x + 1 y z + 1 2x − 3y = −5
 r ≡ = = y s ≡
 2 1 3 y − 2z = −1
 a) [1 punto] Estudia y determina la posicion relativa de r y s
 b) [1,5 puntos] Calcula la distancia entre r y s",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
-2018,mates_II,modelo_5,B1,"fifi 
+2018,mates_II,modelo_4,B1,"Considera la funcion f definida por f (x) = a ln (x) + bx2 + x para x > 0, donde ln denota logaritmo
+neperiano
+a) [1,5 puntos] Halla a y b sabiendo que f tiene extremos relativos en x = 1 y en x = 2
+b) [1 punto] ¿Que tipo de extremos tiene f en x = 1 y en x = 2?",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
+2018,mates_II,modelo_4,B2,"Considera la funcion f : R → R definida por f (x) = e−2x
+a) [0,75 puntos] Determina el punto de la grafica de f en el que la recta tangente es y = −2ex
+b) [0,5 puntos] Esboza el recinto limitado por la grafica de f , la recta y = −2ex y el eje de ordenadas
+c) [1,25 puntos] Calcula el area del recinto descrito en el apartado anterior",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
+2018,mates_II,modelo_4,B3,"Considera el siguiente sistema de ecuaciones lineales
+ x + y + mz = m2
+y − z = m
+ x + my + z = m
+a) [1,5 puntos] Discute el sistema segun los valores del parametro m
+b) [1 punto] Resuelvelo para m = 1 Para dicho valor de m, calcula, si es posible, una solucion en la que z = 2",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
+2018,mates_II,modelo_4,B4,"Considera las rectas
+ 
+x − 1 y + 1 x + nz = −2
+r ≡ = = z y s ≡
+2 m y − z = −3
+a) [1,5 puntos] Halla los valores de m y n para los que r y s se cortan perpendicularmente
+b) [1 punto] Para m = 3 y n = 1, calcula la ecuacion general del plano que contiene a r y a s",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_4.pdf
+2018,mates_II,modelo_5,A1,"fifi 
 [2,5 puntos] Considera un triangulo isosceles en el que el lado desigual mide 8 cm y fi 
 fi 
 la altura correspondiente mide 5 cm Calcula las dimensiones del rectangulo de area
 fi 
 maxima que se puede inscribir en dicho triangulo (ver figura) fi 
 fi",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
-2018,mates_II,modelo_5,B2,"Siendo a > 1, considera el rectangulo de vertices A(1, 0), B(1, 1), C(a, 1) y D(a, 0) La grafica de la
+2018,mates_II,modelo_5,A2,"Siendo a > 1, considera el rectangulo de vertices A(1, 0), B(1, 1), C(a, 1) y D(a, 0) La grafica de la
 1
 funcion f definida por f (x) = para x = 0 divide al rectangulo anterior en dos recintos
 x2
 a) [0,5 puntos] Haz un esbozo de la grafica de f y del rectangulo descrito
 b) [2 puntos] Determina el valor de a para el que los dos recintos descritos tienen igual area",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
-2018,mates_II,modelo_5,B3,"Considera las matrices
+2018,mates_II,modelo_5,A3,"Considera las matrices
 2 0 0 x
 A = 1 2 1 y X = y 
 1 0 3 z
 a) [1,5 puntos] Discute el sistema dado por AX = mX segun los valores del parametro m
 b) [0,5 puntos] Da la solucion del sistema en los casos en que es compatible determinado
 c) [0,5 puntos] Para m = 3 resuelve el sistema y halla, si es posible, una solucion en la que x + y + z = 3",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
-2018,mates_II,modelo_5,B4,"Se sabe que los puntos A(−1, 2, 6) y B(1, 4, −2) son simetricos respecto de un plano π
+2018,mates_II,modelo_5,A4,"Se sabe que los puntos A(−1, 2, 6) y B(1, 4, −2) son simetricos respecto de un plano π
 a) [0,75 puntos] Calcula la distancia de A a π
 b) [1,75 puntos] Determina la ecuacion general del plano π",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
-2018,mates_II,modelo_6,B1,"[2,5 puntos] Calcula
+2018,mates_II,modelo_5,B1,"[2,5 puntos] Sea f : R → R la funcion definida por f (x) = x + xe−x
+a) [1,25 puntos] Calcula la ecuacion de la recta tangente a la grafica de f que es paralela a la recta x − y + 1 = 0
+b) [1,25 puntos] Estudia y determina las asintotas de la grafica de f 
+¿ ln (2) 1",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
+2018,mates_II,modelo_5,B2,"[2,5 puntos] Calcula dx donde ln denota logaritmo neperiano (sugerencia t = ex)
+1 + ex
+0",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
+2018,mates_II,modelo_5,B3,"Considera el siguiente sistema de ecuaciones
+x − z = m
+my + 3z = 1
+ 4x + y − mz = 5
+a) [1,5 puntos] Discutelo segun los valores del parametro m
+b) [1 punto] Para m = 1 resuelve el sistema y encuentra, si es posible, una solucion para la que sea x = z",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
+2018,mates_II,modelo_5,B4,"Considera las rectas r y s dadas por
+ x = 2t x + y = 2
+r ≡ y = 1 y s ≡
+z = 2
+ z = 0
+a) [1,75 puntos] Determina la ecuacion de la recta que corta perpendicularmente a r y a s
+b) [0,75 puntos] Calcula la distancia entre las rectas dadas",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_5.pdf
+2018,mates_II,modelo_6,A1,"[2,5 puntos] Calcula
 tg (x) − x
 lim
 x→0 x − sen (x)",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
-2018,mates_II,modelo_6,B2,"Considera las funciones f y g : R → R definidas por f (x) = −x2 − x + 3 y g(x) = |x|
+2018,mates_II,modelo_6,A2,"Considera las funciones f y g : R → R definidas por f (x) = −x2 − x + 3 y g(x) = |x|
 a) [1,25 puntos] Esboza el recinto limitado por las graficas de f y g y calcula los puntos de corte entre ambas
 graficas
 b) [1,25 puntos] Calcula el area del recinto descrito en el apartado anterior
 1 2 3",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
-2018,mates_II,modelo_6,B3,"Considera la matriz M = 6 0 3  Sabiendo que el determinante de M es 2, calcula los
+2018,mates_II,modelo_6,A3,"Considera la matriz M = 6 0 3  Sabiendo que el determinante de M es 2, calcula los
 x y z
 siguientes determinantes e indica las propiedades que utilices:
 a) [0,75 puntos] El determinante de la matriz 5M 4
@@ -2406,53 +3173,110 @@ a) [0,75 puntos] El determinante de la matriz 5M 4
 b) [0,75 puntos] 1 2 3 c) [1 punto] 2 y y 
  
  x y z 3 z + 3 z",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
-2018,mates_II,modelo_6,B4,"Sea r la recta que pasa por los puntos A(3, 6, 7) y B(7, 8, 3) y sea s la recta dada por
+2018,mates_II,modelo_6,A4,"Sea r la recta que pasa por los puntos A(3, 6, 7) y B(7, 8, 3) y sea s la recta dada por
  
 x − 4y − z = −10
 3x − 4y + z = −2
 a) [1,25 puntos] Determina la posicion relativa de r y s
 b) [1,25 puntos] Calcula la distancia entre r y s",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
-2019,mates_II,modelo_1,B1,"[2,5 puntos] Dada la funcion f : (0, 2π) → R, definida por f (x) = sen(x) + cos(x), calcula sus
-maximos y minimos relativos y los puntos de inflexion de la grafica de f (abscisas en los que se obtienen y valores
-que se alcanzan)",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
-2019,mates_II,modelo_1,B2,"Sea f : R → R la funcion dada por
- 
-−x2 + 6x − 8 si x ≤ 4
+2018,mates_II,modelo_6,B1,"[2,5 puntos] Se desea construir una caja sin tapadera de base cuadrada El precio del material es de
+18 euros/m2 para los laterales y de 24 euros/m2 para la base Halla las dimensiones de la caja de mayor volumen
+que se puede construir si disponemos de 50 euros",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
+2018,mates_II,modelo_6,B2,"Se sabe que la funcion f : [0, +∞) → R dada por
+ √
+ax si 0 ≤ x ≤ 8
 f (x) =
-x2 − 6x + 8 si x > 4
-(a) [1,5 puntos] Calcula los puntos de corte entre la grafica de f y la recta y = 2x − 4 Esboza el recinto que
-delimitan la grafica de f y la recta
-(b) [1 punto] Calcula el area del recinto anterior
-1 m 1 0 x",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
-2019,mates_II,modelo_1,B3,"Dadas las matrices A = m − 1 m 0 , B = 1 y X = y 
-1 1 1 k z
-(a) [1,25 puntos] Estudia el rango de A segun los valores de m
-(b) [1,25 puntos] Sabiendo que para m = 1 el sistema dado por AX = B tiene solucion, encuentra k y resuelvelo
-x − 4 y z − 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
-2019,mates_II,modelo_1,B4,"Considera la recta r ≡ = = y el plano π ≡ 2x + y − z + 3 = 0 
-2 1 5
-(a) [1,25 puntos] Halla la ecuacion general del plano perpendicular a π que contiene a r
-(b) [1,25 puntos] Calcula la distancia entre r y π",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
-2019,mates_II,modelo_2,B1,"Considera la funcion f definida por
+x2 − 32
+ si x > 8
+x − 4
+es continua
+a) [0,5 puntos] Determina a
+¿ 10
+b) [2 puntos] Para a = 8, calcula f (x) dx
+0
+0 −1 −2",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
+2018,mates_II,modelo_6,B3,"Considera la matriz A = 0 2 0 
+1 1 3
+a) [0,75 puntos] Halla, si existe, la inversa de A
+b) [1,25 puntos] Determina los valores de m tales que (A − mI) tiene inversa (I es la matriz identidad)
+c) [0,5 puntos] Calcula el rango de (A − 2I)",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
+2018,mates_II,modelo_6,B4,"a) [1,25 puntos] Determina la ecuacion del plano que pasa por el punto A(0, 1, 0) y es perpendicular a la recta r
+y + 2
+dada por x + 1 = = z − 1
+2
+b) [1,25 puntos] Calcula el area del triangulo cuyos vertices son los puntos de corte del plano de ecuacion
+2x + 3y + 4z = 12 con los ejes coordenados",PDF/examenes_mates_II/2018_mates_II/2018_mates_II_modelo_6.pdf
+2019,mates_II,modelo_1,A1,"Segun un determinado modelo, la concentracion en sangre de cierto medicamento viene dada por la
+funcion C(t) = te−t/2 mg/ml, siendo t el tiempo en horas transcurridas desde que se le administra el medicamento
+al enfermo
+(a) [2 puntos] Determina, si existe, el valor maximo absoluto de la funcion y en que momento se alcanza
+(b) [0,5 puntos] Sabiendo que la maxima concentracion sin peligro para el paciente es 1 mg/ml, señala si en
+algun momento del tratamiento hay riesgo para el paciente",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,A2,"[2,5 puntos] Dado un numero real a > 0, considera la funcion f : R → R, dada por f (x) = x2 − ax,
+y la recta y = 2ax Determina a sabiendo que el area del recinto limitado por la grafica de f y la recta anterior es
+36
+5 4 3",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,A3,"[2,5 puntos] Dada la matriz A = 4 2 2 , halla la matriz X que cumple
+3 2 1
+AX = (A−1At + I)2, siendo At la matriz traspuesta de A e I la matriz identidad de orden 3
+ 
+x + y + 2 = 0",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,A4,"Considera la recta r ≡ y el plano π ≡ 2x + y − mz = 1
+−y + z + 5 = 0
+(a) [1,25 puntos] Calcula m sabiendo que r y π son paralelos
+(b) [1,25 puntos] Para m = −1, calcula la distancia entre r y π",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,B1,"[2,5 puntos] Dada f : (1, e) → R la funcion definida por f (x) = + ln(x) (ln denota la funcion
+x
+logaritmo neperiano), determina la recta tangente a la grafica de f que tiene pendiente maxima
+ π",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,B2,"Sea f : 0 , → R una funcion continua y sea F la primitiva de f que cumple
+6
+π π 
+F (0) = y F = π Calcula:
+3 6
+π
+¿
+6 
+(a) [1 punto] 3f (x) − cos(x) dx
+0
+π
+¿
+6 
+(b) [1,5 puntos] sen F (x) f (x) dx
+0",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,B3,"Considera el siguiente sistema de ecuaciones lineales
+x + λy + z = 4
+−λx + y + z = 1
+ x + y + z = λ + 3
+(a) [1,5 puntos] Discute el sistema segun los valores de λ
+(b) [1 punto] Resuelve el sistema, si es posible, para λ = 1
+ 
+x − y = 0",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_1,B4,"[2,5 puntos] Halla cada uno de los puntos de la recta r ≡ de manera que junto
+y − z = 0
+5
+con los puntos A(1, 1, 0), B(1, 0, 1) y C(0, 1, 1) formen un tetraedro de volumen 
+6",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_1.pdf
+2019,mates_II,modelo_2,A1,"Considera la funcion f definida por
 x2 + 3x + 4
 f (x) = para x = −1
 2x + 2
 (a) [1,5 puntos] Estudia y halla las asintotas de la grafica de f 
 (b) [1 punto] Determina los intervalos de crecimiento y de decrecimiento de f 
 1 + ex",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
-2019,mates_II,modelo_2,B2,"[2,5 puntos] Sea la funcion f : (0, +∞) → R definida por f (x) =  Halla la primitiva de f
+2019,mates_II,modelo_2,A2,"[2,5 puntos] Sea la funcion f : (0, +∞) → R definida por f (x) =  Halla la primitiva de f
 1 − ex
 cuya grafica pasa por el punto (1, 1) (Sugerencia: cambio de variable t = ex)
  
 a b",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
-2019,mates_II,modelo_2,B3,"[2,5 puntos] Calcula todas las matrices X = tales que a + d = 1, tienen determinante 1
+2019,mates_II,modelo_2,A3,"[2,5 puntos] Calcula todas las matrices X = tales que a + d = 1, tienen determinante 1
 c d
  
 0 −1
 y cumplen AX = XA, siendo A = 
 1 0
 x − 2 y − 2 z − 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
-2019,mates_II,modelo_2,B4,"Considera la recta r ≡ = = y los planos π ≡ x = 0 y π ≡ y = 0
+2019,mates_II,modelo_2,A4,"Considera la recta r ≡ = = y los planos π ≡ x = 0 y π ≡ y = 0
 1 2
 −1 3 1
 (a) [1,25 puntos] Halla los puntos de la recta r que equidistan de los planos π y π 
@@ -2460,150 +3284,338 @@ x − 2 y − 2 z − 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_model
 (b) [1,25 puntos] Determina la posicion relativa de la recta r y la recta interseccion de los planos
 π y π 
 1 2",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
-2020,mates_II,modelo_1,A1,"1 ax − 1 7
+2019,mates_II,modelo_2,B1,"Considera la funcion f : R → R definida por f (x) = (x − a)ex 
+(a) [1,25 puntos] Determina a sabiendo que la funcion tiene un punto critico en x = 0
+(b) [1,25 puntos] Para a = 1, calcula los puntos de inflexion de la grafica de f",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
+2019,mates_II,modelo_2,B2,"Considera la funciones f : (−2, +∞) → R, definida por f (x) = ln(x + 2) ( ln denota la funcion
+1
+logaritmo neperiano) y g : R → R, definida por g(x) = (x − 3)
+2
+(a) [1 punto] Esboza el recinto que determinan la grafica de f , la grafica de g, la recta x = 1 y la recta x = 3 (No
+es necesario calcular los puntos de corte entre las dos graficas)
+(b) [1,5 puntos] Determina el area del recinto anterior
+ 2 − m 1 2m − 1 x 2m2 − 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
+2019,mates_II,modelo_2,B3,"[2,5 puntos] Dadas las matrices A = 1 m 1 , X = y , B = m ,
+m 1 1 z 1
+considera el sistema de ecuaciones lineales dado por XtA = Bt, donde Xt, Bt denotan las traspuestas Discutelo
+segun los distintos valores de m",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
+2019,mates_II,modelo_2,B4,"Considera el triangulo cuyos vertices son los puntos A(1, 1, 0), B(1, 0, 2) y C(0, 2, 1)
+(a) [1,25 puntos] Halla el area de dicho triangulo
+(b) [1,25 puntos] Calcula el coseno del angulo en el vertice A",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_2.pdf
+2019,mates_II,modelo_3,A1,"[2,5 puntos] Dada la funcion f : (0, 2π) → R, definida por f (x) = sen(x) + cos(x), calcula sus
+maximos y minimos relativos y los puntos de inflexion de la grafica de f (abscisas en los que se obtienen y valores
+que se alcanzan)",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,A2,"Sea f : R → R la funcion dada por
+ 
+−x2 + 6x − 8 si x ≤ 4
+f (x) =
+x2 − 6x + 8 si x > 4
+(a) [1,5 puntos] Calcula los puntos de corte entre la grafica de f y la recta y = 2x − 4 Esboza el recinto que
+delimitan la grafica de f y la recta
+(b) [1 punto] Calcula el area del recinto anterior
+1 m 1 0 x",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,A3,"Dadas las matrices A = m − 1 m 0 , B = 1 y X = y 
+1 1 1 k z
+(a) [1,25 puntos] Estudia el rango de A segun los valores de m
+(b) [1,25 puntos] Sabiendo que para m = 1 el sistema dado por AX = B tiene solucion, encuentra k y resuelvelo
+x − 4 y z − 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,A4,"Considera la recta r ≡ = = y el plano π ≡ 2x + y − z + 3 = 0 
+2 1 5
+(a) [1,25 puntos] Halla la ecuacion general del plano perpendicular a π que contiene a r
+(b) [1,25 puntos] Calcula la distancia entre r y π",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,B1,"[2,5 puntos] Considera la funcion f definida por
+a x + b
+f (x) = para cx + 1 = 0 
+c x + 1
+Determina a, b y c sabiendo que la recta x = −1 es una asintota vertical a la grafica de f y que y = 2 x + 4 es la
+recta tangente a la grafica de f en el punto de abscisa x = 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,B2,"[2,5 puntos] Considera la funcion f : R → R dada por f (x) = −4x2 + a, siendo a > 0 un numero
+real Esboza el recinto limitado por la grafica de f y la recta y = 0 Calcula a sabiendo que el area del recinto es
+18",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,B3,"Considera el siguiente sistema de ecuaciones lineales
+mx + (m + 1)z = m
+my + z = m
+ y + mz = m
+(a) [1,75 puntos] Discute el sistema segun los valores de m
+(b) [0,75 puntos] Resuelvelo, si es posible, para m = 1
+x + 2 y − 2 z − 3",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_3,B4,"Se consideran los puntos A(0, −1, 3), B(2, 3, −1) y la recta r ≡ = = 
+1 2 3
+(a) [1,25 puntos] Halla un punto C de r de forma que el triangulo ABC sea rectangulo en A
+(b) [1,25 puntos] Calcula los puntos de r que equidistan de los puntos A y B",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_3.pdf
+2019,mates_II,modelo_4,A1,"[2,5 puntos] Calcula lim
+x→0 sen2(x)
+¿ x2 + 1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,A2,"[2,5 puntos] Calcula ln dx ( ln denota la funcion logaritmo neperiano)
+x
+1 m 1 1 −1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,A3,"Dadas las matrices A = m − 1 m 0 y B = 2 0 
+1 1 1 0 1
+(a) [1 punto] Calcula los valores de m para los cuales A tiene inversa
+(b) [1,5 puntos] Para m = 2, encuentra la matriz X que cumple AX − BBt = I, siendo Bt la matriz traspuesta
+de B e I la matriz identidad de orden 3",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,A4,"Considera el punto A(2, 1, 0) y los planos π ≡ x + y + z = 0 y π ≡ x − y + z = 0
+1 2
+(a) [1,25 puntos] Calcula la recta que pasa por A y es paralela a π y a π 
+1 2
+x − 1 y − 2 z
+(b) [1,25 puntos] Calcula los puntos de la recta s ≡ = = que equidistan de π y π 
+1 2
+2 3 2",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,B1,"[2,5 puntos] Se sabe que la funcion f : R → R, dada por
+ x2 − ax + 2b si x ≤ 0
+f (x) =
+ln(x + 1)
+ si x > 0
+x
+(ln denota la funcion logaritmo neperiano) es derivable Calcula a y b",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,B2,"Sean las funciones f, g : [0, π] → R definidas por f (x) = sen(x) y g(x) = sen(2x) 
+(a) [1 punto] Esboza sus graficas en unos mismos ejes coordenados y calcula sus puntos de corte
+π
+(b) [1,5 puntos] Calcula el area del recinto limitado por ambas graficas y las rectas x = 0 y x = 
+3",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,B3,"Dado el sistema de ecuaciones lineales
+mx − y + 13z = 0
+2x − my + 4z = 0
+ x + y + 7z = 0
+(a) [1,5 puntos] Encuentra los valores de m para los que el sistema tiene infinitas soluciones
+(b) [1 punto] Resuelve el sistema para m = 3 En este caso, ¿hay alguna solucion en la que x = 10? Razona tu
+respuesta",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_4,B4,"Considera los puntos A(0, 3, −1) y B(0, 1, a) y el plano π de ecuacion x − y + z = 0
+(a) [0,75 puntos] Determina a sabiendo que la recta que pasa por A y por B es paralela al plano π
+(b) [0,75 puntos] Halla el punto de corte del plano π con la recta que pasa por A y es perpendicular a dicho plano
+(c) [1 punto] Para a = 2, halla el plano que contiene a los puntos A y B y es perpendicular al plano π",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_4.pdf
+2019,mates_II,modelo_5,A1,"Se considera la funcion f : (−2 π, 2 π) → R definida por
+cos(x)
+f (x) =
+2 + cos(x)
+(a) [1,5 puntos] Calcula sus intervalos de crecimiento y de decrecimiento
+(b) [1 punto] Halla sus maximos y minimos relativos (abscisas en los que se obtienen y valores que se alcanzan)
+x4",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,A2,"Sea f la funcion definida por f (x) = para x = 1, −1 
+x2 − 1
+(a) [2 puntos] Halla todas las funciones primitivas de f 
+(b) [0,5 puntos] Calcula la primitiva que pasa por (2, 0)
+a b c",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,A3,"Considera la matriz A = d e f de la que se sabe que tiene determinante 5
+g h i
+(a) [1,75 puntos] Calcula, indicando las propiedades que utilices, los determinantes de las matrices siguientes:
+2a d + 3a g
+3A y 2b e + 3b h 
+2c f + 3c i
+(b) [0,75 puntos] Si B es otra matriz cuadrada de orden 3 y tiene determinante 4, calcula, indicando tambien las
+propiedades que utilices, el determinante de la matriz BA−1",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,A4,"Sea r la recta que pasa por el punto P (2, −2, −1) con vector director v = (k, 3 + k, −2k) y sea
+π el plano de ecuacion −x + 2y + 2z − 1 = 0
+(a) [0,5 puntos] Calcula el valor de k para que r sea paralela a π
+(b) [0,5 puntos] Calcula el valor de k para que r sea perpendicular a π
+(c) [1,5 puntos] Para k = −1, calcula los puntos de r que distan 3 unidades de π",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,B1,"[2,5 puntos] Se sabe que la grafica de la funcion f : R → R, dada por
+f (x) = 2x3 + ax2 + bx + c ,
+tiene un punto de inflexion para x = 1 y que la ecuacion de la recta tangente a dicha grafica en ese punto es
+y = −6x + 6 Calcula a, b y c",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,B2,"Considera las funciones f, g : [−π, π] → R definidas por f (x) = cos(x) y g(x) = sen(x) 
+(a) [1 punto] Esboza sus graficas en unos mismos ejes coordenados y calcula sus puntos de corte
+ 
+3π π
+(b) [1,5 puntos] Calcula el area del recinto delimitado por las graficas de f y de g en el intervalo − , 
+4 4
+a 1 1 x",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,B3,"Dadas las matrices A = 1 a 1 y X = y 
+1 1 a z
+(a) [1,5 puntos] Encuentra los valores de a para los que el sistema dado por AX = 2X tiene infinitas soluciones
+(b) [1 punto] Para a = 0, si es posible, resuelve AX = 2X
+x y − 3 z − 2",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_5,B4,"Considera el punto P (−5, 3, 1) y la recta r ≡ = = 
+2 2 −1
+(a) [1 punto] Calcula la ecuacion general del plano que pasa por P y contiene a r
+(b) [1,5 puntos] Calcula la ecuacion de la recta que pasa por P y corta perpendicularmente a r",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_5.pdf
+2019,mates_II,modelo_6,A1,"[2,5 puntos] Dada la funcion f : R → R definida por f (x) = 6 − x2, calcula las dimensiones del
+6
+rectangulo de area maxima, de lados paralelos a los ejes, inscrito en el recinto comprendido entre la grafica de f
+y la recta y = 0",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,A2,"[2,5 puntos] Determina la funcion f : (0, +∞) → R sabiendo que es derivable, que su funcion
+derivada cumple
+ln(x)
+f (x) = √
+x
+( ln denota la funcion logaritmo neperiano) y que la grafica de f pasa por el punto (1, 0)",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,A3,"Considera el siguiente sistema de ecuaciones lineales
+x + y + 2z = 0
+(m + 2)x + y − z = m
+ 3x + (m + 2)y + z = m
+(a) [1,5 puntos] Discute el sistema segun los valores de m
+(b) [1 punto] Resuelve el sistema, si es posible, para m = 0",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,A4,"Se consideran los vectores u = (1, 2, 3), v = (1, −2, −1) y w = (2, α, β), donde α y β son numeros
+reales
+(a) [0,75 puntos] Determina los valores de α y β para los que w es ortogonal a los vectores u y v
+(b) [0,75 puntos] Determina los valores de α y β para los que w y v tienen la misma direccion
+(c) [1 punto] Para α = 8, determina el valor de β para el que w es combinacion lineal de u y v",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,B1,"[2,5 puntos] Se sabe que la funcion f : R → R, dada por
+ sen(x) + ax + b si x ≤ 0
+f (x) =
+ln(x + 1)
+ si x > 0
+x
+(ln denota la funcion logaritmo neperiano) es derivable Calcula a y b",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,B2,"Sea la funcion f : R → R dada por f (x) = xe−x2
+(a) [1,25 puntos] Calcula los puntos de corte de la grafica de f con los ejes coordenados y los extremos relativos
+de f (abscisas en los que se obtienen y valores que se alcanzan)
+1
+(b) [1,25 puntos] Determina a > 0 de manera que sea el area del recinto determinado por la grafica de f en el
+4
+intervalo [0, a] y el eje de abscisas",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,B3,"[2,5 puntos] Calcula, en grados, los tres angulos de un triangulo sabiendo que el menor de ellos es
+la mitad del angulo mayor y que la suma del angulo menor y el angulo mayor es el doble del otro angulo
+x − 2 y − k z x + 1 y − 1 z − 3",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2019,mates_II,modelo_6,B4,"Considera las rectas r ≡ = = y s ≡ = = 
+1 2 2 −1 1 1
+(a) [1,5 puntos] Halla k sabiendo que ambas rectas se cortan en un punto
+(b) [1 punto] Para k = 1, halla la ecuacion general del plano que contiene a r y es paralelo a s",PDF/examenes_mates_II/2019_mates_II/2019_mates_II_modelo_6.pdf
+2020,mates_II,modelo_1,1,"ax −  7
 Calcula a sabiendo que lim − = (ln denota la funcion logaritmo neperiano)
-x→0 ln(1 − x) x 2",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,A2,"−x3 + 2x − 3
+x→0 ln( − x) x 2",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
+2020,mates_II,modelo_1,2,"−x3 + x − 3
 Sea f la funcion definida por f (x) = para x = 0, x = 1 Halla la primitiva de f cuya grafica pasa
-x2 − x
-por el punto (2, 3 ln2), donde ln denota la funcion logaritmo neperiano",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,A3,"1 1 1 1 3
+x − x
+por el punto (, 3 ln), donde ln denota la funcion logaritmo neperiano",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
+2020,mates_II,modelo_1,3,"1 1 1 1 
 Considera A = 1 a b , B = 1 y C = 2  Determina a, b y c, sabiendo que AB = C y la matriz
 c 1 4 1 1
 A tiene rango 2",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,A4,"Considera el tetraedro de vertices A(0, 0, 0), B(1, 1, 0), C(0, 1, 3) y D(1, 0, 3)
+2020,mates_II,modelo_1,4,"Considera el tetraedro de vertices A(0, 0, 0), B(1, 1, 0), C(0, 1, 3) y D(1, 0, 3)
 a) Calcula el volumen de dicho tetraedro
 b) Calcula la medida de la altura trazada desde el vertice A de dicho tetraedro",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,B5,"Una familia desea acotar una zona rectangular en el jardin de su casa para dedicarla al cultivo ecologico Para
+2020,mates_II,modelo_1,5,"Una familia desea acotar una zona rectangular en el jardin de su casa para dedicarla al cultivo ecologico Para
 ello dispone de 96 metros de valla, pero necesita dejar una abertura de 4 metros en uno de los laterales para
 instalar una puerta Determina las dimensiones de la zona rectangular de area maxima que puede acotarse de
 esta manera y el valor de dicha area",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,B6,"¿
+2020,mates_II,modelo_1,6,"¿
 Calcula ln(x2 + 2x + 2) dx donde ln denota la funcion logaritmo neperiano
 (Sugerencia: efectua el cambio de variable t = x + 1)",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,B7,"Siendo λ un numero real, considera el siguiente sistema de ecuaciones lineales con dos incognitas
+2020,mates_II,modelo_1,7,"Siendo λ un numero real, considera el siguiente sistema de ecuaciones lineales con dos incognitas
 x + λy = 2
 2x + 4y = 1
  λx + y = 2λ
 Discutelo segun los valores de λ y resuelvelo cuando sea posible",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_1,B8,"Considera los puntos A(−1, 3, 2), B(2, −1, −1) y C(a − 2, 7, b)
+2020,mates_II,modelo_1,8,"Considera los puntos A(−1, 3, 2), B(2, −1, −1) y C(a − 2, 7, b)
 a) Determina a y b para que los puntos A, B y C esten alineados
 b) En el caso a = b = 1, halla la recta que pasa por el origen de coordenadas y es perpendicular al plano que
 contiene a los puntos A, B y C",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_1.pdf
-2020,mates_II,modelo_2,A1,"xex − ln(1 + x) − (a + 1)x
+2020,mates_II,modelo_2,1,"xex − ln( + x) − (a + )x
 Sabiendo que lim es finito, calcula a y el valor del limite (ln denota la funcion
 x→0 x2
 logaritmo neperiano)",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,A2,"Determina la funcion f : (−1, +∞) → R, sabiendo que es dos veces derivable, su grafica pasa por el punto (0, 1),
+2020,mates_II,modelo_2,2,"Determina la funcion f : (−1, +∞) → R, sabiendo que es dos veces derivable, su grafica pasa por el punto (0, 1),
 1
 f (0) = 0 y f (x) =
 x + 1",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,A3,"ax + y + z = 1
+2020,mates_II,modelo_2,3,"ax + y + z = 1
 Considera el sistema de ecuaciones x + ay + z = a
  x + y + az = a2
 a) Discutelo segun los valores de a
 b) Resuelve, si es posible, el sistema para a = 1 y a = −2",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,A4,"x − y + 2z = 5
+2020,mates_II,modelo_2,4,"x − y + 2z = 5
 Considera el punto P (1, 0, −1) y la recta r ≡
 x − z = 1
 a) Determina el punto simetrico de P respecto de la recta r
 √
 b) Calcula el punto de la recta r que dista 6 unidades de P",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,B5,"|x|
+2020,mates_II,modelo_2,5,"|x|
 Sea f la funcion definida por f (x) = para x = 2
 2 − x
 a) Estudia la derivabilidad de f 
 b) Determina los intervalos de crecimiento y de decrecimiento de f",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,B6,"Considera las funciones f, g : R → R definidas por f (x) = −4x + 2 y g(x) = −x2 + 2x + c
+2020,mates_II,modelo_2,6,"Considera las funciones f, g : R → R definidas por f (x) = −4x + 2 y g(x) = −x2 + 2x + c
 a) Halla el valor de c sabiendo que sus graficas se cortan en el punto en el que g alcanza su maximo
 b) Para c = −3, calcula el area de la region limitada por ambas graficas",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,B7,"√ 
+2020,mates_II,modelo_2,7,"√ 
 − 1 − 3
 2 2
 Considera la matriz A = 
  √ 
 3 − 1
 2 2
-a) Calcula A37 y A41
+a) Calcula A3 y A41
 b) Halla el determinante de la matriz 3A52(At)4, donde At es la matriz traspuesta de A",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_2,B8,"Considera los vectores u = (2, 1, 0), v = (1, 0, −1) y w = (a, b, 1)
+2020,mates_II,modelo_2,8,"Considera los vectores u = (2, 1, 0), v = (1, 0, −1) y w = (a, b, 1)
 a) Halla a y b sabiendo que los tres vectores son linealmente dependientes y que w es ortogonal a u
 b) Para a = 1, calcula el valor o valores de b para que el volumen del paralelepipedo formado por dichos vectores
 sea de 6 unidades cubicas",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_2.pdf
-2020,mates_II,modelo_3,A1,"x3
-Considera la funcion f definida por f (x) = para x = 1, −1
-x2 − 1
+2020,mates_II,modelo_3,1,"x3
+Considera la funcion f definida por f (x) = para x = , −
+x2 − 
 a) Estudia y halla las asintotas de la grafica de f 
 b) Determina los intervalos de crecimiento y de decrecimiento de f",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,A2,"Determina la unica funcion derivable f : R → R que cumple que f (0) = 1, f (0) = 1 y f (x) = ex(x + 2)",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,A3,"1 0 x 2
+2020,mates_II,modelo_3,2,"Determina la unica funcion derivable f : R → R que cumple que f (0) = 1, f (0) = 1 y f (x) = ex(x + )",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
+2020,mates_II,modelo_3,3,"1 0 x 2
 2 1 1
 Considera A = , B = −1 m , X = y y C = −2 
 1 0 1
-1 1 z 3
+1 1 z 
 a) Determina los valores de m para los que AB no tiene inversa
 b) Determina los valores de m para los que BA no tiene inversa
 c) Para m = 0, resuelve, si es posible, el sistema dado por BAX = C y halla una solucion en la que x + y + z = 0",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,A4,"Considera los puntos A(t, 2, −1), B(0, 1, 1), C(−1, 0, 2) y D(2, 3, −t − 1)
+2020,mates_II,modelo_3,4,"Considera los puntos A(t, 2, −1), B(0, 1, 1), C(−1, 0, 2) y D(2, 3, −t − 1)
 a) Calcula el valor o valores de t para que el volumen del tetraedro de vertices A, B, C, D sea 5 unidades cubicas
 b) Para t = 0, calcula la distancia del punto A a la recta determinada por los puntos B y C",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,B5,"Se sabe que la funcion f : R → R dada por f (x) = ax3 + bx2 + cx + d tiene un punto critico en x = 0, que su
+2020,mates_II,modelo_3,5,"Se sabe que la funcion f : R → R dada por f (x) = ax3 + bx2 + cx + d tiene un punto critico en x = 0, que su
 grafica pasa por (0, 3) y que la recta y = −2x + 2 es tangente a dicha grafica en el punto de abscisa x = 1 Calcula
 a, b, c y d",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,B6,"Calcula el valor de a > 0 para que el area comprendida entre la parabola y = 3x2 − 2ax y el eje de abscisas sea
+2020,mates_II,modelo_3,6,"Calcula el valor de a > 0 para que el area comprendida entre la parabola y = 3x2 − 2ax y el eje de abscisas sea
 4 unidades cuadradas",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,B7,"1 1 2 1
+2020,mates_II,modelo_3,7,"1 1 2 1
 Considera las matrices A = y B = 
 1 2 2 0
 a) Sabiendo que una matriz X verifica que X3AX = B2, halla los posibles valores de su determinante
 b) Determina, si existe, una matriz Y que verifique A2Y B−1 = A",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_3,B8,"Considera el punto A(0, 1, −2) y los planos π ≡ 2x − y − z + 5 = 0 y π ≡ x + 5y − 6z − 4 = 0
+2020,mates_II,modelo_3,8,"Considera el punto A(0, 1, −2) y los planos π ≡ 2x − y − z + 5 = 0 y π ≡ x + 5y − 6z − 4 = 0
 1 2
 a) Halla el punto simetrico de A respecto de π 
 1
 b) Determina la recta que pasa por A y es paralela a π y π 
 1 2",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_3.pdf
-2020,mates_II,modelo_4,A1,"Considera la funcion f : R → R dada por f (x) = ex(x2 − 5x + 6) Determina los intervalos de concavidad y de
+2020,mates_II,modelo_4,1,"Considera la funcion f : R → R dada por f (x) = ex(x2 − 5x + 6) Determina los intervalos de concavidad y de
 convexidad de f y los puntos de inflexion de su grafica",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,A2,"¿ π
-Calcula x sen2(x) dx
+2020,mates_II,modelo_4,2,"¿ π
+Calcula x sen(x) dx
 0",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,A3,"Considera el sistema de ecuaciones dado por AX = B siendo
+2020,mates_II,modelo_4,3,"Considera el sistema de ecuaciones dado por AX = B siendo
 1 −2 1 x 2
 A = m 4 −2 , X = y y B = 2m 
-0 m + 2 −3 z 1
+0 m + 2 − z 1
 a) Discute el sistema segun los valores de m
 b) Para m = −2, ¿existe alguna solucion con z = 0? En caso afirmativo, calculala En caso negativo, justifica la
 respuesta",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,A4,"4x − 3y + 4z = 1
+2020,mates_II,modelo_4,4,"x − 3y + z = 1
 Considera el plano π ≡ x − y + az = 0 y la recta r ≡
 3x − 2y + z = 0
 a) Halla a sabiendo que π es paralelo a r
 b) Determina el plano perpendicular a r que pasa por el punto P (1, 2, 3)",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,B5,"Sea la funcion derivable f : R → R definida por
+2020,mates_II,modelo_4,5,"Sea la funcion derivable f : R → R definida por
  e2ax−4b si x < 1
 f (x) =
  1 − x lnx si x ≥ 1
 (ln denota la funcion logaritmo neperiano)
 a) Determina los valores de a y b
 b) Halla la ecuacion de la recta tangente a la grafica de f en el punto de abscisa x = 2",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,B6,"Considera las funciones f, g : R → R definidas por f (x) = |x| y g(x) = x2 − 2
+2020,mates_II,modelo_4,6,"Considera las funciones f, g : R → R definidas por f (x) = |x| y g(x) = x2 − 2
 a) Calcula los puntos de corte de las graficas de f y g Esboza el recinto que determinan
 b) Determina el area del recinto anterior",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,B7,"1 2 3 x
+2020,mates_II,modelo_4,7,"1 2 3 x
 Considera A = 0 0 2 y X = y 
 0 1 1 z
 a) Halla los valores de λ tales que |A − λI| = 0, donde I es la matriz identidad de orden 3
 b) Para λ = 1, resuelve el sistema dado por (A − λI)X = 0 ¿Existe alguna solucion tal que z = 1? En caso
 afirmativo, calculala En caso negativo, justifica la respuesta",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_4,B8,"x y + 1 z + 2
+2020,mates_II,modelo_4,8,"x y + 1 z + 2
 Considera el plano π ≡ x − y + z = 2 y la recta r ≡ = = 
 2 1 −1
 a) Calcula la distancia entre r y π
 b) Halla la ecuacion general del plano perpendicular a π que contiene a r",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_4.pdf
-2020,mates_II,modelo_5,A1,"Sea f : R → R la funcion definida por f (x) = (5 − x)ex−4 Determina los puntos de la grafica de f cuya recta
+2020,mates_II,modelo_5,1,"Sea f : R → R la funcion definida por f (x) = (5 − x)ex−4 Determina los puntos de la grafica de f cuya recta
 tangente tiene pendiente maxima",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,A2,"1
+2020,mates_II,modelo_5,2,"1
 Considera la funcion f : R → R definida por f (t) =
 1 + et
 ¿
@@ -2611,73 +3623,73 @@ a) Calcula f (t)dt (Sugerencia: efectua el cambio de variable x = 1 + et)
 ¿ x g(x)
 b) Se define g(x) = f (t)dt Calcula lim
 0 x→0 x",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,A3,"−my + z = 1
+2020,mates_II,modelo_5,3,"−my + z = 1
 Considera el sistema de ecuaciones 5x + 2y + mz = 0
- my + (m − 3)z = −3
+ my + (m − )z = −
 a) Discute el sistema en funcion de m
 b) Para m = 0, resuelve el sistema Calcula, si es posible, una solucion en la que y = 5",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,A4,"x = −1 − λ
+2020,mates_II,modelo_5,4,"x = −1 − λ
 Considera los puntos A(1, 0, 1), B(−1, 0, 2) y O(0, 0, 0), y la recta r ≡ y = λ
  z = 2
 a) Calcula la distancia del punto A a la recta r
 b) Determina el area del triangulo de vertices A, B y O",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,B5,"Se sabe que la funcion f : R → R dada por
+2020,mates_II,modelo_5,5,"Se sabe que la funcion f : R → R dada por
 f (x) = ax3 + bx2 + cx − 1,
 tiene un punto critico en x = 2 y que la recta normal a su grafica en el punto de abscisa x = 1 es y = 1 x + 3 
 2 2
 Calcula a, b y c",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,B6,"¿
+2020,mates_II,modelo_5,6,"¿
 Calcula cos(lnx) dx (ln denota la funcion logaritmo neperiano)",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,B7,"1 −1 m 5 3
+2020,mates_II,modelo_5,7,"1 −1 m 5 3
 Considera A = m 2 −3 , B = −1 y C = 1 
 m − 1 0 4 2 0
 a) Determina los valores de m para los que la ecuacion AX + B = C tiene solucion unica
 b) Para m = 0, halla X tal que AX + B = C",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_5,B8,"x = 3 + λ
+2020,mates_II,modelo_5,8,"x = 3 + λ
 Considera el plano π ≡ 2x − y + z − 3 = 0, la recta r ≡ y = 1 − 2λ y el punto P (1, 1, 2)
  z = −2 − λ
 a) Determina la ecuacion general del plano perpendicular a π, paralelo a r y que pasa por el punto P 
 b) Calcula el punto simetrico de P respecto de la recta r",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_5.pdf
-2020,mates_II,modelo_6,A1,"x2 − 2x − 3
-Considera la funcion f definida por f (x) = para x = 1, −1
-x2 − 1
+2020,mates_II,modelo_6,1,"x2 − 2x − 3
+Considera la funcion f definida por f (x) = para x = , −
+x2 − 
 a) Estudia y halla las asintotas de la grafica de f 
 b) Determina los intervalos de crecimiento y de decrecimiento de f",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,A2,"Calcula a > 0 sabiendo que el area de la region determinada por la grafica de la funcion f (x) = xe3x, el eje de
+2020,mates_II,modelo_6,2,"Calcula a > 0 sabiendo que el area de la region determinada por la grafica de la funcion f (x) = xe3x, el eje de
 1
 abscisas y la recta x = a vale 
 9",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,A3,"1 −1 m + 2
+2020,mates_II,modelo_6,3,"1 −1 m + 2
 Considera la matriz A = 0 1 m + 1 
 m 0 5
 a) Estudia el rango de A segun los valores de m
 b) Para m = 2, calcula la inversa de 2020A",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,A4,"Siendo a = 0, considera las rectas
+2020,mates_II,modelo_6,4,"Siendo a = 0, considera las rectas
 z − 1 x − 3 y − 3 z + 1
 r ≡ x − 1 = y − 2 = y s ≡ = =
 a −a −1 2
 a) Estudia la posicion relativa de ambas rectas segun los valores de a
 b) Para a = 2, determina las ecuaciones de la recta que pasa por el punto de corte de r y s y es perpendicular a
 ambas",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,B5,"sen x
+2020,mates_II,modelo_6,5,"sen x
 Sea f : [0, 2π] → R la funcion definida por f (x) = 
 2 − cos x
 a) Halla los extremos absolutos de f (abscisas donde se obtienen y valores que se alcanzan)
 π
 b) Determina la ecuacion de la recta tangente y de la recta normal a la grafica de f en el punto de abscisa x = 
 3",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,B6,"3x2 + 4
+2020,mates_II,modelo_6,6,"3x2 + 4
 Sea f la funcion dada por f (x) = para x = 2
 (x − 2)2
 ¿
 a) Calcula f (x) dx
 b) Calcula la primitiva de f cuya grafica pasa por el punto (3, 5)",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,B7,"1 1 1 a x
+2020,mates_II,modelo_6,7,"1 1 1 a x
 Considera A = 1 0 1 , B = 2a y X = y 
 4 1 4 3a z
 a) Discute el sistema dado por AX = B, segun los valores de a
 b) Para a = 0, resuelve el sistema dado por AX = B Calcula, si es posible, una solucion en la que y + z = 4",PDF/examenes_mates_II/2020_mates_II/2020_mates_II_modelo_6.pdf
-2020,mates_II,modelo_6,B8,"x + y = 0
+2020,mates_II,modelo_6,8,"x + y = 0
 Se considera el punto A(1, −2, 0) y la recta r ≡
 y − 3 z + 2 = 0
 a) Calcula la ecuacion del plano que pasa por A y es perpendicular a r
