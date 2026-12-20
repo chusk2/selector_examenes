@@ -122,7 +122,7 @@ def split_exercises_2024(exam_text: str) -> list:
     exam_text = normalize_text(exam_text)
 
     # separar por página u opción al principio de línea
-    option_pattern = r"^BLOQUE\s[A-D]|pagina [12]"
+    option_pattern = r"^BLOQUE\s(?:[A-D])|pagina [12]"
     option_statements = re.split(option_pattern, exam_text, flags=re.M)
     # limpiar fragmentos extraidos
     option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDAD" in i]
@@ -130,7 +130,7 @@ def split_exercises_2024(exam_text: str) -> list:
     # extraer ejercicios de cada trozo de opción
     exercises_list = []
     # patrón para reconocer el ejercicio
-    exercise_pattern = r"EJERCICIO\s*(\d{1})"
+    exercise_pattern = r"EJERCICIO\s*(\d{1})\.?"
     # en cada página, extraer sus ejercicios
     # página 1: opción A, página 2: opción B
     for exam_option, option_text in zip(["A", "B", "C", "D"], option_statements):
@@ -142,6 +142,43 @@ def split_exercises_2024(exam_text: str) -> list:
 
     return exercises_list
 
+def split_exercises_2025(exam_text: str) -> list:
+    
+    exam_text = normalize_text(exam_text)
+
+    # patrones de corte de bloque o página nueva
+    block_options = [
+        # PARTE OBLIGATORIA para modelo 2026
+        "^PARTE OBLIGATORIA. Resuelve los dos ejercicios siguientes:",
+        "^BLOQUE OBLIGATORIO\\. Resuelve el siguiente ejercicio:",
+        "^BLOQUE CON OPTATIVIDAD \\d{1}\\. Resuelve solo uno de los siguientes ejercicios:",
+        # modelo 2026 incluye una 3a página con tabla distribución normal
+        "^pagina [123]"
+        ]
+    
+    block_pattern = r"|".join(block_options)
+    block_statements = re.split(block_pattern, exam_text, flags=re.M)
+
+    # limpiar fragmentos extraidos
+    block_statements = [i.strip() for i in block_statements[1:] if not "UNIVERSIDAD" in i]
+
+    # extraer ejercicios de cada bloque
+    exercise_pattern = r"EJERCICIO\s*(\d{1}\.\d{1}|\d{1})\.?"
+    exercises_list = []
+
+    for block, exercises_text in zip("ABCD", block_statements):
+        # ejercicios del bloque
+        exercises = re.split(exercise_pattern, exercises_text, flags=re.M)
+        # eliminar elementos vacíos
+        exercises = [i for i in exercises if i]
+        # guardar los ejercicios con su bloque y número
+        exercise_numbers = exercises[::2]
+        exercise_statements = exercises[1::2]
+        for num, st in zip(exercise_numbers, exercise_statements):
+            clean_st = re.sub(r"\s*\(\d+(?:,\d{1,2})? puntos?\)", "", st)
+            exercises_list.append(f"{block}{num} - {clean_st.strip()}")
+
+    return exercises_list
 
 def get_exam_information(file: Path) -> tuple:
     # year
@@ -160,15 +197,11 @@ def get_exam_information(file: Path) -> tuple:
 
 
 def get_exercise_number(st, year):
-    if year <= 2019:
-        return st[:2]
-    elif year <= 2024:
-        return st[0]
-    elif year == 2025:
+    if year <= 2025:
         return st[:2]
     else:
-        # 2026: 1A, 1B, 2A, 3A, 3B
-        return st[:2]
+        # 2026: A1, A2, B3.1, B3.2
+        return st[:4].replace("-", "").strip()
 
 
 def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
