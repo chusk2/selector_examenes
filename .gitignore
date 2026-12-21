@@ -1,11 +1,12 @@
 .vscode/
 *.zip
 __pycache__
-*.pdf
-*.png
+# *.pdf
+# *.png
 *_quimica*
 .DS_Store
 notebooks/classify/temas/
 api-key
 ZIP/
-PDF/
+PDF/*
+!PDF/mates_II_overwrite_exception_files/
