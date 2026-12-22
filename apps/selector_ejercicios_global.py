@@ -60,7 +60,10 @@ st.set_page_config(layout="wide", page_title="Selector ejercicios PAU")
 
 st.title("Ejercicios de PAU Andalucía")
 
-selected_topic = None
+for key in ["selected_year_key", "selected_subject_key", "selected_topic_key"]:
+    if key not in st.session_state:
+        st.session_state[key] = None
+
 selected_exercise = None
 
 with st.container(horizontal=True, vertical_alignment="center"):
@@ -77,10 +80,10 @@ with st.container(horizontal=True, vertical_alignment="center"):
     selected_subject = st.selectbox(
         label="Asignatura",
         options=subjects,
-        #format_func=lambda x: subjects_formatted.get(x),
+        format_func=lambda x: subjects_formatted.get(x),
         index=None,
         placeholder="Elige una asignatura",
-        width="stretch",
+        key="selected_subject_key"
     )
 
     # con año seleccionado, añadir la máscara y habilitar widget de convocatoria
@@ -198,8 +201,9 @@ if selected_year or selected_topic:
             exercise_id = f"{row.year}_{row.exam}_{row.exercise_number}"
             nt_key = (f"reassigned_topic_selection_key_{exercise_id}_"
                       f"{'-'.join(exercise_topics)}")
+            available_topics = sorted(df[df.subject == selected_subject].topic.unique())
             st.multiselect(label="Nuevo tema",
-                         options=sorted(filtered_df.topic.unique()),
+                         options=available_topics,
                          format_func=beautify_topic,
                          default=exercise_topics,
                          key=nt_key)
