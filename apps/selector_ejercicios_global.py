@@ -5,6 +5,56 @@ import streamlit as st
 
 ROOT = Path("~/code/selector_examenes").expanduser()
 
+TOPICS = {
+    'quimica': {
+        'Formulación': 'Formulación',
+        'configuracion_electronica': 'Configuración electrónica',
+        'redox': 'Redox',
+        'reactividad_organica': 'Reactividad orgánica',
+        'termoquimica': 'Termoquímica',
+        'solubilidad': 'Solubilidad',
+        'acido_base': 'Ácido base',
+        'cantidad_quimica': 'Cantidad química',
+        'enlace_quimico': 'Enlace químico',
+        'equilibrio_quimico': 'Equilibrio químico',
+        'cinetica': 'Cinética',
+        'propiedades_periodicas': 'Propiedades periódicas'
+    },
+    'mates_II': {
+        'funciones': 'Funciones',
+        'integrales': 'Integrales',
+        'algebra': 'Álgebra',
+        'geometría': 'Geometría',
+        'distribucion_normal_binomial': 'Distribución normal binomial',
+        'probabilidad': 'Probabilidad',
+    },
+    'mates_ccss': {
+        'programacion_lineal': 'Programación lineal',
+        'matrices': 'Matrices',
+        'funciones': 'Funciones',
+        'probabilidad': 'Probabilidad',
+        'inferencia_estadistica': 'Inferencia estadística',
+        'contraste_hipotesis': 'Contraste hipótesis',
+        'muestreo': 'Muestreo',
+        'distribucion_normal': 'Distribución normal',
+        'distribucion_binomial': 'Distribución binomial',
+        'sistemas_ecuaciones': 'Sistemas ecuaciones'
+    },
+    'fisica': {
+        'campo_gravitatorio': 'Campo gravitatorio',
+        'optica_fisica': 'Óptica física',
+        'induccion_magnetica': 'Inducción magnética',
+        'fisica_moderna': 'Física moderna',
+        'campo_electrico': 'Campo eléctrico',
+        'fisica_nuclear': 'Física nuclear',
+        'plano_inclinado': 'Plano inclinado',
+        'movimiento_ondulatorio': 'Movimiento ondulatorio',
+        'movimiento_armonico_simple': 'Movimiento armónico simple',
+        'campo_magnetico': 'Campo magnético',
+        'optica_geometrica': 'Óptica geométrica'
+    }
+}
+
 
 @st.cache_data
 def load_data(csv_file, mtime):
@@ -80,7 +130,7 @@ with st.container(horizontal=True, vertical_alignment="center"):
     selected_subject = st.selectbox(
         label="Asignatura",
         options=subjects,
-        format_func=lambda x: subjects_formatted.get(x),
+        format_func=lambda x: subjects_formatted[x],
         index=None,
         placeholder="Elige una asignatura",
         key="selected_subject_key"
@@ -88,7 +138,7 @@ with st.container(horizontal=True, vertical_alignment="center"):
 
     # con año seleccionado, añadir la máscara y habilitar widget de convocatoria
     if selected_subject:
-        mask &= df.subject == selected_subject
+        mask &= (df.subject == selected_subject)
     
     # seleccionar un ejercicio en particular
     years = sorted(df.year.unique(), reverse=True)
@@ -102,9 +152,9 @@ with st.container(horizontal=True, vertical_alignment="center"):
 
     # con año seleccionado, añadir la máscara y habilitar widget de convocatoria
     if selected_year:
-        mask &= df.year == selected_year
+        mask &= (df.year == selected_year)
 
-    # CONVOCATORIA
+    # EXAMEN
     modelos_selected_year = sorted(
         df.loc[mask, "exam"].unique())
 
@@ -118,22 +168,24 @@ with st.container(horizontal=True, vertical_alignment="center"):
 
     # con convocatoria seleccionada, añadir la máscara y habilitar widget de ejercicio
     if selected_exam:
-        mask &= df.exam == selected_exam
+        mask &= (df.exam == selected_exam)
 
     # TEMA
     available_topics = sorted(df.loc[mask, "topic"].dropna().unique())
 
-    selected_topic = st.selectbox(
-        label="Tema",
-        placeholder="Selecciona tema",
-        options=available_topics,
-        format_func=beautify_topic,
-        index=None
-    )
+    if selected_subject:
+        selected_topic = st.selectbox(
+            label="Tema",
+            placeholder="Selecciona tema",
+            options=available_topics,
+            format_func=lambda x: TOPICS[selected_subject][x],
+            index=None,
+            disabled=not selected_subject
+        )
 
-    # con ejercicio seleccionado, añadir la máscara
-    if selected_topic:
-        mask &= df.topic == selected_topic
+        # con ejercicio seleccionado, añadir la máscara
+        if selected_topic:
+            mask &= (df.topic == selected_topic)
 
     # EJERCICIO
     available_exercises = sorted(df.loc[mask, "exercise_number"].unique())
@@ -148,7 +200,7 @@ with st.container(horizontal=True, vertical_alignment="center"):
 
     # con ejercicio seleccionado, añadir la máscara
     if selected_exercise:
-        mask &= df.exercise_number == selected_exercise
+        mask &= (df.exercise_number == selected_exercise)
 
 # show only not reviewed
 if st.toggle("Not Reviewed?"):
@@ -157,7 +209,7 @@ if st.toggle("Not Reviewed?"):
 # lista de ejercicios multitema
 multitopic_rows = (df
                    .dropna(subset=["topic"])
-                   .groupby(["year", "exam", "exercise_number"])["topic"]
+                   .groupby(["year", "subject", "exam", "exercise_number"])["topic"]
                    .agg(lambda x: sorted(x.unique()))
 )
 
@@ -170,7 +222,7 @@ filtered_df = (df[mask]
 # y al mismo tiempo, mostrar la lista de temas que tiene asignados
 
 # mostrar los ejercicios del examen o ejercicio específico
-if selected_year or selected_topic:
+if selected_year or selected_subject:
     modelo_string = selected_exam if selected_exam else "todos los exámenes"
     topic_string = (
         beautify_topic(selected_topic) if selected_topic else "todos los temas"
@@ -183,7 +235,7 @@ if selected_year or selected_topic:
         # obtener lista de temas asociados al ejercicio
         exercise_topics = multitopic_rows.get(
             (row.year, row.exam, row.exercise_number), [row.topic])
-        topics_string = ", ".join(t.replace("_", " ") for t in exercise_topics)
+        topics_string = ", ".join(TOPICS[selected_subject][t].lower() for t in exercise_topics)
         # preparar el string del nombre del ejercicio
         exercise_name = (
             f"{row.year} - examen {row.exam.replace('_', ' ')}, "
