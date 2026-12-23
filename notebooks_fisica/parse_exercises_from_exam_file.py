@@ -23,7 +23,7 @@ def extract_exercises_from_pdf(file: Path) -> str:
     with pdfplumber.open(file) as pdf:
         for page in pdf.pages:
             # page_text = extract_text_from_page(page)
-            page_text = page.extract_text()
+            page_text = page.extract_text() + "\n"
 
             match = re.search(start_string, page_text)
 
