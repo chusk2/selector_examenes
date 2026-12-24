@@ -9,5 +9,5 @@ notebooks/classify/temas/
 api-key
 ZIP/
 PDF/*
-!PDF/mates_II_overwrite_exception_files/
-!PDF/mates_II_overwrite_exception_files/**
+!PDF/*_overwrite_exception_files/
+!PDF/*_overwrite_exception_files/**
