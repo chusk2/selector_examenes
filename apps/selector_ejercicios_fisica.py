@@ -40,7 +40,7 @@ def encode_topic(topic):
     return topic.replace(" ", "_").lower()
 
 
-CSV_PATH = ROOT / "CSV/fisica/fisica_all_classified_exercises.csv"
+CSV_PATH = ROOT / "CSV/fisica/fisica_classified.csv"
 df = load_data(CSV_PATH, CSV_PATH.stat().st_mtime)
 
 # años de exámenes
