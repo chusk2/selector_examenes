@@ -24105,31 +24105,6 @@ terrestre y una masa de 0,107 veces la masa de la Tierra. Determine: i) (0,5 pun
 de un objeto que en la Tierra pesa 400 N; ii) (1 punto) la velocidad de escape desde la superficie de Marte.
 g = 9,8 m s-2; R = 6370 km
 T",PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1.pdf,campo_gravitatorio,PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1_exercise_images/2026_fisica_modelo_1_ejercicio_A).png,
-2026,Modelo 1,fisica,B),"CAMPO ELECTROMAGNÉTICO
-Responda a1 o a2
-a1) Considere una espira cuadrada de lado a, que se encuentra a una distancia d de un hilo recto muy largo por el
-que circula una corriente I constante. La espira y el hilo son coplanarios. Razone, ayudándose de un esquema, si se
-produce corriente inducida y justifique el sentido de esta si: i) (0,5 puntos) la espira se mueve paralela al hilo;
-ii) (0,5 puntos) la espira se mueve alejándose perpendicularmente al hilo a velocidad constante.
-a2) En los tratamientos de protónterapia, se utilizan campos eléctricos uniformes para acelerar protones y dirigirlos
-hacia tejidos tumorales. Un protón se encuentra inicialmente en reposo en una región donde existe un campo eléctrico
-uniforme. i) (0,5 puntos) Razone, ayudándose de un esquema, hacia dónde se moverá el protón si se deja libre en
-dicho campo. ii) (0,5 puntos) Razone cómo varían las energías potencial y cinética del protón en su movimiento.PRUEBA DE ACCESO A LA UNIVERSIDAD Y PRUEBA DE
-ADMISIÓN FÍSICA
-ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
-CURSO 2025-2026
-Responda b1 o b2
-b1) Una placa de inducción calienta una base metálica (idealizada como una espira circular conductora) mediante un
-campo magnético variable. El campo magnético, uniforme en la zona de la espira y perpendicular a su plano, viene
-dado por B(t) = 1,2∙10-3 sen(2πf t) (T), con f = 25 kHz. La espira tiene un radio de 12 cm y una resistencia de 0,4 Ω.
-i) (0,5 puntos) Obtenga la expresión de la fuerza electromotriz inducida en función del tiempo. ii) (0,5 puntos) Calcule
-la intensidad de corriente inducida en función del tiempo y su valor máximo. iii) (0,5 puntos) ¿Qué le sucede a la
-intensidad de corriente máxima si la frecuencia f disminuye en un factor 10? Razone todas sus respuestas.
-b2) Dos cargas iguales q = q = +2 μC se sitúan en los puntos A(2,0) y B(0,3) m, respectivamente. i) (0,75 puntos)
-1 2
-Haga un esquema y calcule el vector campo eléctrico en el punto C(2,3) m. ii) (0,75 puntos) Calcule el potencial
-eléctrico en el punto medio entre las cargas.
-k = 9·109 N m2 C-2",PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1.pdf,induccion_magnetica,PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1_exercise_images/2026_fisica_modelo_1_ejercicio_B).png,
 2026,Modelo 1,fisica,C),"VIBRACIONES Y ONDAS
 Responda a y b
 a) i) (0,5 puntos) Represente gráficamente, en función de la posición, las energías cinética, potencial y mecánica de
@@ -24319,3 +24294,53 @@ c) Calcule la energía reticular del NaCl a partir de los siguientes datos:
 Entalpía de sublimación del Na(s) = 109 kJ/mol; Entalpía de disociación del Cl₂(g) = 242 kJ/mol;
 Energía de ionización del Na(g) = 496 kJ/mol; Afinidad electrónica del Cl(g) = − 348 kJ/mol;
 Entalpía de formación del NaCl(s) = − 411 kJ/mol",PDF/examenes_quimica/2021_quimica/2021_quimica_modelo_2.pdf,enlace_quimico,PDF/examenes_quimica/2021_quimica/2021_quimica_modelo_2_exercise_images/2021_quimica_modelo_2_ejercicio_B3.png,True
+2026,Modelo 1,fisica,B),"CAMPO ELECTROMAGNÉTICO
+Responda a1 o a2
+a1) Considere una espira cuadrada de lado a, que se encuentra a una distancia d de un hilo recto muy largo por el
+que circula una corriente I constante. La espira y el hilo son coplanarios. Razone, ayudándose de un esquema, si se
+produce corriente inducida y justifique el sentido de esta si: i) (0,5 puntos) la espira se mueve paralela al hilo;
+ii) (0,5 puntos) la espira se mueve alejándose perpendicularmente al hilo a velocidad constante.
+a2) En los tratamientos de protónterapia, se utilizan campos eléctricos uniformes para acelerar protones y dirigirlos
+hacia tejidos tumorales. Un protón se encuentra inicialmente en reposo en una región donde existe un campo eléctrico
+uniforme. i) (0,5 puntos) Razone, ayudándose de un esquema, hacia dónde se moverá el protón si se deja libre en
+dicho campo. ii) (0,5 puntos) Razone cómo varían las energías potencial y cinética del protón en su movimiento.PRUEBA DE ACCESO A LA UNIVERSIDAD Y PRUEBA DE
+ADMISIÓN FÍSICA
+ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
+CURSO 2025-2026
+Responda b1 o b2
+b1) Una placa de inducción calienta una base metálica (idealizada como una espira circular conductora) mediante un
+campo magnético variable. El campo magnético, uniforme en la zona de la espira y perpendicular a su plano, viene
+dado por B(t) = 1,2∙10-3 sen(2πf t) (T), con f = 25 kHz. La espira tiene un radio de 12 cm y una resistencia de 0,4 Ω.
+i) (0,5 puntos) Obtenga la expresión de la fuerza electromotriz inducida en función del tiempo. ii) (0,5 puntos) Calcule
+la intensidad de corriente inducida en función del tiempo y su valor máximo. iii) (0,5 puntos) ¿Qué le sucede a la
+intensidad de corriente máxima si la frecuencia f disminuye en un factor 10? Razone todas sus respuestas.
+b2) Dos cargas iguales q = q = +2 μC se sitúan en los puntos A(2,0) y B(0,3) m, respectivamente. i) (0,75 puntos)
+1 2
+Haga un esquema y calcule el vector campo eléctrico en el punto C(2,3) m. ii) (0,75 puntos) Calcule el potencial
+eléctrico en el punto medio entre las cargas.
+k = 9·109 N m2 C-2",PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1.pdf,induccion_magnetica,PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1_exercise_images/2026_fisica_modelo_1_ejercicio_B).png,True
+2026,Modelo 1,fisica,B),"CAMPO ELECTROMAGNÉTICO
+Responda a1 o a2
+a1) Considere una espira cuadrada de lado a, que se encuentra a una distancia d de un hilo recto muy largo por el
+que circula una corriente I constante. La espira y el hilo son coplanarios. Razone, ayudándose de un esquema, si se
+produce corriente inducida y justifique el sentido de esta si: i) (0,5 puntos) la espira se mueve paralela al hilo;
+ii) (0,5 puntos) la espira se mueve alejándose perpendicularmente al hilo a velocidad constante.
+a2) En los tratamientos de protónterapia, se utilizan campos eléctricos uniformes para acelerar protones y dirigirlos
+hacia tejidos tumorales. Un protón se encuentra inicialmente en reposo en una región donde existe un campo eléctrico
+uniforme. i) (0,5 puntos) Razone, ayudándose de un esquema, hacia dónde se moverá el protón si se deja libre en
+dicho campo. ii) (0,5 puntos) Razone cómo varían las energías potencial y cinética del protón en su movimiento.PRUEBA DE ACCESO A LA UNIVERSIDAD Y PRUEBA DE
+ADMISIÓN FÍSICA
+ANDALUCÍA, CEUTA, MELILLA y CENTROS en MARRUECOS
+CURSO 2025-2026
+Responda b1 o b2
+b1) Una placa de inducción calienta una base metálica (idealizada como una espira circular conductora) mediante un
+campo magnético variable. El campo magnético, uniforme en la zona de la espira y perpendicular a su plano, viene
+dado por B(t) = 1,2∙10-3 sen(2πf t) (T), con f = 25 kHz. La espira tiene un radio de 12 cm y una resistencia de 0,4 Ω.
+i) (0,5 puntos) Obtenga la expresión de la fuerza electromotriz inducida en función del tiempo. ii) (0,5 puntos) Calcule
+la intensidad de corriente inducida en función del tiempo y su valor máximo. iii) (0,5 puntos) ¿Qué le sucede a la
+intensidad de corriente máxima si la frecuencia f disminuye en un factor 10? Razone todas sus respuestas.
+b2) Dos cargas iguales q = q = +2 μC se sitúan en los puntos A(2,0) y B(0,3) m, respectivamente. i) (0,75 puntos)
+1 2
+Haga un esquema y calcule el vector campo eléctrico en el punto C(2,3) m. ii) (0,75 puntos) Calcule el potencial
+eléctrico en el punto medio entre las cargas.
+k = 9·109 N m2 C-2",PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1.pdf,campo_electrico,PDF/examenes_fisica/2026_fisica/2026_fisica_modelo_1_exercise_images/2026_fisica_modelo_1_ejercicio_B).png,True
