@@ -1,0 +1,165 @@
+UNIVERSIDADES DE ANDALUCÍA
+| PRUEBA DE ACCESO A LA UNIVERSIDAD
+Cs Andalacia CURSO 2008-2009
+
+MATEMÁTICAS II
+
+a) Duración: 1 hora y 30 minutos.
+
+b) Tienes que elegir entre realizar únicamente los cuatro ejercicios de la
+Opción A. o realizar únicamente los cuatro ejercicios de la Opción B.
+
+c) La puntuación de cada pregunta está indicada en la misma.
+
+Instrucciones:
+
+d) Contesta de forma razonada y escribe ordenadamente y con letra clara.
+
+e) Se permitirá el uso de calculadoras que no sean programables, gráficas ni con
+capacidad para almacenar o transmitir datos. No obstante, todos los procesos
+conducentes a la obtención de resultados deben estar suficientemente justifi-
+
+cados.
+
+Ejercicio 1.- [2'5 puntos] Se considera la función f : [1, +00) —>R definida por
+
+Hu) =Vv22*—zx+xw
+
+Determina la asíntota de la gráfica de f.
+
+1
+Ejercicio 2.- La curva y = ¿e divide al rectángulo de vértices A = (0,0), B = (2,0), C = (2,1) y
+D = (0, 1) en dos recintos.
+
+(a) [075 puntos] Dibuja dichos recintos.
+(b) [1”75 puntos] Halla el área de cada uno de ellos.
+
+Ejercicio 3.-
+(a) [175 puntos] Discute según los valores del parámetro A el siguiente sistema
+
+3 + Ay = 0
+z + Az = A
+TH Yy+3z= 1
+
+(b) [075 puntos] Resuélvelo para A= 0.
+
+Ejercicio 4.- Considera el punto P(1,0, 0), la recta r definida por z—3= 7 = me y la recta s
+
+definida por (x, y, z) = (1,1, 0) + A(-1,2, 0).
+
+(a) [125 puntos] Estudia la posición relativa de r y s.
+
+(b) [125 puntos] Halla la ecuación del plano que pasando por P es paralelo a r y s.
+
+UNIVERSIDADES DE ANDALUCÍA
+| PRUEBA DE ACCESO A LA UNIVERSIDAD
+andalucia CURSO 2008-2009
+
+MATEMÁTICAS 11
+
+a) Duración: 1 hora y 30 minutos.
+
+b) Tienes que elegir entre realizar únicamente los cuatro ejercicios de la
+Opción A o realizar únicamente los cuatro ejercicios de la Opción B.
+
+c) La puntuación de cada pregunta está indicada en la misma.
+
+Instrucciones:
+d) Contesta de forma razonada y escribe ordenadamente y con letra clara.
+
+e) Se permitirá el uso de calculadoras que no sean programables, gráficas ni con
+capacidad para almacenar o transmitir datos. No obstante, todos los procesos
+conducentes a la obtención de resultados deben estar suficientemente justifi-
+
+cados.
+
+Ejercicio 1.- [2'5 puntos] De entre todos los rectángulos cuya área mide 16 cm?, determina las dimen-
+siones del que tiene diagonal de menor longitud.
+
+Ejercicio 2.- [2'5 puntos] Sea f la función definida por
+
+T
+==
+
+Halla la primitiva F' de f que cumple F(0) = 3. (Sugerencia: utiliza el cambio de variable t = za),
+
+Ejercicio 3.- [25 puntos] Sean las matrices
+
+1-2 1 2. 1
+A=| -2 -1 1 m3) y C=l 1-2
+1 0-1 0 3
+
+Determina la matriz X que verifica AX — B?=2C (B* es la matriz traspuesta de B).
+
+Ejercicio 4.- Considera la recta r definida por
+
+r—y+3 = 0
+r+y-z-1 = 0
+y la recta s definida por
+2y +1 = 0
+2243 = 0
+
+(a) [1*5 puntos] Determina la ecuación del plano que contiene a r y es paralelo a s.
+
+(b) [1 punto] ¿Existe algún plano que contenga a r y sea perpendicular a 5? Razona la respuesta.
+
+UNIVERSIDADES DE ANDALUCÍA
+| PRUEBA DE ACCESO A LA UNIVERSIDAD
+de Andalucia CURSO 2008-2009
+
+MATEMÁTICAS II
+
+CRITERIOS ESPECÍFICOS DE CORRECCIÓN
+
+CRITERIOS GENERALES. Los criterios esenciales de valoración de un ejercicio serán el planteamiento
+razonado y la ejecución técnica del mismo. La mera descripción del planteamiento sin la resolución efectiva no es
+suficiente para obtener una valoración completa del ejercicio. También se tendrá en cuenta lo siguiente:
+
+- En los ejercicios en los que se pida expresamente una deducción razonada, la mera aplicación de una fórmula
+no será suficiente para obtener una valoración completa de los mismos.
+
+- Los estudiantes pueden utilizar calculadoras; no obstante, todos los procesos conducentes a la obtención de
+resultados deben estar suficientemente razonados.
+
+- Los errores cometidos en un apartado, por ejemplo en el cálculo del valor de un cierto parámetro, no se
+tendrán en cuenta en la calificación de los apartados posteriores que puedan verse afectados, siempre que
+resulten ser de una complejidad equivalente.
+
+- Los errores no conceptuales en las operaciones se penalizarán con un máximo del 10% de la nota total del
+ejercicio.
+- La presentación clara y ordenada del ejercicio se valorará positivamente.
+
+- Si se realizan ejercicios de las dos opciones, sólo se evaluarán los ejercicios de la misma opción que el primero
+que aparezca físicamente en el papel de examen.
+
+CRITERIOS ESPECÍFICOS PARA ESTE MODELO. La evaluación se realizará según el desglose
+de las puntuaciones que se hace a continuación. Si algún apartado no se menciona específicamente, su puntuación
+es la que figura en el enunciado del ejercicio correspondiente.
+
+Cuando se dice: “x puntos por A”, hay que interpretar que se deben conceder x puntos si lo que se dice en la
+frase A está hecho o estudiado correctamente, incluyendo, si así se pide en el enunciado, la justificación oportuna.
+
+Ejercicio 1.- Hasta 1 punto por obtener la pendiente de la asíntota.
+
+Ejercicio 2.- (a) Lo indicado en el enunciado.
+
+(b) Hasta 1 punto por el cálculo de una de las áreas.
+
+Ejercicio 3.- (a) Hasta 0'5 puntos por calcular los valores de A. Hasta 025 puntos por el caso compatible
+determinado.
+
+(b) Lo indicado en el enunciado.
+
+Ejercicio 4.- (a) Lo indicado en el enunciado.
+
+(b) Hasta 075 puntos por el planteamiento.
+
+Ejercicio 1.- Hasta 1'25 puntos por el planteamiento. Hasta 0'5 puntos por la justificación de mínimo.
+
+Ejercicio 2.- Hasta 1 punto por efectuar el cambio. Hasta 0'5 puntos por el cálculo de la constante.
+Ejercicio 3.- Si despeja la matriz X' simbólicamente, hasta 1 punto. Si calcula A”!, hasta 0'75 puntos.
+
+Ejercicio 4.- (a) Hasta 075 puntos por el planteamiento.
+
+(b) Lo indicado en el enunciado.
+
