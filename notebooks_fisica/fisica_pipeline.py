@@ -169,7 +169,7 @@ def run_stage_1() -> None:
     log(f"PDF renombrados: {len(original_paths)}")
 
     # 1.8) exportar el CSV de rutas
-    df_paths = (pd.DataFrame(original_paths.items(), columns=["original_path", "renamed_path"])
+    df_paths = (pd.DataFrame(original_paths.items(), columns=["renamed_path", "original_path"])
                 .sort_values("renamed_path"))
     CSV_FOLDER.mkdir(parents=True, exist_ok=True)
     df_paths[["renamed_path", "original_path"]].to_csv(PATHS_CSV, index=False)
@@ -291,7 +291,24 @@ def run_stage_3() -> None:
     df = df.explode("topic")
     log(f"Filas añadidas por empate de temas: {len(df) - exercises_count}")
 
-    # 3.4) resumen por tema y ejercicios sin clasificar
+    # 3.4) añadir columna con nombre del tema acentuado
+    TEMAS_FISICA = {
+    "campo_gravitatorio": "campo gravitatorio",
+    "plano_inclinado": "plano inclinado",
+    "campo_electrico": "campo eléctrico",
+    "campo_magnetico": "campo magnético",
+    "induccion_magnetica": "inducción magnética",
+    "movimiento_ondulatorio": "movimiento ondulatorio",
+    "movimiento_armonico_simple": "movimiento armónico simple",
+    "optica_fisica": "óptica física",
+    "optica_geometrica": "óptica geométrica",
+    "fisica_nuclear": "física nuclear",
+    "fisica_moderna": "física moderna",
+    }
+
+    df["topic_denormalized"] = df.topic.apply(lambda x: TEMAS_FISICA.get(x))
+
+    # 3.5) resumen por tema y ejercicios sin clasificar
     for topic, count in df.topic.value_counts().items():
         log(f"    {topic}: {count}")
     unclassified = df[df.topic.isna()]
@@ -299,7 +316,7 @@ def run_stage_3() -> None:
     for row in unclassified.itertuples():
         log(f"    {row.year} - {row.exam} - {row.exercise_number}")
 
-    # 3.5) exportar
+    # 3.6) exportar
     df.to_csv(CLASSIFIED_CSV, index=False, encoding="utf-8")
     log(f"Guardado {CLASSIFIED_CSV.relative_to(ROOT)} ({len(df)} filas)")
 
@@ -403,7 +420,7 @@ def continuation_bbox(page, x0, bottom_limit, pattern):
     ]
 
 
-def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -> None:
+def crop_exercises(pdf_path, df, start_coordinates, output_folder:str | Path) -> None:
     """Recorta cada ejercicio del examen y lo guarda como PNG.
 
     start_coordinates: lista de dicts con 'page' (índice de página), 'top', 'bottom', 'x0'
@@ -424,6 +441,13 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
       paso 6: continuación en la página siguiente (si el ejercicio no cabe en una)
       pasos 7-9: margen blanco, contorno y guardado
     """
+
+    # filtered dataframe for file
+    df = df[df.file == pdf_path.name].sort_values("exercise_number")
+    # one row per exercise, joining its topics
+    topics_by_exercise = (df.groupby("exercise_number")["topic_denormalized"]
+                          .agg(lambda s: ", ".join(s.dropna()).replace("_", " ")))
+
     # la carpeta se prepara una sola vez (acepta str o Path)
     destination_folder = Path(output_folder)
     destination_folder.mkdir(exist_ok=True, parents=True)
@@ -432,7 +456,7 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
     pattern = re.compile("|".join(CUT_LINES))
     # en la página siguiente, además, cierran la continuación "Instrucciones" y
     # "OPCIÓN B" (exámenes antiguos: la página 2 empieza con la otra opción)
-    continuation_pattern = re.compile("|".join(CUT_LINES + CONTINUATION_CUT_LINES))
+    pattern_continuacion = re.compile("|".join(CUT_LINES + CONTINUATION_CUT_LINES))
 
     with pdfplumber.open(pdf_path) as pdf:
         # ordenamos por página y luego por altura, por si vienen desordenados.
@@ -440,7 +464,7 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
         # la altura. Resultado: orden de lectura del examen. Importa porque más
         # abajo se da por hecho que el ejercicio index + 1 es el siguiente.
         start_coordinates = sorted(start_coordinates, key=lambda w: (w["page"], w["top"]))
-        exercise_numbers = parser.get_exercise_numbers(pdf_path, df)
+        
         for index, exercise_start in enumerate(start_coordinates):
             page = pdf.pages[exercise_start["page"]]
 
@@ -449,19 +473,19 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
             #    este es el último), el final de la página
             next_exercise = start_coordinates[index + 1] if index + 1 < len(start_coordinates) else None
             if next_exercise and next_exercise["page"] == exercise_start["page"]:
-                bottom_limit = next_exercise["top"]
+                limite_inf = next_exercise["top"]
             else:
-                bottom_limit = page.height
+                limite_inf = page.height
 
             # zona "en bruto" del ejercicio: de su inicio al límite provisional.
             # page.crop() no pinta nada: es una "ventana" sobre la página, y sus
             # objetos conservan las coordenadas de la página completa (no empiezan
-            # en 0), por eso luego se pueden comparar con bottom_limit directamente
-            zone = page.crop((0, exercise_start["top"], page.width, bottom_limit))
+            # en 0), por eso luego se pueden comparar con limite_inf directamente
+            zone = page.crop((0, exercise_start["top"], page.width, limite_inf))
 
             # 2) AFINAR EL LÍMITE: se comprueba cada línea de la zona, de arriba abajo.
             #    Si una línea es de corte ("PREGUNTA 2.- ...", pie "PRUEBA DE ACCESO..."),
-            #    el ejercicio termina justo por encima de ella: bottom_limit pasa a ser
+            #    el ejercicio termina justo por encima de ella: limite_inf pasa a ser
             #    el "top" de esa línea.
             #    - top > inicio + 1: la línea tiene que estar POR DEBAJO de la primera
             #      línea del ejercicio. Así se salta la propia línea de inicio (el
@@ -470,27 +494,27 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
             #      por si dos funciones calculan esa línea con unas décimas de diferencia.
             #    - break: con la primera que aparece (la más alta) ya tenemos el límite;
             #      si siguiéramos, podríamos bajar hasta un pie y meter cabeceras.
-            #    OJO: aquí solo cambia el NÚMERO bottom_limit; el objeto zone sigue
+            #    OJO: aquí solo cambia el NÚMERO limite_inf; el objeto zone sigue
             #    siendo la zona en bruto. El límite nuevo se aplica en el paso 3.
-            #    ends_on_page: True si el ejercicio termina en esta página
+            #    cortado_en_pagina: True si el ejercicio termina en esta página
             #    (siguiente ejercicio o línea de corte); si no, puede seguir en la
             #    página siguiente (paso 6).
-            ends_on_page = bottom_limit < page.height
+            cortado_en_pagina = limite_inf < page.height
             for line in zone.extract_text_lines():
                 if line["top"] > (exercise_start["top"] + 1) and re.search(pattern, line["text"]):
-                    bottom_limit = line["top"]
+                    limite_inf = line["top"]
                     # un pie de página ("PRUEBA DE ACCESO") no cierra el ejercicio
-                    ends_on_page = not re.search(PAGE_FOOTER, line["text"])
+                    cortado_en_pagina = not re.search(PAGE_FOOTER, line["text"])
                     break
 
             # 3) BORDE INFERIOR REAL: se sacan las palabras de la zona en bruto y se
             #    filtran con el límite afinado (solo las que empiezan por encima).
-            #    actual_bottom es el "bottom" de la palabra que queda más abajo.
+            #    bottom_real es el "bottom" de la palabra que queda más abajo.
             #    Se usa < y no <= porque page.crop() incluye lo que TOCA el borde:
-            #    la primera línea de lo que viene después tiene top == bottom_limit.
+            #    la primera línea de lo que viene después tiene top == limite_inf.
             #    (Solo cuenta texto: una figura por debajo de la última palabra se cortaría.)
-            zone_words = [w for w in zone.extract_words() if w["top"] < bottom_limit]
-            actual_bottom = max(w["bottom"] for w in zone_words)
+            zone_words = [w for w in zone.extract_words() if w["top"] < limite_inf]
+            bottom_real = max(w["bottom"] for w in zone_words)
 
             # caja de recorte [izquierda, arriba, derecha, abajo], en puntos PDF.
             # Es lista y no tupla porque el paso 4 modifica bbox[1].
@@ -499,7 +523,7 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
                 max(exercise_start["x0"] - SIDE_MARGIN, 0),
                 max(exercise_start["top"] - TOP_MARGIN, 0),
                 page.width - 2,
-                min(actual_bottom - BOTTOM_TRIM, page.height),
+                min(bottom_real - BOTTOM_TRIM, page.height),
             ]
 
             # 4) BORDE SUPERIOR SIN PISAR EL TEXTO DE ARRIBA.
@@ -523,7 +547,7 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
 
             # 5) IMAGEN de la zona, recortada en vertical a la tinta
             #    (ver render_region)
-            parts = [render_region(page, bbox)]
+            partes = [render_region(page, bbox)]
 
             # 6) CONTINUACIÓN EN LA PÁGINA SIGUIENTE: si el ejercicio llega al final
             #    de la página sin que nada lo cierre, se busca su continuación en la
@@ -531,29 +555,29 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
             #    Si el siguiente ejercicio empieza en esa página, la continuación
             #    termina como mucho en su "top".
             next_page_index = exercise_start["page"] + 1
-            if not ends_on_page and next_page_index < len(pdf.pages):
+            if not cortado_en_pagina and next_page_index < len(pdf.pages):
                 next_page = pdf.pages[next_page_index]
                 if next_exercise and next_exercise["page"] == next_page_index:
-                    next_limit = next_exercise["top"]
+                    limite_siguiente = next_exercise["top"]
                 else:
-                    next_limit = next_page.height
+                    limite_siguiente = next_page.height
                 cont_bbox = continuation_bbox(next_page, exercise_start["x0"],
-                                              next_limit, continuation_pattern)
+                                              limite_siguiente, pattern_continuacion)
                 if cont_bbox:
-                    parts.append(render_region(next_page, cont_bbox))
+                    partes.append(render_region(next_page, cont_bbox))
 
-            # se apilan las parts en vertical, separadas por PART_GAP_PX
-            parts = [p for p in parts if p is not None]
+            # se apilan las partes en vertical, separadas por PART_GAP_PX
+            partes = [p for p in partes if p is not None]
             img = Image.new(
                 "RGB",
-                (max(p.width for p in parts),
-                 sum(p.height for p in parts) + PART_GAP_PX * (len(parts) - 1)),
+                (max(p.width for p in partes),
+                 sum(p.height for p in partes) + PART_GAP_PX * (len(partes) - 1)),
                 "white",
             )
             y = 0
-            for part in parts:
-                img.paste(part, (0, y))
-                y += part.height + PART_GAP_PX
+            for parte in partes:
+                img.paste(parte, (0, y))
+                y += parte.height + PART_GAP_PX
 
             # 7) BORDE BLANCO.
             #    border=(horizontal, vertical), como fila por columna:
@@ -562,10 +586,17 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
             img = ImageOps.expand(img, border=(0, PADDING_PX), fill="white")
 
             # 7b) FOOTER: grey line + text below the exercise
-            # datos del ejercicio: asignatura, año, modelo
-            subject, year, exam = parser.get_exam_info(pdf_path)
-            ex_number = exercise_numbers[index]
-            footer_text = f"{subject.title()} - {year} - {exam.replace("_", " ").title()}, ejercicio {ex_number}"
+            # get exercise info: subject, year, exam
+            year, subject, exam= df[["year", "subject", "exam"]].iloc[0]
+            exam = exam.replace("_", " ").title()
+            year = int(year)
+            # get exercise number and topic            
+            ex_number = topics_by_exercise.index[index]
+            topic = topics_by_exercise.iloc[index]
+            # create footer
+            footer_text = f"{subject.title()} - {year} - {exam}, ejercicio {ex_number}"
+            if topic:
+                footer_text += f", {topic}"
             # fuente del pie: DejaVu Sans Bold (libre, licencia en fonts/DejaVu-LICENSE.txt),
             # cargada desde la carpeta fonts/ del proyecto (ROOT / "fonts/DejaVuSans-Bold.ttf")
             font = ImageFont.truetype(ROOT / "fonts/DejaVuSans-Bold.ttf", size=32)
@@ -585,8 +616,8 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder: str | Path) -
 
             # 8) margen extra para el contorno: el grosor del trazo más un tercio del
             #    radio, para que la curva de las esquinas no pise el texto
-            border_margin = BORDER_WIDTH + CORNER_RADIUS // 3
-            img = ImageOps.expand(img, border=border_margin, fill="white")
+            margen_borde = BORDER_WIDTH + CORNER_RADIUS // 3
+            img = ImageOps.expand(img, border=margen_borde, fill="white")
 
             # 9) contorno negro con esquinas redondeadas, dibujado sobre ese margen.
             #    La caja termina en width-1 / height-1 porque los píxeles van de 0 a width-1
@@ -636,7 +667,9 @@ def run_stage_4() -> None:
 
     # 4.1) cargar los ejercicios clasificados y ordenar las columnas
     df = pd.read_csv(CLASSIFIED_CSV)
-    df = df[["year", "exam", "subject", "exercise_number", "topic", "statement", "file"]]
+    df = df[["year", "exam", "subject", "exercise_number", "topic_denormalized", "statement", "file"]].copy()
+    # sin imagen hasta que se recorte: si un examen falla, sus filas quedan en None
+    df["img_path"] = None
 
     # 4.2) recortar todos los exámenes; si uno falla, se avisa y se sigue
     exam_files = sorted(EXAMS_PATH.rglob("*.pdf"))
@@ -653,8 +686,7 @@ def run_stage_4() -> None:
 
     # 4.3) resumen
     log(f"Imágenes generadas: {images_count}. Exámenes con error: {len(failed_files)}")
-    if "img_path" in df.columns:
-        log(f"Filas sin imagen: {df.img_path.isna().sum()}")
+    log(f"Filas sin imagen: {df.img_path.isna().sum()}")
 
     # 4.4) exportar
     df.to_csv(IMAGES_CSV, index=False, encoding="utf-8")
