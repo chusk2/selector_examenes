@@ -4357,8 +4357,8 @@ b) Una onda tiene por ecuación:
 y(x,t) = 2·sen(3π t – π x + 3π/2) (SI)
 i) Determine los valores de la amplitud, periodo, longitud de onda y velocidad de propagación de la onda ii) Calcule
 razonadamente, para un determinado instante t, la diferencia de fase entre dos puntos separados una distancia de
-1 m
-C2 a) Un rayo de luz monocromática aumenta de velocidad al pasar de un medio a otro distinto i) Justifique cómo
+1 m",2022_fisica_modelo_4.pdf,C1
+2022,modelo_4,"a) Un rayo de luz monocromática aumenta de velocidad al pasar de un medio a otro distinto i) Justifique cómo
 afecta ese cambio de medio a la longitud de onda y a la frecuencia del rayo ii) Justifique si el cambio del medio
 citado puede dar lugar a una reflexión total
 b) Un haz de luz monocromática con longitud de onda de 6·10-7 m incide desde el aire con un ángulo de incidencia de
@@ -4367,7 +4367,7 @@ de un esquema: i) el ángulo de refracción en el vidrio y en el agua; ii) la lo
 rayo en el vidrio y en el agua
 n = 1; n = 1,50; n = 1,33; c = 3·108 m s-1
 aire vidrio agua
-D) FÍSICA DEL SIGLO XX",2022_fisica_modelo_4.pdf,C1
+D) FÍSICA DEL SIGLO XX",2022_fisica_modelo_4.pdf,C2
 2022,modelo_4,"a) Se tienen dos partículas 1 y 2 con la misma energía cinética Se sabe, además, que la masa de la partícula 2
 es igual a 1836 veces la masa de la partícula 1 Indique cuál de las dos partículas tiene una mayor longitud de
 onda de De Broglie asociada y explique por qué
@@ -5050,6 +5050,15 @@ eléctrico externo
 b) En una muestra radiactiva se desintegran las cuatro quintas partes de sus núcleos en tres días Determine
 razonadamente: i) su periodo de semidesintegración; ii) el tiempo necesario para que la actividad inicial de la
 muestra se reduzca al 15%",2024_fisica_modelo_1.pdf,D2
+2024,modelo_2,"a) Una partícula pu ntual de masa m está situada en el punto A(d,0) y otra de masa 2m está situada en el punto
+B(-d,0) Deduzc a razonadamente la expresión del campo gravitatorio en el origen de coordenadas y represéntelo
+
+b) Un triángulo equilátero de lado 6 m se sitúa con su base sobre el eje OX En los dos vértices de dicha base se
+sitúan dos partículas puntuales de masa 3 kg Calcule razonadamente: i) el campo gravitatorio creado por las dos
+masas en el tercer vértice, ayudándose de un esquema; ii) el potencial gravitatorio en ese tercer vértice, asumiendo
+que en el infinito el potencial es nulo; iii) el trabajo realizado por el campo gravitatorio para traer una masa de 1 kg
+desde el infinito hasta ese punto Justifique el signo del trabajo
+G=6,67·10-11 N m2 kg-2",2024_fisica_modelo_2.pdf,A1
 2024,modelo_2,"a) El perihelio (P) y el afelio (A) son los puntos de la órbita elíptica de la Tierra que se encuentran más cerca y
 más lejos del Sol, respectivamente, siendo r y r las distancias de la Tierra al Sol en P y en A Encuentre
 P A
