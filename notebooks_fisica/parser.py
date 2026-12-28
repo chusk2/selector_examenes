@@ -57,7 +57,7 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
     elif exam_year <= 2024:
         pattern = r"^[A-D][1-2]\.?" # A1.
     elif exam_year <= 2026:
-        pattern = r"[A-D]\)"
+        pattern = r"^[A-D]\)"
 
     # split exam_text using exercise number pattern
     exercises = re.split(pattern, exam_text, flags=re.MULTILINE)
@@ -85,22 +85,20 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
 
 
 def clean_exercise_statement(st, year):
-    if "PRUEBA DE EVALUACIÓN" in st:
-        prueba_position = st.find("PRUEBA DE EVALUACIÓN")
-        st = st[:prueba_position]
+    # remove only the page header: the exercise may continue after it
+    st = re.sub(r"^PRUEBA DE (?:ACCESO|EVALUACIÓN).*?CURSO ?\d{4}-\d{4}[ \t]*\n?",
+                "", st, flags=re.MULTILINE | re.DOTALL)
 
-    # eliminar Opción A / B
-    st = re.sub(r"Opci[oó]n [AB]", "", st)
+    # remove the trailing "OPCIÓN B" and whatever follows it
+    st = re.sub(r"^OPCI[ÓO]N [AB].*\Z", "", st, flags=re.MULTILINE | re.DOTALL)
 
+    # remove the title of the next block: "C) ONDAS..."
     if year >= 2021:
-        block_name_position = re.search(r"^[A-D]\)", st, flags=re.MULTILINE)
-        if block_name_position:
-            block_name_position = block_name_position.start()
-            return st[:block_name_position].strip()
-        else:
-            return st.strip()
-    else:
-        return st.strip()
+        block_title = re.search(r"^[A-D]\)", st, flags=re.MULTILINE)
+        if block_title:
+            st = st[:block_title.start()]
+
+    return st.strip()
 
 ## Extraer número de ejercicio a partir del texto del enunciado.
 # Año 2010-19: A1, A2, A3, A4, B1, B2, B3, B4  
@@ -124,7 +122,7 @@ def get_exercise_number(row):
     
     else: 
         exercise_number = row.statement[:2]
-    statement = row.statement[5:].strip()
+        statement = row.statement[5:].strip()
 
     return exercise_number, statement
 
@@ -153,7 +151,7 @@ def get_exam_info(file):
     return subject, year, exam
 
 
-def get_exam_exercise_numbers(file, df):
+def get_exercise_numbers(file, df):
     _, year, exam = get_exam_info(file)
 
     exercises = (df[(df.year == year) & (df.exam == exam)]

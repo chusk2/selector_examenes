@@ -2,7 +2,6 @@
     "campo_gravitatorio": [
             "satelite",
             "gravitatori[ao]",
-            "campo",
             "orbita",
             "periodo",
             "planeta",
