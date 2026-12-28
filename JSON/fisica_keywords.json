@@ -2,7 +2,6 @@
     "campo_gravitatorio": [
             "satelite",
             "gravitatori[ao]",
-            "campo",
             "orbita",
             "periodo",
             "planeta",
@@ -42,7 +41,7 @@
         "no se desvie",
         "trayectorias? circular(es)?",
         "periodo del movimiento",
-        "campo magnetico variable",
+        "campo magnetico uniforme",
         "hilo conductor",
         "hilo rectilineo",
         "rectiline[ao]",
@@ -58,6 +57,8 @@
 
     "induccion_magnetica" :[
         "espira",
+        "bobina",
+        "campo magnetico variable",
         "flujo magnetico",
         "flujo",
         "f\\.?e\\.?m",
@@ -76,9 +77,11 @@
     ],
 
     "movimiento_armonico_simple" : [
-        "movimiento armonico",
-        "resorte",
-        "muelle"
+        "movimientos? armonicos?",
+        "oscilador(?:es)? armonicos?\\s?(?:simples?)?",
+        "resortes?",
+        "muelle",
+        "constante (?:elastica )?k\\b"
         ],
 
     "optica_fisica" :[

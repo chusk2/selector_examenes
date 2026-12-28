@@ -1,0 +1,62 @@
+ARCHIVOS DE SOBRESCRITURA - EXÁMENES DE FÍSICA
+==============================================
+
+QUÉ ES ESTA CARPETA
+-------------------
+Contiene versiones corregidas de los exámenes oficiales que no se pueden
+procesar tal como vienen en los ZIP de la Junta de Andalucía. Sustituyen a
+los originales en PDF/examenes_fisica.
+
+
+POR QUÉ HAY QUE SOBRESCRIBIR
+----------------------------
+El texto de los ejercicios y sus imágenes se obtienen buscando en el texto
+del PDF la etiqueta con la que empieza cada ejercicio ("1.", "A1."...). Si el
+PDF no tiene texto, o le falta una etiqueta, el ejercicio no se detecta: no
+aparece ni en los CSV ni entre las imágenes recortadas, y no salta ningún
+error que avise de ello.
+
+Además, el notebook 01_extract_and_rename_files.ipynb borra
+PDF/examenes_fisica y la crea de nuevo a partir de los ZIP. Una corrección
+hecha directamente en esa carpeta se pierde al volver a ejecutarlo. Por eso
+las correcciones se guardan aquí, y el último paso del notebook las copia
+encima de los originales.
+
+
+ARCHIVOS
+--------
+2014_fisica/2014_fisica_modelo_2.pdf
+    Problema:   el original es un documento escaneado: sus páginas son
+                imágenes, sin texto que se pueda extraer.
+    Corrección: versión del mismo examen con capa de texto.
+    Sin ella:   no se detecta ninguno de los 8 ejercicios del examen.
+
+2014_fisica/2014_fisica_modelo_2.txt
+    Transcripción del mismo examen. Sirve de consulta: los notebooks actuales
+    leen el PDF, no este archivo.
+
+2024_fisica/2024_fisica_modelo_2.pdf
+    Problema:   en el original falta la etiqueta "A1."; el primer ejercicio
+                empieza directamente por "a)".
+    Corrección: se ha añadido "A1." delante de "a)". El resto del examen no
+                se ha modificado.
+    Sin ella:   se pierde el ejercicio A1 y solo se detectan 7 de los 8.
+
+
+CÓMO AÑADIR OTRA CORRECCIÓN
+---------------------------
+1. Guardar el PDF corregido con la misma subcarpeta y el mismo nombre que
+   tiene en PDF/examenes_fisica:
+       AAAA_fisica/AAAA_fisica_modelo_N.pdf
+2. Ejecutar los notebooks 01 a 04, en orden.
+3. Comprobar que el examen tiene todos sus ejercicios en
+   CSV/fisica/fisica_classified.csv y en su carpeta de imágenes.
+4. Anotar el archivo y el motivo en este documento.
+
+
+PRECAUCIÓN
+----------
+El número de modelo se asigna según el orden alfabético de los archivos de
+cada ZIP. Si cambia el contenido de un ZIP, la numeración puede cambiar, y
+la corrección sustituiría a un examen distinto. En ese caso, hay que
+comprobar que cada archivo de esta carpeta sigue correspondiendo a su modelo.
