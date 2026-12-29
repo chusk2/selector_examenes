@@ -81,7 +81,7 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
     else:
         # concatenate exercise number and exercise statement
         # exercises start from index 1
-        exercises_list = [f"{ex_number.replace(".", "")} - {exercise.replace(".", "").strip()}" for ex_number, exercise in zip(exercise_numbers, exercises[1:])]
+        exercises_list = [f"{ex_number.replace(".", "")} - {exercise.strip().lstrip(". ")}" for ex_number, exercise in zip(exercise_numbers, exercises[1:])]
 
     return exercises_list
 
@@ -167,13 +167,12 @@ def get_exercise_numbers(file, df):
 
 
 def parse_exam_into_df(file: Path) -> pd.DataFrame:
-    year, subject, exam = get_exam_info(file)
+    subject, year, exam = get_exam_info(file)
     exam_text = extract_text(file)
     exercises = split_exercises(exam_text, year)
     exercises_list = []
     for ex in exercises:
-        exercise_number = get_exercise_number(ex, year)
-        statement = ex.replace(exercise_number, "").replace(".", "").strip()
+        exercise_number, statement = ex.split(" - ", 1)
         exercises_list.append({
             "year": year,
             "subject" : subject,
