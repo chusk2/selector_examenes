@@ -1,0 +1,181 @@
+4)
+
+UNIVERSIDADES DE ANDALUCÍA
+MY | PRUEBA DE ACCESO A LA UNIVERSIDAD
+e Andalucia CURSO 2008-2009
+
+MATEMÁTICAS II
+
+a) Duración: 1 hora y 30 minutos.
+
+b) Tienes que elegir entre realizar únicamente los cuatro ejercicios de la
+Opción A o realizar únicamente los cuatro ejercicios de la Opción B.
+
+c) La puntuación de cada pregunta está indicada en la misma.
+Instrucciones:
+d) Contesta de forma razonada y escribe ordenadamente y con letra clara.
+
+e) Se permitirá el uso de calculadoras que no sean programables, gráficas ni con
+capacidad para almacenar o transmitir datos. No obstante, todos los procesos
+conducentes a la obtención de resultados deben estar suficientemente justifi-
+
+cados.
+
+Ejercicio 1.- [25 puntos] Calcula el siguiente límite (In denota logaritmo neperiano),
+1% 1 2
+ím l === =—
+2>1AUn(2) 221
+
+Ejercicio 2.- Sea f : R —R la función definida por f(x) = x|x — 1|.
+
+(a) [0*5 puntos] Esboza la gráfica de f.
+
+(b) [075 puntos] Comprueba que la recta de ecuación y = z es la recta tangente a la gráfica de f en
+el punto de abscisa x = 0.
+
+(c) [1725 puntos] Calcula el área del recinto limitado por la gráfica de f y la de dicha tangente.
+
+Ejercicio 3.- Sean F,, Fa, F3 las filas primera, segunda y tercera, respectivamente, de una matriz B de
+orden 3, cuyo determinante vale -2. Calcula, indicando las propiedades que utilices:
+
+(a) [0'5 puntos] El determinante de B”!.
+(b) [05 puntos] El determinante de (B*)*  (B* es la matriz traspuesta de B).
+(c) [05 puntos] El determinante de 2B.
+
+(d) [1 punto] El determinante de una matriz cuadrada cuyas filas primera, segunda y tercera son,
+respectivamente, 5F, — F3, 3F3, Fa.
+
+xr = 1
+Ejercicio 4.- [25 puntos] Se considera la recta r definida por 4 y = 1 y la recta s definida
+z = A-2
+T= p
+porx+ y = p-1 Halla la ecuación de la recta perpendicular común a r y s.
+
+!l
+
+Z —1
+
+y
+| UNIVERSIDADES DE ANDALUCÍA
+WWW | PRUEBA DE ACCESO A LA UNIVERSIDAD
+
+de Andalucía CURSO 2008-2009
+
+MATEMÁTICAS II
+
+a) Duración: 1 hora y 30 minutos.
+
+b) Tienes que elegir entre realizar únicamente los cuatro ejercicios de la
+Opción A. o realizar únicamente los cuatro ejercicios de la Opción B.
+
+c) La puntuación de cada pregunta está indicada en la misma.
+
+Instrucciones:
+d) Contesta de forma razonada y escribe ordenadamente y con letra clara.
+
+e) Se permitirá el uso de calculadoras que no sean programables, gráficas ni con
+capacidad para almacenar o transmitir datos. No obstante, todos los procesos
+conducentes a la obtención de resultados deben estar suficientemente justifi-
+cados.
+
+Opción B
+
+Ejercicio 1.- Sea f : R — R la función definida por
+1
+-1
+Ha)=3 *
+
+a? —3x—1 si z>0
+
+(a) [075 puntos] Estudia su continuidad y derivabilidad.
+(b) [125 puntos] Determina sus asíntotas y sus extremos relativos.
+
+(c) [05 puntos] Esboza la gráfica de f.
+
+Ejercicio 2.- Considera la curva de ecuación y = 1? — 3x.
+(a) [05 puntos] Halla la ecuación de la recta tangente a la curva en el punto de abscisa a =—1.
+
+(b) [2 puntos] Calcula el área del recinto limitado por la curva dada y la recta y = 2.
+
+Ejercicio 3.- [25 puntos] Una empresa envasadora ha comprado un total de 1500 cajas de pescado en
+tres mercados diferentes, a un precio por caja de 30, 20 y 40 euros respectivamente. El coste total de la
+operación ha sido de 40500 euros. Calcula cuánto ha pagado la empresa en cada mercado, sabiendo que
+en el primero de ellos se ha comprado el 30% de las cajas.
+
+T+y =
+
+2
+y+z =0 y la recta s que pasa por los puntos
+
+Ejercicio 4.- Considera la recta r definida por [
+A(2,1,0) y B(1,0,—1).
+(a) [1 punto] Estudia la posición relativa de ambas rectas.
+
+(b) [175 puntos] Determina un punto C de la recta r tal que los segmentos CA y CB sean perpendi-
+culares.
+
+UNIVERSIDADES DE ANDALUCÍA
+ON | PRUEBA DE ACCESO A LA UNIVERSIDAD
+anaatacia CURSO 2008-2009
+
+CRITERIOS ESPECÍFICOS DE CORRECCIÓN
+
+CRITERIOS GENERALES. Los criterios esenciales de valoración de un ejercicio serán el planteamiento
+razonado y la ejecución técnica del mismo. La mera descripción del planteamiento sin la resolución efectiva no es
+suficiente para obtener una valoración completa del ejercicio. También se tendrá en cuenta lo siguiente:
+
+MATEMÁTICAS II
+
+- En los ejercicios en los que se pida expresamente una deducción razonada, la mera aplicación de una fórmula
+no será suficiente para obtener una valoración completa de los mismos.
+
+- Los estudiantes pueden utilizar calculadoras; no obstante, todos los procesos conducentes a la obtención de
+resultados deben estar suficientemente razonados.
+
+- Los errores cometidos en un apartado, por ejemplo en el cálculo del valor de un cierto parámetro, no se
+tendrán en cuenta en la calificación de los apartados posteriores que puedan verse afectados, siempre que
+resulten ser de una complejidad equivalente.
+
+- Los errores no conceptuales en las operaciones se penalizarán con un máximo del 10% de la nota total del
+ejercicio.
+- La presentación clara y ordenada del ejercicio se valorará positivamente.
+
+- Si se realizan ejercicios de las dos opciones, sólo se evaluarán los ejercicios de la misma opción que el primero
+que aparezca físicamente en el papel de examen.
+
+CRITERIOS ESPECÍFICOS PARA ESTE MODELO. La evaluación se realizará según el desglose
+de las puntuaciones que se hace a continuación. Si algún apartado no se menciona específicamente, su puntuación
+es la que figura en el enunciado del ejercicio correspondiente.
+
+Cuando se dice: “x puntos por A”, hay que interpretar que se deben conceder x puntos si lo que se dice en la
+
+frase A está hecho o estudiado correctamente, incluyendo, si así se pide en el enunciado, la justificación oportuna.
+
+Ejercicio 1.- Hasta 0'5 puntos por expresar el límite como un cociente. Hasta 0”75 puntos por cada,
+aplicación de la regla de L'Hópital.
+
+Ejercicio 2.- Lo indicado en el enunciado para los apartados (a) y (b).
+
+(c) Hasta 0”75 puntos por expresar el área en forma integral. Hasta 025 puntos por la primitiva.
+
+Ejercicio 3.- Lo indicado en el enunciado para los apartados (a), (b) y (c).
+
+(d) Hasta 0'5 puntos por usar la propiedad de linealidad.
+
+Ejercicio 4.- Hasta 125 puntos por el planteamiento.
+
+Ejercicio 1.- (a) Hasta 025 puntos por el estudio de la continuidad.
+
+(b) Hasta 0'5 puntos por las asíntotas.
+
+(c) Lo indicado en el enunciado.
+
+Ejercicio 2.- (a) Lo indicado en el enunciado.
+
+(b) Hasta 1 punto por expresar el área como una integral. Hasta 0'5 puntos por la primitiva.
+Ejercicio 3.- Hasta 1'25 puntos por el planteamiento. Hasta 1 punto por resolver el sistema.
+
+Ejercicio 4.- (a) Lo indicado en el enunciado.
+
+(b) Hasta 075 puntos por el planteamiento.
+

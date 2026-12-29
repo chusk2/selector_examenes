@@ -8,4 +8,6 @@ __pycache__
 notebooks/classify/temas/
 api-key
 ZIP/
-PDF/
+PDF/*
+!PDF/*_overwrite_exception_files/
+!PDF/*_overwrite_exception_files/**
