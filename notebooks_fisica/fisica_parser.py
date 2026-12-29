@@ -1,5 +1,7 @@
 import re
 from pathlib import Path
+
+import pandas as pd
 import pdfplumber
 
 ROOT = Path("~/code/selector_examenes").expanduser()
@@ -162,3 +164,23 @@ def get_exercise_numbers(file, df):
 
     # A1, A2... B4: alphabetical order matches the reading order of the exam
     return sorted(exercises)
+
+
+def parse_exam_into_df(file: Path) -> pd.DataFrame:
+    year, subject, exam = get_exam_info(file)
+    exam_text = extract_text(file)
+    exercises = split_exercises(exam_text, year)
+    exercises_list = []
+    for ex in exercises:
+        exercise_number = get_exercise_number(ex, year)
+        statement = ex.replace(exercise_number, "").replace(".", "").strip()
+        exercises_list.append({
+            "year": year,
+            "subject" : subject,
+            "exam": exam,
+            "exercise_number": exercise_number,
+            "statement": statement,
+            "file" : Path.relative_to(file, ROOT)
+        })
+            
+    return pd.DataFrame(exercises_list).sort_values(["year", "exam", "exercise_number"])
