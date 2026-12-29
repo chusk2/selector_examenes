@@ -1,13 +1,13 @@
 import re
 from pathlib import Path
-from math import ceil
-import pdfplumber
+
 import pandas as pd
+import pdfplumber
 
 ROOT = Path("~/code/selector_examenes").expanduser()
 
 
-def extract_exercises_from_pdf(file: Path) -> str:
+def extract_text(file: Path) -> str:
     match_year = re.search(r"\d{4}", file.stem)
     if match_year:
         year = int(match_year.group(0))
@@ -23,7 +23,6 @@ def extract_exercises_from_pdf(file: Path) -> str:
     else:
         start_string = r"(EJERCICIO\s*[1-7])"
     
-
     with pdfplumber.open(file) as pdf:
         for page in pdf.pages:
             # page_text = extract_text_from_page(page)
@@ -45,16 +44,16 @@ def extract_exercises_from_pdf(file: Path) -> str:
     return exam_text
 
 
-def extract_pdf_text(file):
-    with pdfplumber.open(file) as pdf:
-        exam_text = ""
-        for idx, page in enumerate(pdf.pages, start=1):
-            # page_text = extract_text_from_page(page)
-            page_text = page.extract_text()
+# def extract_pdf_text(file):
+#     with pdfplumber.open(file) as pdf:
+#         exam_text = ""
+#         for idx, page in enumerate(pdf.pages, start=1):
+#             # page_text = extract_text_from_page(page)
+#             page_text = page.extract_text()
 
-            exam_text += f"pagina {idx}\n\n{page_text}\n\n"
+#             exam_text += f"pagina {idx}\n\n{page_text}\n\n"
     
-    return exam_text
+#     return exam_text
 
 
 def split_exercises(exam_text: str, exam_year: int) -> list:
@@ -70,7 +69,7 @@ def split_exercises(exam_text: str, exam_year: int) -> list:
         exercise_numbers_integer = [int(re.sub(r"EJERCICIO\s*", "", i, flags=re.IGNORECASE)) 
                                     for i in exercise_numbers]
         exercise_numbers = [
-            f"{n}A" if idx <= 3 else f"{n}B"
+            f"A{n}" if idx <= 3 else f"B{n}"
             for idx, n in enumerate(exercise_numbers_integer)
         ]
 
@@ -170,9 +169,9 @@ def get_exercise_number(st, year):
         return st[:2]
 
 
-def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
+def parse_exam_into_df(file: Path) -> pd.DataFrame:
     year, subject, exam = get_exam_information(file)
-    exam_text = extract_exercises_from_pdf(file)
+    exam_text = extract_text(file)
     exercises_list = []
     if year == 2025:
         split_list = split_exercises_2025(exam_text)
@@ -189,7 +188,7 @@ def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
             "exam": exam,
             "exercise_number": exercise_number,
             "statement": statement,
-            "exam_file_path" : Path.relative_to(file, ROOT)
+            "file" : Path.relative_to(file, ROOT)
         })
             
     return pd.DataFrame(exercises_list).sort_values(["year", "exam", "exercise_number"])
