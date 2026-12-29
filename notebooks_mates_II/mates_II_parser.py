@@ -87,7 +87,7 @@ def split_exercises_2019(exam_text: str) -> list:
 
     # separar por página: página 1 = opción A, página 2 = opción B; las
     # siguientes (criterios de corrección) se descartan
-    page_statements = re.split(r"^pagina \d+$", exam_text, flags=re.M)[1:3]
+    page_statements = re.split(r"^pagina \d+$", exam_text, flags=re.MULTILINE)[1:3]
 
     # extraer ejercicios de cada trozo de opción
     exercises_list = []
@@ -97,7 +97,7 @@ def split_exercises_2019(exam_text: str) -> list:
     # página 1: opción A, página 2: opción B
     for exam_option, page_text in zip(["A", "B"], page_statements):
         # lo anterior al primer ejercicio (cabecera e instrucciones) queda en [0]
-        exercise_splits = re.split(exercise_pattern, page_text, flags=re.M)[1:]
+        exercise_splits = re.split(exercise_pattern, page_text, flags=re.MULTILINE)[1:]
         exercise_numbers = exercise_splits[::2]
         exercise_statements = exercise_splits[1::2]
         for num, st in zip(exercise_numbers, exercise_statements):
@@ -117,7 +117,7 @@ def split_exercises_2009_txt(exam_text: str) -> list:
     # "Ejercicio N.-" al principio de línea; tolera la "E" partida en la línea
     # anterior por el OCR ("Ej . . q 5]\njercicio 4.-")
     exercise_pattern = r"^(?:Ej[^\n]*\n)?E?jercicio\s*(\d{1})\.-"
-    exercise_splits = re.split(exercise_pattern, exam_text, flags=re.M)[1:]
+    exercise_splits = re.split(exercise_pattern, exam_text, flags=re.MULTILINE)[1:]
     exercise_numbers = exercise_splits[::2]
     exercise_statements = exercise_splits[1::2]
 
@@ -171,7 +171,7 @@ def split_exercises_2024(exam_text: str) -> list:
 
     # separar por página u opción al principio de línea
     option_pattern = r"^BLOQUE\s(?:[A-D])|pagina [12]"
-    option_statements = re.split(option_pattern, exam_text, flags=re.M)
+    option_statements = re.split(option_pattern, exam_text, flags=re.MULTILINE)
     # limpiar fragmentos extraidos
     option_statements = [i.strip() for i in option_statements[1:] if not "UNIVERSIDAD" in i]
 
@@ -182,7 +182,7 @@ def split_exercises_2024(exam_text: str) -> list:
     # en cada página, extraer sus ejercicios
     # página 1: opción A, página 2: opción B
     for exam_option, option_text in zip(["A", "B", "C", "D"], option_statements):
-        exercise_splits = re.split(exercise_pattern, option_text, flags=re.M)[1:]
+        exercise_splits = re.split(exercise_pattern, option_text, flags=re.MULTILINE)[1:]
         exercise_numbers = exercise_splits[::2]
         exercise_statements = exercise_splits[1::2]
         for num, st in zip(exercise_numbers, exercise_statements):
@@ -208,7 +208,7 @@ def split_exercises_2025(exam_text: str) -> list:
         ]
     
     block_pattern = r"|".join(block_options)
-    block_statements = re.split(block_pattern, exam_text, flags=re.M)
+    block_statements = re.split(block_pattern, exam_text, flags=re.MULTILINE)
 
     # limpiar fragmentos extraidos
     block_statements = [i.strip() for i in block_statements[1:] if not "UNIVERSIDAD" in i]
@@ -219,7 +219,7 @@ def split_exercises_2025(exam_text: str) -> list:
 
     for block, exercises_text in zip("ABCD", block_statements):
         # ejercicios del bloque
-        exercises = re.split(exercise_pattern, exercises_text, flags=re.M)
+        exercises = re.split(exercise_pattern, exercises_text, flags=re.MULTILINE)
         # eliminar elementos vacíos
         exercises = [i for i in exercises if i]
         # guardar los ejercicios con su bloque y número
@@ -259,7 +259,7 @@ def get_exercise_number(st, year):
         return st[:4].replace("-", "").strip()
 
 
-def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
+def parse_exam_into_df(file: Path) -> pd.DataFrame:
     year, subject, exam = get_exam_information(file)
     exercises_list = []
     # 2009: los PDF son escaneos con un OCR que rompe algunos títulos de ejercicio;
@@ -280,7 +280,7 @@ def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
 
     for ex in split_list:
         exercise_number = get_exercise_number(ex, year)
-        statement = ex.replace(exercise_number, "").replace(".", "").strip()
+        statement = re.sub(rf"^{re.escape(exercise_number)}[-.\s]*", "", ex).strip()
         exercises_list.append(
             {
                 "year": year,
@@ -288,7 +288,7 @@ def create_dataframe_from_exam(file: Path) -> pd.DataFrame:
                 "exam": exam,
                 "exercise_number": exercise_number,
                 "statement": statement,
-                "exam_file_path": Path.relative_to(file, ROOT),
+                "file": str(Path.relative_to(file, ROOT)),
             }
         )
 
