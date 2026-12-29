@@ -181,7 +181,7 @@ def parse_exam_into_df(file: Path) -> pd.DataFrame:
         split_list = split_exercises(exam_text, year)
     for ex in split_list:
         exercise_number = get_exercise_number(ex, year)
-        statement = ex.replace(exercise_number, "").replace(".", "").strip()
+        statement = re.sub(rf"^{exercise_number}[.\s]*", "", ex).strip()
         exercises_list.append({
             "year": year,
             "subject" : subject,

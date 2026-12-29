@@ -20,8 +20,8 @@ import time
 from pathlib import Path
 from zipfile import ZipFile
 
+import fisica_parser as fisica_parser  # notebooks_fisica/parser.py
 import pandas as pd
-import notebooks_fisica.fisica_parser as fisica_parser  # notebooks_fisica/parser.py
 import pdfplumber
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
