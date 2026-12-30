@@ -87,13 +87,6 @@ def save_topic(idx, new_topic_key):
     st.session_state[f"reassign_toggle_{idx}"] = False
 
 
-def encode_topic(topic):
-    return topic.replace(" ", "_").lower()
-
-
-def beautify_topic(topic):
-    return topic.replace("_", " ").capitalize()
-
 CSV_PATH = ROOT / "CSV/classified_exercises_reviewed_global.csv"
 df = load_data(CSV_PATH, CSV_PATH.stat().st_mtime)
 
