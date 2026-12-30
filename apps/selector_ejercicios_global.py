@@ -34,11 +34,11 @@ TOPICS = {
         'funciones': 'Funciones',
         'probabilidad': 'Probabilidad',
         'inferencia_estadistica': 'Inferencia estadística',
-        'contraste_hipotesis': 'Contraste hipótesis',
+        'contraste_hipotesis': 'Contraste de hipótesis',
         'muestreo': 'Muestreo',
         'distribucion_normal': 'Distribución normal',
         'distribucion_binomial': 'Distribución binomial',
-        'sistemas_ecuaciones': 'Sistemas ecuaciones'
+        'sistemas_ecuaciones': 'Sistemas de ecuaciones'
     },
     'fisica': {
         'campo_gravitatorio': 'Campo gravitatorio',
@@ -87,7 +87,7 @@ def save_topic(idx, new_topic_key):
     st.session_state[f"reassign_toggle_{idx}"] = False
 
 
-CSV_PATH = ROOT / "CSV/classified_exercises_reviewed_global.csv"
+CSV_PATH = ROOT / "CSV/global/global_classified_images.csv"
 df = load_data(CSV_PATH, CSV_PATH.stat().st_mtime)
 
 # años de exámenes
@@ -164,14 +164,14 @@ with st.container(horizontal=True, vertical_alignment="center"):
         mask &= (df.exam == selected_exam)
 
     # TEMA
-    available_topics = sorted(df.loc[mask, "topic"].dropna().unique())
+    available_topics = sorted(df.loc[mask, "topic_denormalized"].dropna().unique())
 
     if selected_subject:
         selected_topic = st.selectbox(
             label="Tema",
             placeholder="Selecciona tema",
             options=available_topics,
-            format_func=lambda x: TOPICS[selected_subject][x],
+            #format_func=lambda x: TOPICS[selected_subject][x],
             index=None,
             disabled=not selected_subject
         )
@@ -217,9 +217,7 @@ filtered_df = (df[mask]
 # mostrar los ejercicios del examen o ejercicio específico
 if selected_year or selected_subject:
     modelo_string = selected_exam if selected_exam else "todos los exámenes"
-    topic_string = (
-        beautify_topic(selected_topic) if selected_topic else "todos los temas"
-    )
+    topic_string = selected_topic if selected_topic else "todos los temas"
 
     st.markdown(f"#### {selected_year} - {modelo_string}, {topic_string}")
 
@@ -246,10 +244,10 @@ if selected_year or selected_subject:
             exercise_id = f"{row.year}_{row.exam}_{row.exercise_number}"
             nt_key = (f"reassigned_topic_selection_key_{exercise_id}_"
                       f"{'-'.join(exercise_topics)}")
-            available_topics = sorted(df[df.subject == selected_subject].topic.unique())
+            available_topics = sorted(df[df.subject == selected_subject].topic_denormalized.unique())
             st.multiselect(label="Nuevo tema",
                          options=available_topics,
-                         format_func=beautify_topic,
+                         #format_func=beautify_topic,
                          default=exercise_topics,
                          key=nt_key)
             st.button("Guardar", key=f"save_topic_key_{exercise_id}",
