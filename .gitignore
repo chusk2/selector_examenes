@@ -7,3 +7,7 @@ __pycache__
 .DS_Store
 notebooks/classify/temas/
 api-key
+ZIP/
+PDF/*
+!PDF/*_overwrite_exception_files/
+!PDF/*_overwrite_exception_files/**
