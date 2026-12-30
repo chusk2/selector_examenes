@@ -667,7 +667,7 @@ def run_stage_4() -> None:
 
     # 4.1) cargar los ejercicios clasificados y ordenar las columnas
     df = pd.read_csv(CLASSIFIED_CSV)
-    df = df[["year", "exam", "subject", "exercise_number", "topic_denormalized", "statement", "file"]].copy()
+    df = df.copy(deep=True)
     # sin imagen hasta que se recorte: si un examen falla, sus filas quedan en None
     df["img_path"] = None
 
