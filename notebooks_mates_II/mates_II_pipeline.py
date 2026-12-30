@@ -135,10 +135,11 @@ CUT_LINES = ("PREGUNTA", "PRUEBA DE ACCESO", r"^EJERCICIO\s*\d", r"BLOQUE\s*[A-D
 
 # --- Recorte de los exámenes escaneados de 2009 (etapa 4) ---
 OCR_DPI = 300            # resolución a la que se renderiza la página para tesseract
-OCR_MIN_CONFIDENCE = 50  # confianza mínima (0-100) de una palabra: descarta motas del escaneo
-# tesseract a veces pierde la "E" inicial ("jercicio 4.-"); los "ejercicios" de las
-# instrucciones quedan fuera por la "s" y por estar lejos del margen izquierdo
-OCR_EXERCISE_PATTERN = r"^E?jercicio\b(?!s)"
+# tesseract lee mal a menudo la "E" inicial ("Hjercicio", "BKjercicio", "jercicio") y
+# da a esos títulos una confianza muy baja (hasta 4 de 100): por eso no se filtra por
+# confianza. Los "ejercicios" de las instrucciones quedan fuera por la "s" y por
+# estar lejos del margen izquierdo
+OCR_EXERCISE_PATTERN = r"^[A-Z]{0,2}jercicio$"
 OCR_LEFT_MARGIN = 120    # puntos: "Ejercicio n.-" empieza en el margen izquierdo de la página
 # una fila con un trazo continuo más largo que esto es una línea separadora
 # entre ejercicios (ninguna línea de texto ni raya de fracción es tan larga)
@@ -487,8 +488,9 @@ def get_crop_bbox(page, exercise_start: dict, next_exercise: dict | None, cut_pa
 # final (a veces mezcla una línea con la fórmula de al lado). La altura de cada
 # recorte sale de los bloques de tinta de la página.
 
-def ocr_lines(page) -> list:
-    """Líneas de texto de una página escaneada, como extract_text_lines(), en puntos PDF."""
+def ocr_exercise_titles(page) -> list:
+    """Posición, en puntos PDF, de cada palabra "Ejercicio" que abre un enunciado
+    en una página escaneada."""
     img = page.to_image(resolution=OCR_DPI).original.convert("L")
     # --psm 4: una sola columna de texto de tamaño variable
     data = pytesseract.image_to_data(
@@ -497,37 +499,28 @@ def ocr_lines(page) -> list:
         # una palabra como "NA" o "null" es texto, no un valor vacío
         pandas_config={"keep_default_na": False},
     )
-    data = data[data.level == 5]   # nivel 5: palabra
-    data = data.assign(text=data.text.astype(str).str.strip())
-    data = data[(data.conf.astype(float) >= OCR_MIN_CONFIDENCE) & data.text.str.contains(r"\w")]
-
     pt_per_px = 72 / OCR_DPI
-    lines = []
-    for _, words in data.groupby(["block_num", "par_num", "line_num"]):
-        words = words.sort_values("left")
-        lines.append({
-            "text": " ".join(words.text),
-            "x0": words.left.min() * pt_per_px,
-            "top": words.top.min() * pt_per_px,
-            "bottom": (words.top + words.height).max() * pt_per_px,
-        })
-    return sorted(lines, key=lambda line: line["top"])
+    words = data[data.level == 5]   # nivel 5: palabra
+    is_title = (words.text.astype(str).str.strip().str.match(OCR_EXERCISE_PATTERN)
+                & (words.left * pt_per_px < OCR_LEFT_MARGIN))
+    return [
+        {
+            "x0": word.left * pt_per_px,
+            "top": word.top * pt_per_px,
+            "bottom": (word.top + word.height) * pt_per_px,
+        }
+        for word in words[is_title].sort_values("top").itertuples()
+    ]
 
 
 def get_scanned_exercise_boxes(file: Path) -> list:
     """Como get_exercise_boxes, pero buscando "Ejercicio" en el texto del OCR."""
-    positions = []
     with pdfplumber.open(file) as pdf:
-        for page_index, page in enumerate(pdf.pages[:2]):
-            for line in ocr_lines(page):
-                if re.match(OCR_EXERCISE_PATTERN, line["text"]) and line["x0"] < OCR_LEFT_MARGIN:
-                    positions.append({
-                        "x0": line["x0"],
-                        "top": line["top"],
-                        "bottom": line["bottom"],
-                        "page": page_index,
-                    })
-    return positions
+        return [
+            {**title, "page": page_index}
+            for page_index, page in enumerate(pdf.pages[:2])
+            for title in ocr_exercise_titles(page)
+        ]
 
 
 def get_ink_blocks(page, x0: float) -> tuple:
