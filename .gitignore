@@ -1,9 +1,8 @@
 .vscode/
 *.zip
-__pycache__
+__pycache__/
 *.pdf
 *.png
-*_quimica*
 .DS_Store
 notebooks/classify/temas/
 api-key

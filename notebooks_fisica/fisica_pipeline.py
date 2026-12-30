@@ -20,8 +20,8 @@ import time
 from pathlib import Path
 from zipfile import ZipFile
 
+import fisica_parser as fisica_parser  # notebooks_fisica/parser.py
 import pandas as pd
-import parser  # notebooks_fisica/parser.py
 import pdfplumber
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -41,7 +41,7 @@ TOPICS_JSON = ROOT / "JSON/fisica_topics_based_on_exercise_number.json"
 # salidas
 EXAMS_PATH = ROOT / "PDF/examenes_fisica"
 CSV_FOLDER = ROOT / "CSV/fisica"
-PATHS_CSV = CSV_FOLDER / "original_paths.csv"
+PATHS_CSV = CSV_FOLDER / "fisica_original_paths.csv"
 STATEMENTS_CSV = CSV_FOLDER / "fisica_statements.csv"
 CLASSIFIED_CSV = CSV_FOLDER / "fisica_classified.csv"
 IMAGES_CSV = CSV_FOLDER / "fisica_classified_images.csv"
@@ -195,17 +195,17 @@ def run_stage_2() -> None:
         year = int(exam_file.parent.name[:4])
         exam_match = re.search(r"modelo_\d{1}", exam_file.stem)
         exam = exam_match[0] if exam_match else None
-        exercises = parser.split_exercises(parser.extract_text(exam_file), year)
+        exercises = fisica_parser.split_exercises(fisica_parser.extract_text(exam_file), year)
         rows += [{"year": year, "exam": exam, "subject": "física",
                   "statement": ex, "file": exam_file.name} for ex in exercises]
         log(f"[{index}/{len(exam_files)}] {exam_file.name}: {len(exercises)} ejercicios")
     df = pd.DataFrame(rows)
 
     # 2.2) separar el número de ejercicio del enunciado
-    df["exercise_number"], df["statement"] = zip(*df.apply(parser.get_exercise_number, axis=1))
+    df["exercise_number"], df["statement"] = zip(*df.apply(fisica_parser.get_exercise_number, axis=1))
 
     # 2.3) limpiar los enunciados (cabeceras de página, "OPCIÓN B"...)
-    df["statement"] = df.apply(lambda row: parser.clean_exercise_statement(row.statement, row.year), axis=1)
+    df["statement"] = df.apply(lambda row: fisica_parser.clean_exercise_statement(row.statement, row.year), axis=1)
 
     # 2.4) exportar
     df.to_csv(STATEMENTS_CSV, index=False, encoding="utf-8")
@@ -328,7 +328,7 @@ def run_stage_3() -> None:
 def get_exercise_boxes(file):
     # patrón de detección de comienzo de ejercicio
     # en función del periodo del examen
-    subject , year, exam = parser.get_exam_info(file)
+    subject , year, exam = fisica_parser.get_exam_info(file)
 
     # pattern to split exercises depending on exercise year period
 
@@ -635,7 +635,7 @@ def crop_exercises(pdf_path, df, start_coordinates, output_folder:str | Path) ->
 def crop_and_assign_into_df(file: Path, df: pd.DataFrame) -> int:
     """Recorta los ejercicios de un examen y anota en df (lo modifica) la ruta
     de cada imagen. Devuelve el número de imágenes generadas."""
-    exercises = parser.get_exercise_numbers(file, df)
+    exercises = fisica_parser.get_exercise_numbers(file, df)
     box_positions = get_exercise_boxes(file)
     if len(exercises) != len(box_positions):
         log(f"AVISO {file.name}: {len(exercises)} ejercicios en el CSV, "
@@ -652,7 +652,7 @@ def crop_and_assign_into_df(file: Path, df: pd.DataFrame) -> int:
         shutil.move(img_file, images_folder / f"{file.stem}_ejercicio_{ex}.png")
 
     # asignar a cada ejercicio la ruta de su imagen
-    subject, year, exam = parser.get_exam_info(file)
+    subject, year, exam = fisica_parser.get_exam_info(file)
     mask = (df.year == year) & (df.exam == exam)
     image_files = sorted(images_folder.iterdir())
     for ex, img_path in zip(exercises, image_files):
