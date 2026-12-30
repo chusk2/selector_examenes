@@ -41,7 +41,7 @@ TOPICS_JSON = ROOT / "JSON/fisica_topics_based_on_exercise_number.json"
 # salidas
 EXAMS_PATH = ROOT / "PDF/examenes_fisica"
 CSV_FOLDER = ROOT / "CSV/fisica"
-PATHS_CSV = CSV_FOLDER / "original_paths.csv"
+PATHS_CSV = CSV_FOLDER / "fisica_original_paths.csv"
 STATEMENTS_CSV = CSV_FOLDER / "fisica_statements.csv"
 CLASSIFIED_CSV = CSV_FOLDER / "fisica_classified.csv"
 IMAGES_CSV = CSV_FOLDER / "fisica_classified_images.csv"

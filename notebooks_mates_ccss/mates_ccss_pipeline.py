@@ -42,7 +42,7 @@ FONT_PATH = ROOT / "fonts/DejaVuSans-Bold.ttf"  # licencia en fonts/DejaVu-LICEN
 # salidas
 EXAMS_PATH = ROOT / "PDF/examenes_mates_ccss"
 CSV_FOLDER = ROOT / "CSV/mates_ccss"
-PATHS_CSV = CSV_FOLDER / "original_paths.csv"
+PATHS_CSV = CSV_FOLDER / "mates_ccss_original_paths.csv"
 STATEMENTS_CSV = CSV_FOLDER / "mates_ccss_statements.csv"
 CLASSIFIED_CSV = CSV_FOLDER / "mates_ccss_classified.csv"
 IMAGES_CSV = CSV_FOLDER / "mates_ccss_classified_images.csv"

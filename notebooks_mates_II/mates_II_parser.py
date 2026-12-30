@@ -293,3 +293,14 @@ def parse_exam_into_df(file: Path) -> pd.DataFrame:
         )
 
     return pd.DataFrame(exercises_list).sort_values(["year", "exam", "exercise_number"])
+
+
+def get_exercise_name_pattern(year):
+    if year < 2020: 
+        pattern = r"^Ejercicio\s?\d{1}\.-"  # Ejercicio 1.-
+    elif year == 2020:
+        pattern = r"^EJERCICIO\s?\d{1}" # A.1    
+    else:
+        pattern = r"EJERCICIO\s?\d{1}"
+
+    return pattern
