@@ -90,8 +90,10 @@ def reorder_ion_indexes(chars, characters, base_of, kind_of):
 
 
 def normalize_statement(statement: str) -> str:
-    # convertir saltos de línea (y espacios repetidos) en un solo espacio
-    statement = re.sub(r"\s+", " ", statement)
+    # reducir espacios repetidos a uno solo, conservando los saltos de línea
+    statement = re.sub(r"[^\S\n]+", " ", statement)
+    # quitar espacios al principio y al final de cada línea
+    statement = re.sub(r" ?\n ?", "\n", statement).strip(" ")
 
     # Vocales acentuadas (minúsculas y mayúsculas) → sin acentuar
     tabla = str.maketrans(
