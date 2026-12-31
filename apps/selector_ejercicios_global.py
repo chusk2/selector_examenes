@@ -55,6 +55,10 @@ TOPICS = {
     }
 }
 
+for widget in ["subject", "year", "exam", "topic", "exercise"]:
+    if not f"selected_{widget}_key" in st.session_state:
+        st.session_state[f"selected_{widget}_key"] = None
+
 
 @st.cache_data
 def load_data(csv_file, mtime):
@@ -72,14 +76,18 @@ def save_topic(idx, new_topic_key):
     # copiar los datos de la fila a modificar
     base_row = data.loc[idx]
     # crear máscara de filas a modificar
-    mask = (data.year == base_row.year) & (
-        data.exam == base_row.exam) & (
-            data.exercise_number == base_row.exercise_number
-            ) 
+    mask = (data.year == base_row.year)
+    mask &= (data.exam == base_row.exam) 
+    mask &= (data.exercise_number == base_row.exercise_number)
+    mask &= (data.subject == base_row.subject)
+
     # excluir filas de la máscara
     data = data[~mask]
     
-    new_rows = pd.DataFrame([{**base_row.to_dict(), "topic": t, "reviewed" : True} for t in new_topics])
+    new_rows = pd.DataFrame([{**base_row.to_dict(),
+                              "topic": t,
+                              "topic_denormalized" : TOPICS[base_row.subject][t],
+                              "reviewed" : True} for t in new_topics])
     data = pd.concat([data, new_rows], ignore_index=True)
     data.to_csv(CSV_PATH, index=False)
 
@@ -141,6 +149,7 @@ with st.container(horizontal=True, vertical_alignment="center"):
         index=None,
         placeholder="Elige un año",
         width="stretch",
+        key="selected_year_key"
     )
 
     # con año seleccionado, añadir la máscara y habilitar widget de convocatoria
@@ -148,15 +157,16 @@ with st.container(horizontal=True, vertical_alignment="center"):
         mask &= (df.year == selected_year)
 
     # EXAMEN
-    modelos_selected_year = sorted(
-        df.loc[mask, "exam"].unique())
+    modelos_selected_year = sorted(df.loc[mask, "exam"].unique())
 
     selected_exam = st.selectbox(
         label="Examen",
         placeholder="Selecciona un examen",
         options=modelos_selected_year,
+        format_func=lambda x:x.replace("_", " ").title(),
         index=None,
         disabled=not selected_year,
+        key="selected_exam_key"
     )
 
     # con convocatoria seleccionada, añadir la máscara y habilitar widget de ejercicio
@@ -173,12 +183,13 @@ with st.container(horizontal=True, vertical_alignment="center"):
             options=available_topics,
             #format_func=lambda x: TOPICS[selected_subject][x],
             index=None,
-            disabled=not selected_subject
+            disabled=not selected_subject,
+            key="selected_topic_key"
         )
 
         # con ejercicio seleccionado, añadir la máscara
         if selected_topic:
-            mask &= (df.topic == selected_topic)
+            mask &= (df.topic_denormalized == selected_topic)
 
     # EJERCICIO
     available_exercises = sorted(df.loc[mask, "exercise_number"].unique())
@@ -188,7 +199,7 @@ with st.container(horizontal=True, vertical_alignment="center"):
         placeholder="Ejercicio",
         options=available_exercises,
         index=None,
-        disabled=not selected_exam,
+        key="selected_exercise_key"
     )
 
     # con ejercicio seleccionado, añadir la máscara
@@ -215,9 +226,9 @@ filtered_df = (df[mask]
 # y al mismo tiempo, mostrar la lista de temas que tiene asignados
 
 # mostrar los ejercicios del examen o ejercicio específico
-if selected_year or selected_subject:
-    modelo_string = selected_exam if selected_exam else "todos los exámenes"
-    topic_string = selected_topic if selected_topic else "todos los temas"
+if selected_year and selected_subject:
+    modelo_string = selected_exam.replace("_", " ") if selected_exam else "todos los exámenes"
+    topic_string = selected_topic.lower() if selected_topic else "todos los temas"
 
     st.markdown(f"#### {selected_year} - {modelo_string}, {topic_string}")
 
@@ -225,8 +236,8 @@ if selected_year or selected_subject:
 
         # obtener lista de temas asociados al ejercicio
         exercise_topics = multitopic_rows.get(
-            (row.year, row.exam, row.exercise_number), [row.topic])
-        topics_string = ", ".join(TOPICS[selected_subject][t].lower() for t in exercise_topics)
+            (row.year, row.subject, row.exam, row.exercise_number), [row.topic])
+        topics_string = ", ".join(TOPICS[row.subject][t].lower() for t in exercise_topics)
         # preparar el string del nombre del ejercicio
         exercise_name = (
             f"{row.year} - examen {row.exam.replace('_', ' ')}, "
@@ -244,7 +255,7 @@ if selected_year or selected_subject:
             exercise_id = f"{row.year}_{row.exam}_{row.exercise_number}"
             nt_key = (f"reassigned_topic_selection_key_{exercise_id}_"
                       f"{'-'.join(exercise_topics)}")
-            available_topics = sorted(df[df.subject == selected_subject].topic_denormalized.unique())
+            available_topics = sorted(df[df.subject == selected_subject].topic.unique())
             st.multiselect(label="Nuevo tema",
                          options=available_topics,
                          #format_func=beautify_topic,

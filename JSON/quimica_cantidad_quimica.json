@@ -1,0 +1,106 @@
+{
+    "cantidad_quimica": {
+        "keywords_tema": [
+            "n[uú]mero de (?:moles|mol[eé]culas|[aá]tomos)",
+            "moles de [aá]tomos",
+            "n[uú]mero de Avogadro",
+            "masa,?\\s+(?:expresada\\s+)?(?:en gramos,?\\s+)?de un[ao]? (?:[aá]tomo|mol[eé]cula)",
+            "f[oó]rmula emp[ií]rica",
+            "composici[oó]n centesimal",
+            "reactivo (?:que queda )?en exceso",
+            "reactivo no consumido",
+            "\\brendimiento de la reacci[oó]n",
+            "riqueza",
+            "pureza",
+            "molaridad",
+            "fracci[oó]n(?:es)? molar(?:es)?",
+            "preparar\\s+\\d+(?:\\s*['’,.]\\s*\\d+)?\\s*(?:g|kg|mg|mL|L|litros?|cm\\s*3)\\s+de\\s+(?:una\\s+)?disoluci[oó]n",
+            "exprese en moles",
+            "\\bmol[eé]culas\\b",
+            "[aá]tomos de (?:hidr[oó]geno|ox[ií]geno|carbono|nitr[oó]geno)",
+            "condiciones normales",
+            "mismas condiciones de presi[oó]n y temperatura",
+            "\\bimpur[oa]s?\\b",
+            "\\b(?:mineral|caliza|galena|pirita)\\b",
+            "(?:hidr[oó]geno|ox[ií]geno|CO\\s*2|di[oó]xido de carbono)[^.;]{0,20}medido",
+            "dilu(?:ye|yen|ir|id[ao]s?|ci[oó]n)",
+            "preparar (?:la|una|dicha) disoluci[oó]n"
+        ],
+        "tipos_ejercicio": {
+            "estequiometría": [
+                "seg[uú]n (?:la )?(?:siguiente )?(?:reacci[oó]n|ecuaci[oó]n)",
+                "(?:dada|dada la siguiente) (?:reacci[oó]n|ecuaci[oó]n)",
+                "escriba (?:y ajuste )?la reacci[oó]n(?! de neutralizaci)",
+                "(?:escriba y )?ajuste la reacci[oó]n",
+                "\\breacciona(?:n|r)?\\b",
+                "\\bse hacen reaccionar\\b",
+                "descomposici[oó]n|se descompone",
+                "tostaci[oó]n",
+                "\\barden\\b|se quema",
+                "se (?:obtiene|obtienen|forma|forman|produce|producen|desprende)\\b",
+                "reacci[oó]n[^.;]{0,40}\\bproduce\\b",
+                "\\bdesprendid[oa]s?\\b",
+                "rendimiento de la reacci[oó]n"
+            ],
+            "estequiometría reactivo limitante": [
+                "reactivo limitante",
+                "reactivo (?:que queda )?en exceso",
+                "reactivo no consumido",
+                "sobrar[aá]",
+                "quedan? sin reaccionar",
+                "(?:reaccionan|mezclan?|mezcla de|a partir de)\\s+\\d+(?:\\s*['’,.]\\s*\\d+)?\\s*(?:g|kg|mg|mL|L|litros?|cm\\s*3)\\s+de\\s+[^.;:?]{1,60}?\\s+(?:y|con)\\s+(?:de\\s+)?\\d+(?:\\s*['’,.]\\s*\\d+)?\\s*(?:g|kg|mg|mL|L|litros?|cm\\s*3)\\s+de\\s+(?!agua)",
+                "se\\s+añaden\\s+\\d+(?:\\s*['’,.]\\s*\\d+)?\\s*(?:g|kg|mg|mL|L|litros?|cm\\s*3)\\s+de\\s+[^.;:?]{1,60}?\\s+a\\s+\\d+(?:\\s*['’,.]\\s*\\d+)?\\s*(?:g|kg|mg|mL|L|litros?|cm\\s*3)\\s+de"
+            ],
+            "estequiometría riqueza": [
+                "\\bimpur[oa]s?\\b",
+                "pureza",
+                "riqueza\\s+(?:de la|de una|en)\\s+(?!peso|masa)",
+                "(?:porcentaje|%) de \\w+ en la muestra",
+                "contiene un \\d+(?:\\s*['’,.]\\s*\\d+)?\\s*% de",
+                "con un contenido del",
+                "\\b(?:mineral|caliza|galena|pirita)\\b",
+                "\\b(?:carbonato|bicarbonato|hidrogenocarbonato|clorato|cinc|zinc|n[ií]quel|hierro|CaCO\\s*3|NaHCO\\s*3|KClO\\s*3|FeS\\s*2|PbS)\\b[^.;:]{0,40}?(?<!es del )(?<![\\d'’,.])\\d+(?:\\s*['’,.]\\s*\\d+)?\\s*%"
+            ],
+            "estequiometría rendimiento": [
+                "\\brendimiento"
+            ],
+            "disoluciones": [
+                "disoluci[oó]n",
+                "molaridad",
+                "\\d\\s*M\\b",
+                "fracci[oó]n(?:es)? molar(?:es)?",
+                "(?:tanto por ciento|%) en (?:peso|masa)(?! de \\w+ en el compuesto)",
+                "riqueza en (?:peso|masa)",
+                "dilu(?:ye|yen|ir|id[ao]s?|ci[oó]n)",
+                "matraz aforado",
+                "enras[ae]",
+                "vol[uú]menes son aditivos",
+                "\\d\\s*g\\s*/\\s*L\\b"
+            ],
+            "neutralización": [
+                "neutraliza",
+                "valoraci[oó]n",
+                "\\bvalorar\\b"
+            ],
+            "cantidad química": [
+                "n[uú]mero de (?:moles|mol[eé]culas|[aá]tomos)",
+                "n[uú]mero total de [aá]tomos",
+                "\\bmol[eé]culas\\b",
+                "\\b[aá]tomos\\b",
+                "moles de [aá]tomos",
+                "Avogadro",
+                "masa,?\\s+(?:expresada\\s+)?(?:en gramos,?\\s+)?de un[ao]? (?:[aá]tomo|mol[eé]cula)",
+                "masa at[oó]mica de un elemento",
+                "masa molecular",
+                "f[oó]rmula (?:emp[ií]rica|molecular)",
+                "composici[oó]n centesimal",
+                "tanto por ciento en (?:peso|masa) de \\w+ en el compuesto",
+                "exprese en moles",
+                "mismas condiciones de presi[oó]n y temperatura",
+                "misma (?:presi[oó]n y )?temperatura",
+                "\\brecipientes\\b",
+                "recipiente[^.;]{0,40}\\b(?:gas|lleno|vac[ií]o)"
+            ]
+        }
+    }
+}
